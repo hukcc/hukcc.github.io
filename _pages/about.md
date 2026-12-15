@@ -16,10 +16,14 @@ redirect_from:
     I interned at <a class="intro-company" href="https://research.adobe.com/"><img src="/images/Adobe.png" alt=""> <strong>Adobe Research</strong></a> in the summers of 2025 and 2026.
   </p>
   <p>
-    I aim to build capable, reliable, and efficient <strong>multimodal LLMs</strong> and <strong>self-improving agents</strong>.
-    I’m particularly interested in <strong>tool use</strong> for visual reasoning (<a href="#pub-racer">RACER</a>) and <strong>post-training</strong> with self-generated feedback (<a href="#pub-grace">GRACE</a>).
-    My earlier work spans efficient video understanding (<a href="#pub-dcode">D-CoDe</a>), graphic layout analysis (<a href="#pub-mason">MASON</a>), and hallucination mitigation (<a href="#pub-shield">SHIELD</a>).
+    I aim to build capable, reliable, and efficient <strong>multimodal large language models (MLLMs) and agents</strong> through post-training and self-improvement, with a focus on video understanding, layout &amp; document understanding, and visual hallucination detection &amp; mitigation.
   </p>
+  <ul class="research-interests">
+    <li><strong>Multimodal Agents</strong> · Planning, Tool Use&nbsp;<a href="#pub-racer">[RACER]</a>, and Recursive <span>Self-Improvement</span> (RSI)&nbsp;<a href="#pub-grace">[GRACE]</a></li>
+    <li><strong>MLLMs</strong> · Reasoning, Reflection, <span>Mid-Training</span>&nbsp;<a href="#pub-mason">[MASON]</a>, and <span>Post-Training</span></li>
+    <li><strong>Trustworthy MLLMs</strong> · Alignment, Evaluation, Hallucination Detection&nbsp;<a href="#pub-videollm-hallucination" aria-label="Survey on hallucination in video LLMs">[Survey]</a> &amp; Mitigation&nbsp;<a href="#pub-shield">[SHIELD]</a></li>
+    <li><strong>Efficient MLLMs</strong> · Efficient Training&nbsp;<a href="#pub-mft-vlm">[MFT]</a> &amp; Inference, Token Compression&nbsp;<a href="#pub-dcode">[D-CoDe]</a>, and <span>Long-Context</span> Modeling&nbsp;<a href="#pub-streamvlm">[StreamVLM]</a></li>
+  </ul>
   <div class="intro-callout">
     <em class="intro-callout__text">Actively seeking internship opportunities for <strong>Spring/Summer 2027</strong>.</em>
   </div>
@@ -733,7 +737,22 @@ body [hidden] { display: none !important; }
   text-wrap: pretty;
 }
 .intro-block strong { font-weight: 650; }
-.intro-block a[href^="#pub-"] { white-space: nowrap; font-weight: 550; }
+#main .intro-block p:last-of-type { margin-bottom: .38rem; }
+#main .research-interests {
+  margin: 0 0 .76rem;
+  padding-left: 1.12rem;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+#main .research-interests li { margin: .16rem 0; padding-left: .08rem; text-wrap: pretty; }
+#main .research-interests li::marker { color: var(--material-accent); }
+.research-interests span { white-space: nowrap; }
+.research-interests strong { color: var(--home-heading); }
+.research-interests a { font-size: .93em; white-space: nowrap; font-weight: 600; }
+@media (max-width: 600px) {
+  #main .research-interests { font-size: .93rem; }
+  #main .research-interests li { margin-block: .34rem; }
+}
 .intro-company { white-space: nowrap; }
 .intro-company img { width: 1.05em; height: auto; vertical-align: -.1em; }
 
