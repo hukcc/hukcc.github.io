@@ -19,10 +19,10 @@ redirect_from:
     I aim to build capable, reliable, and efficient <strong>multimodal large language models (MLLMs) and agents</strong> through post-training and self-improvement, with a focus on video understanding, layout &amp; document understanding, and visual hallucination detection &amp; mitigation.
   </p>
   <ul class="research-interests">
-    <li><strong>Multimodal Agents</strong> · Planning, Tool Use&nbsp;<a href="#pub-racer">[RACER]</a>, and Recursive <span>Self-Improvement</span> (RSI)&nbsp;<a href="#pub-grace">[GRACE]</a></li>
-    <li><strong>MLLMs</strong> · Reasoning, Reflection, <span>Mid-Training</span>&nbsp;<a href="#pub-mason">[MASON]</a>, and <span>Post-Training</span></li>
-    <li><strong>Trustworthy MLLMs</strong> · Alignment, Evaluation, Hallucination Detection&nbsp;<a href="#pub-videollm-hallucination" aria-label="Survey on hallucination in video LLMs">[Survey]</a> &amp; Mitigation&nbsp;<a href="#pub-shield">[SHIELD]</a></li>
-    <li><strong>Efficient MLLMs</strong> · Efficient Training&nbsp;<a href="#pub-mft-vlm">[MFT]</a> &amp; Inference, Token Compression&nbsp;<a href="#pub-dcode">[D-CoDe]</a>, and <span>Long-Context</span> Modeling&nbsp;<a href="#pub-streamvlm">[StreamVLM]</a></li>
+    <li><strong>Multimodal Agents</strong> · Planning, <a href="#pub-racer" data-paper="RACER" aria-label="Tool Use — RACER">Tool Use</a>, and <a href="#pub-grace" data-paper="GRACE" aria-label="Recursive Self-Improvement (RSI) — GRACE">Recursive Self-Improvement (RSI)</a></li>
+    <li><strong>MLLMs</strong> · Reasoning, Reflection, <a href="#pub-mason" data-paper="MASON" aria-label="Mid-Training — MASON">Mid-Training</a>, and Post-Training</li>
+    <li><strong>Trustworthy MLLMs</strong> · Alignment, Evaluation, <a href="#pub-videollm-hallucination" data-paper="Survey" aria-label="Hallucination Detection — Survey">Hallucination Detection</a> &amp; <a href="#pub-shield" data-paper="SHIELD" aria-label="Mitigation — SHIELD">Mitigation</a></li>
+    <li><strong>Efficient MLLMs</strong> · <a href="#pub-mft-vlm" data-paper="MFT" aria-label="Efficient Training — MFT">Efficient Training</a> &amp; Inference, <a href="#pub-dcode" data-paper="D-CoDe" aria-label="Token Compression — D-CoDe">Token Compression</a>, and <a href="#pub-streamvlm" data-paper="StreamVLM" aria-label="Long-Context Modeling — StreamVLM">Long-Context Modeling</a></li>
   </ul>
   <div class="intro-callout">
     <em class="intro-callout__text">Actively seeking internship opportunities for <strong>Spring/Summer 2027</strong>.</em>
@@ -746,9 +746,37 @@ body [hidden] { display: none !important; }
 }
 #main .research-interests li { margin: .16rem 0; padding-left: .08rem; text-wrap: pretty; }
 #main .research-interests li::marker { color: var(--material-accent); }
-.research-interests span { white-space: nowrap; }
 .research-interests strong { color: var(--home-heading); }
-.research-interests a { font-size: .93em; white-space: nowrap; font-weight: 600; }
+#main .research-interests a {
+  color: var(--global-link-color);
+  font-weight: 500;
+  white-space: normal;
+  font-size: inherit;
+  text-decoration: underline dotted var(--material-accent);
+  text-decoration-thickness: 1.4px;
+  text-underline-offset: .2em;
+}
+#main .research-interests a:is(:hover, :focus-visible) {
+  text-decoration-style: solid;
+  text-decoration-color: currentColor;
+  color: var(--global-link-color-hover);
+}
+.paper-peek {
+  position: fixed;
+  z-index: 1100;
+  pointer-events: none;
+  box-sizing: border-box;
+  width: min(21rem, calc(100vw - 1.4rem));
+  padding: .62rem .8rem;
+  background: var(--home-surface);
+  color: var(--global-text-color);
+  border: 1px solid var(--global-border-color);
+  border-radius: 9px;
+  box-shadow: 0 7px 24px var(--card-shadow);
+  font-size: .82rem;
+  line-height: 1.38;
+}
+.paper-peek b { color: var(--global-link-color); display: block; margin-bottom: .23rem; }
 @media (max-width: 600px) {
   #main .research-interests { font-size: .93rem; }
   #main .research-interests li { margin-block: .34rem; }
@@ -1537,6 +1565,63 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   });
   window.addEventListener('hashchange', function () { revealPaper(window.location.hash); });
   revealPaper(window.location.hash);
+
+  const peek = document.createElement('div');
+  peek.className = 'paper-peek';
+  peek.hidden = true;
+  peek.setAttribute('aria-hidden', 'true');
+  document.body.append(peek);
+  let activeKeyword = null;
+
+  function hidePeek() {
+    activeKeyword = null;
+    peek.hidden = true;
+  }
+
+  function positionPeek() {
+    const rect = activeKeyword.getBoundingClientRect();
+    const { clientWidth, clientHeight } = document.documentElement;
+    const { offsetWidth: width, offsetHeight: height } = peek;
+    const left = rect.left + (rect.width - width) / 2;
+    const top = rect.top - height - 9;
+    peek.style.left = Math.max(10, Math.min(left, clientWidth - width - 10)) + 'px';
+    peek.style.top = Math.max(8, Math.min(top >= 70 ? top : rect.bottom + 9, clientHeight - height - 8)) + 'px';
+  }
+
+  document.querySelectorAll('.research-interests a[data-paper]').forEach(function (link) {
+    const card = document.getElementById(link.hash.slice(1));
+    if (!card) return;
+    const badge = card.querySelector('.pub-badge');
+    const title = card.querySelector('.pub-title');
+    if (!badge || !title) return;
+    link.setAttribute('aria-description', title.textContent.trim());
+
+    function showPeek() {
+      const heading = document.createElement('b');
+      heading.textContent = link.dataset.paper + ' · ' + badge.textContent.trim();
+      peek.replaceChildren(heading, title.textContent.trim());
+      activeKeyword = link;
+      peek.hidden = false;
+      positionPeek();
+    }
+
+    link.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') showPeek(); });
+    link.addEventListener('focus', function () { if (link.matches(':focus-visible')) showPeek(); });
+    ['pointerleave', 'blur', 'click'].forEach(function (event) {
+      link.addEventListener(event, function () { if (activeKeyword === link) hidePeek(); });
+    });
+  });
+
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hidePeek(); });
+  window.addEventListener('resize', hidePeek);
+  window.addEventListener('scroll', function () {
+    if (!activeKeyword) return;
+    if (activeKeyword.matches(':focus-visible')) {
+      const rect = activeKeyword.getBoundingClientRect();
+      if (rect.bottom > 65 && rect.top < window.innerHeight) return positionPeek();
+    }
+    hidePeek();
+  }, true);
 
   const viewer = document.getElementById('figure-viewer');
   const figure = viewer.querySelector('img');
