@@ -37,6 +37,10 @@ redirect_from:
     <span class="news-text">Paper list of Video LLM hallucination. Welcome to Star and Contribute!</span>
   </a>
   <div class="news-scroll" role="region" aria-label="Recent news" tabindex="0">
+    <a href="#pub-mft-vlm" class="news-item news-item--link">
+      <span class="news-date">Dec. 2026</span>
+      <span class="news-text">Our paper <em>Rethinking Fine-Tuning</em> was accepted to <span class="news-venue">ICLR 2027</span>.</span>
+    </a>
     <a href="#pub-grace" class="news-item news-item--link">
       <span class="news-date">Nov. 2026</span>
       <span class="news-text">I completed my second <span class="news-venue">Adobe Research</span> internship, where I developed GRACE to evaluate layouts and guide edits.</span>
@@ -244,6 +248,24 @@ redirect_from:
   </div>
 </div>
 
+<div class="pub-item" id="pub-mft-vlm" data-first-author="false" data-status="published" data-topic="other">
+  <div class="pub-badge">ICLR 2027</div>
+  <div class="pub-thumb">
+    <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models" aria-haspopup="dialog">
+      <img class="pub-thumb-img" src="/images/pub_mft_vlm.png" alt="Thumbnail: Rethinking Fine-Tuning for VLMs paper" onerror="this.style.display='none'">
+      <img class="pub-thumb-preview" src="/images/pub_mft_vlm.png" alt="" aria-hidden="true" role="presentation">
+    </button>
+  </div>
+  <div class="pub-content">
+    <div class="pub-title">Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models</div>
+    <div class="pub-authors">Mingyuan Zhang, Yue Bai, Yifan Wang, <strong>Yiyang Huang</strong>, Yun Fu</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Mask Fine-Tuning (MFT) learns masks that select task-specific subnetworks in a frozen vision-language model. It outperformed LoRA and full fine-tuning on multiple benchmarks.</div>
+    <div class="pub-links">
+      <a class="resource-paper" href="https://openreview.net/forum?id=0gHEpzGMuS" rel="noopener noreferrer"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>OpenReview</a>
+    </div>
+  </div>
+</div>
+
 <div class="pub-item" id="pub-streamvlm" data-first-author="false" data-status="under-review" data-topic="video">
   <div class="pub-badge">Under review</div>
   <div class="pub-thumb">
@@ -292,24 +314,6 @@ redirect_from:
     <div class="pub-links">
       <a class="resource-paper" href="https://doi.org/10.1109/FG67764.2026.11557073" rel="noopener noreferrer"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>Paper</a>
       <a class="resource-code" href="https://github.com/shiliang26/ID-Expression-Alignment" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
-    </div>
-  </div>
-</div>
-
-<div class="pub-item" id="pub-mft-vlm" data-first-author="false" data-status="preprint" data-topic="other">
-  <div class="pub-badge">Preprint</div>
-  <div class="pub-thumb">
-    <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models" aria-haspopup="dialog">
-      <img class="pub-thumb-img" src="/images/pub_mft_vlm.png" alt="Thumbnail: Rethinking Fine-Tuning for VLMs paper" onerror="this.style.display='none'">
-      <img class="pub-thumb-preview" src="/images/pub_mft_vlm.png" alt="" aria-hidden="true" role="presentation">
-    </button>
-  </div>
-  <div class="pub-content">
-    <div class="pub-title">Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models</div>
-    <div class="pub-authors">Mingyuan Zhang, Yue Bai, Yifan Wang, <strong>Yiyang Huang</strong>, Yun Fu</div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Mask Fine-Tuning (MFT) learns masks that select task-specific subnetworks in a frozen vision-language model. It outperformed LoRA and full fine-tuning on multiple benchmarks.</div>
-    <div class="pub-links">
-      <a class="resource-arxiv" href="https://arxiv.org/abs/2512.23073" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv 2512.23073</a>
     </div>
   </div>
 </div>
