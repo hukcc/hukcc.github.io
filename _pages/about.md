@@ -1,7 +1,12 @@
 ---
 permalink: /
 title: "About Me"
-excerpt: "Ph.D. candidate in Computer Engineering at Northeastern University studying multimodal LLMs, self-improving agents, and efficient video understanding."
+share_title: "Yiyang Huang | Multimodal Agents & RL Post-Training"
+share_image: "/images/social/yiyang-huang.jpg"
+share_image_alt: "Yiyang Huang — Multimodal Agents, RL Post-Training & Self-Improvement"
+share_image_width: 1734
+share_image_height: 907
+excerpt: "Ph.D. candidate at Northeastern University and two-time Adobe Research intern working on multimodal agents, reinforcement learning, and self-improvement."
 author_profile: true
 redirect_from:
   - /about/
@@ -104,16 +109,20 @@ redirect_from:
   </select>
   <select class="pub-filter__select" id="pub-filter-topic" aria-label="Filter by topic">
     <option value="all">All topics</option>
+    <option value="multimodal-agents">Multimodal Agents</option>
+    <option value="recursive-self-improvement">Recursive Self-Improvement</option>
+    <option value="post-training">Post-Training</option>
+    <option value="mid-training">Mid-Training</option>
+    <option value="efficient-video">Efficient Video Understanding</option>
     <option value="hallucination">Hallucination</option>
-    <option value="video">Video</option>
-    <option value="layout">Layout</option>
+    <option value="efficient-fine-tuning">Efficient Fine-Tuning</option>
     <option value="other">Other</option>
   </select>
   <span class="pub-count" role="status" aria-live="polite"></span>
 </div>
 <div class="pub-empty" hidden>No papers match these filters. <button type="button">Reset filters</button></div>
 
-<div class="pub-item" id="pub-grace" data-first-author="true" data-status="under-review" data-topic="layout">
+<div class="pub-item" id="pub-grace" data-first-author="true" data-status="under-review" data-topic="recursive-self-improvement post-training">
   <div class="pub-badge">Under review</div>
   <div class="pub-thumb">
     <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for When Plausibility Fails: Learning Human-Aligned Layout Evaluation with VLMs" aria-haspopup="dialog">
@@ -131,7 +140,7 @@ redirect_from:
   </div>
 </div>
 
-<div class="pub-item" id="pub-racer" data-first-author="true" data-status="preprint" data-topic="video">
+<div class="pub-item" id="pub-racer" data-first-author="true" data-status="preprint" data-topic="multimodal-agents efficient-video">
   <div class="pub-badge" id="pub-scout">Preprint</div>
   <div class="pub-thumb">
     <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for RACER: Reflective Agent Coupling Query Interpretation and Tool-Based Retrieval for Frame Selection in Long Video Understanding" aria-haspopup="dialog">
@@ -149,7 +158,7 @@ redirect_from:
   </div>
 </div>
 
-<div class="pub-item" id="pub-mason" data-first-author="true" data-status="published" data-topic="layout">
+<div class="pub-item" id="pub-mason" data-first-author="true" data-status="published" data-topic="mid-training">
   <div class="pub-badge">ECCV 2026</div>
   <div class="pub-thumb">
     <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models" aria-haspopup="dialog">
@@ -170,7 +179,7 @@ redirect_from:
   </div>
 </div>
 
-<div class="pub-item" id="pub-videollm-hallucination" data-first-author="true" data-status="published" data-topic="hallucination video">
+<div class="pub-item" id="pub-videollm-hallucination" data-first-author="true" data-status="published" data-topic="hallucination">
   <div class="pub-badge">ACL 2026</div>
   <div class="pub-thumb">
     <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Distorted or Fabricated? A Survey on Hallucination in Video LLMs" aria-haspopup="dialog">
@@ -210,7 +219,7 @@ redirect_from:
   </div>
 </div>
 
-<div class="pub-item" id="pub-dcode" data-first-author="true" data-status="published" data-topic="video">
+<div class="pub-item" id="pub-dcode" data-first-author="true" data-status="published" data-topic="efficient-video">
   <div class="pub-badge">EMNLP 2025</div>
   <div class="pub-thumb">
     <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for D-CoDe: Scaling Image-Pretrained VLMs to Video via Dynamic Compression and Question Decomposition" aria-haspopup="dialog">
@@ -248,7 +257,7 @@ redirect_from:
   </div>
 </div>
 
-<div class="pub-item" id="pub-mft-vlm" data-first-author="false" data-status="published" data-topic="other">
+<div class="pub-item" id="pub-mft-vlm" data-first-author="false" data-status="published" data-topic="efficient-fine-tuning">
   <div class="pub-badge">ICLR 2027</div>
   <div class="pub-thumb">
     <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models" aria-haspopup="dialog">
@@ -266,7 +275,7 @@ redirect_from:
   </div>
 </div>
 
-<div class="pub-item" id="pub-streamvlm" data-first-author="false" data-status="under-review" data-topic="video">
+<div class="pub-item" id="pub-streamvlm" data-first-author="false" data-status="under-review" data-topic="efficient-video">
   <div class="pub-badge">Under review</div>
   <div class="pub-thumb">
     <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for StreamVLM: Adapting Offline Vision-Language Models for Streaming Understanding" aria-haspopup="dialog">
@@ -983,6 +992,11 @@ a.news-item--link.news-item--pinned:hover {
   border-radius: 8px;
   box-shadow: none;
 }
+/* Long CV labels should stay legible in the closed topic selector. */
+#pub-filter-topic:has(option:checked:not([value="all"])) {
+  width: 15.5rem;
+  max-width: 100%;
+}
 .pub-filter__select:hover { border-color: var(--material-accent); }
 .pub-filter__select:has(option:checked:not([value="all"])) {
   color: var(--global-link-color);
@@ -1479,9 +1493,19 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   .pub-roles span { min-height: 2.12rem; padding: 0 .25rem; }
   .pub-filter__select { width: 100%; min-width: 0; min-height: 2.35rem; padding-left: .52rem; }
 }
+@media (max-width: 640px) {
+  #pub-filter-topic:has(option:checked:not([value="all"])) {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+  .pub-filter:has(#pub-filter-topic option:checked:not([value="all"])) .pub-count {
+    grid-row: 2;
+    grid-column: 2 / -1;
+  }
+}
 @media (max-width: 404px) {
   .pub-filter { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .pub-count { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .pub-filter:not(:has(#pub-filter-topic option:checked:not([value="all"]))) .pub-count { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
 }
 @media (max-width: 375px) {
   .greedy-nav .masthead__menu-item--lg a { font-size: .94rem; }
@@ -1544,16 +1568,22 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   function filterPapers() {
     const role = document.querySelector('.pub-roles input:checked').value;
     let visible = 0;
+    let matchesOtherAuthor = false;
     papers.forEach(function (paper) {
       const data = paper.dataset;
-      const match = (role === 'all' || (role === 'first') === (data.firstAuthor === 'true')) &&
-        (status.value === 'all' || data.status === status.value) &&
+      const matchesFilters = (status.value === 'all' || data.status === status.value) &&
         (topic.value === 'all' || data.topic.split(/\s+/).includes(topic.value));
+      const match = matchesFilters && (role === 'all' || (role === 'first') === (data.firstAuthor === 'true'));
+      if (matchesFilters && !match) matchesOtherAuthor = true;
       paper.hidden = !match;
       if (match) visible++;
     });
     count.textContent = visible + (visible === 1 ? ' paper' : ' papers');
     empty.hidden = visible !== 0;
+    if (!visible) {
+      empty.querySelector('button').textContent = matchesOtherAuthor ? 'Show all authors' : 'Reset filters';
+      empty.dataset.action = matchesOtherAuthor ? 'authors' : 'reset';
+    }
   }
 
   function resetPapers() {
@@ -1563,7 +1593,15 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   }
 
   [...roles, status, topic].forEach(function (filter) { filter.addEventListener('change', filterPapers); });
-  empty.querySelector('button').addEventListener('click', function () { resetPapers(); roles[0].focus(); });
+  empty.querySelector('button').addEventListener('click', function () {
+    if (empty.dataset.action === 'authors') {
+      roles[0].checked = true;
+      filterPapers();
+    } else {
+      resetPapers();
+    }
+    roles[0].focus();
+  });
   filterPapers();
 
   function revealPaper(hash) {
