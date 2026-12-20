@@ -126,7 +126,7 @@ redirect_from:
     <div class="pub-authors"><strong>Yiyang Huang</strong>, Zhaowen Wang, Shraman Pramanick, Yun Fu</div>
     <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> GRACE guides a Codex editing agent through a critique–edit–score loop and learns from self-generated preference pairs using iterative GRPO. GRACE-27B achieved 83.7% accuracy on DesignJudge’s 7,475 layout preference pairs.</div>
     <div class="pub-links">
-      <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
+      <span class="internship-badge"><img src="/images/Adobe.png" alt=""> Adobe Research Internship · 2026</span>
     </div>
   </div>
 </div>
@@ -162,10 +162,10 @@ redirect_from:
     <div class="pub-authors"><strong>Yiyang Huang</strong>, Zhaowen Wang, Simon Jenni, Jing Shi, Yitian Zhang, Yizhou Wang, Yun Fu</div>
     <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> MASON grounds metadata in visual elements and models 3D layout structure. On CoDeLayout (~20K examples), Qwen2.5-VL-7B with MASON achieved relative gains in weighted accuracy of 26% over Gemini 2.5 Pro, 20% over GPT-5, and 15% over GPT-o3.</div>
     <div class="pub-links">
+      <span class="internship-badge"><img src="/images/Adobe.png" alt=""> Adobe Research Internship · 2025</span>
       <a class="resource-arxiv" href="https://arxiv.org/abs/2608.26716" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv 2608.26716</a>
       <a class="resource-project" href="https://hukcc.github.io/Beyond-Atomic-Layouts/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
       <a class="resource-code" href="https://github.com/hukcc/Beyond-Atomic-Layouts" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
-      <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
     </div>
   </div>
 </div>
@@ -523,8 +523,9 @@ redirect_from:
   --code-ink: #516B76;
   --paper-bg: #F4EAFB;
   --paper-ink: #913ACB;
-  --work-bg: #FEEFEB;
-  --work-ink: #AA4B31;
+  --work-bg: #FFE2DC;
+  --work-ink: #A42420;
+  --work-border: #E57563;
 }
 html[data-theme="dark"] {
   color-scheme: dark;
@@ -581,8 +582,9 @@ html[data-theme="dark"] {
   --code-ink: #89DDFF;
   --paper-bg: #393348;
   --paper-ink: #C792EA;
-  --work-bg: #43312D;
-  --work-ink: #F78C6C;
+  --work-bg: #512A28;
+  --work-ink: #FFD0BA;
+  --work-border: #F78C6C;
 }
 ::selection { color: var(--home-heading); background: var(--selection); }
 html[data-theme="dark"] .exp-media img[alt$="University"] {
@@ -1175,10 +1177,19 @@ a.news-item--link.news-item--pinned:hover {
 .pub-links .resource-browser { --resource-ink: var(--browser-ink); --resource-bg: var(--browser-bg); }
 .pub-links .resource-code    { --resource-ink: var(--code-ink); --resource-bg: var(--code-bg); }
 .pub-links .resource-paper   { --resource-ink: var(--paper-ink); --resource-bg: var(--paper-bg); }
-.internship-badge            { --resource-ink: var(--work-ink); --resource-bg: var(--work-bg); }
 .pub-links a i { font-size: 1.06em; }
 .pub-links a .ai-arxiv { font-size: 1.22em; }
-.internship-badge img { width: 1.04em; height: auto; }
+.internship-badge {
+  --resource-ink: var(--work-ink);
+  --resource-bg: var(--work-bg);
+  box-shadow: inset 0 0 0 1px var(--work-border);
+  font-weight: 700;
+  padding-inline: .55rem;
+  white-space: normal;
+  text-wrap: balance;
+}
+.internship-badge img { flex: none; width: 1.17em; height: auto; }
+html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1); }
 #main .pub-links a:is(:hover, :focus-visible) {
   color: var(--resource-ink);
   text-decoration: none;
