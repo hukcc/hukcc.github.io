@@ -6,13 +6,13 @@
 {% endif %}
 {% assign seo_url = seo_url | default: site.github.url %}
 
-{% if page.share_title %}
-  {% assign seo_title = page.share_title %}
-{% elsif page.title %}
+{% if page.title %}
   {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
 {% endif %}
 
-{% if seo_title %}
+{% if page.share_title %}
+  {% assign seo_title = page.share_title | strip_newlines | escape_once %}
+{% elsif seo_title %}
   {% assign seo_title = seo_title | markdownify | strip_html | strip_newlines | escape_once %}
 {% endif %}
 
@@ -122,7 +122,11 @@
 <!-- Open Graph protocol data (https://ogp.me/), used by social media -->
 <meta property="og:locale" content="{{ site.locale | default: "en" }}">
 <meta property="og:site_name" content="{{ site.title }}"> 
-<meta property="og:title" content="{{ page.share_title | default: page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
+{% if page.share_title %}
+  <meta property="og:title" content="{{ seo_title }}">
+{% else %}
+  <meta property="og:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
+{% endif %}
 {% if page.date %}
   <meta property="og:type" content="article">
 {% elsif page.share_image %}
