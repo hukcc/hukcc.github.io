@@ -113,8 +113,8 @@ redirect_from:
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Zhaowen Wang, Shraman Pramanick, Yun Fu</div>
     </div>
     <div class="pub-labels">
-      <span class="pub-topic">Recursive Self-Improvement</span>
-      <span class="pub-topic">Post-Training</span>
+      <span class="pub-topic" data-area="agents">Recursive Self-Improvement</span>
+      <span class="pub-topic" data-area="training">Post-Training</span>
       <span class="internship-badge"><img src="/images/Adobe.png" alt=""> Adobe Research Internship · 2026</span>
     </div>
     <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> GRACE critiques layouts, guides a Codex editing agent, and learns from self-generated preference pairs through iterative GRPO. GRACE-27B reached 83.7% accuracy on DesignJudge.</div>
@@ -133,12 +133,12 @@ redirect_from:
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Yitian Zhang, Yizhou Wang, Jianglin Lu, Qihua Dong, Hailing Wang, Huimin Zeng, Mingyuan Zhang, Yun Fu</div>
     </div>
     <div class="pub-labels">
-      <span class="pub-topic">Multimodal Agents</span>
-      <span class="pub-topic">Efficient Video Understanding</span>
+      <span class="pub-topic" data-area="agents">Multimodal Agents</span>
+      <span class="pub-topic" data-area="video">Efficient Video Understanding</span>
     </div>
     <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> RACER breaks a question into subqueries, retrieves frames with search tools, and refines its queries using visual feedback. Across four video LLMs, it improved accuracy over uniform sampling by 4.3–6.6 percentage points on Video-MME, MLVU, and LongVideoBench.</div>
     <div class="pub-links">
-      <a class="resource-arxiv" href="https://arxiv.org/abs/2610.08954" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv 2610.08954</a>
+      <a class="resource-arxiv" href="https://arxiv.org/abs/2610.08954" title="arXiv 2610.08954" aria-label="arXiv 2610.08954" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
     </div>
   </div>
 
@@ -155,12 +155,12 @@ redirect_from:
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Zhaowen Wang, Simon Jenni, Jing Shi, Yitian Zhang, Yizhou Wang, Yun Fu</div>
     </div>
     <div class="pub-labels">
-      <span class="pub-topic">Mid-Training</span>
+      <span class="pub-topic" data-area="training">Mid-Training</span>
       <span class="internship-badge"><img src="/images/Adobe.png" alt=""> Adobe Research Internship · 2025</span>
     </div>
     <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> MASON links metadata to visual elements and models 3D layout structure. On CoDeLayout, Qwen2.5-VL-7B with MASON achieved 26% higher weighted accuracy than Gemini 2.5 Pro, 20% higher than GPT-5, and 15% higher than GPT-o3.</div>
     <div class="pub-links">
-      <a class="resource-arxiv" href="https://arxiv.org/abs/2608.26716" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv 2608.26716</a>
+      <a class="resource-arxiv" href="https://arxiv.org/abs/2608.26716" title="arXiv 2608.26716" aria-label="arXiv 2608.26716" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/Beyond-Atomic-Layouts/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
       <a class="resource-code" href="https://github.com/hukcc/Beyond-Atomic-Layouts" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
     </div>
@@ -179,11 +179,11 @@ redirect_from:
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Yitian Zhang, Yizhou Wang, Mingyuan Zhang, Liang Shi, Huimin Zeng, Yun Fu</div>
     </div>
     <div class="pub-labels">
-      <span class="pub-topic">Hallucination</span>
+      <span class="pub-topic" data-area="trust">Hallucination</span>
     </div>
     <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> We distinguish dynamic distortion from content fabrication in video LLMs and group benchmarks and mitigation methods by the errors they address.</div>
     <div class="pub-links">
-      <a class="resource-arxiv" href="https://arxiv.org/abs/2604.12944" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv 2604.12944</a>
+      <a class="resource-arxiv" href="https://arxiv.org/abs/2604.12944" title="arXiv 2604.12944" aria-label="arXiv 2604.12944" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-browser" href="https://hukcc.github.io/Awesome-Video-Hallucination/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Interactive Browser</a>
       <a class="resource-code" href="https://github.com/hukcc/Awesome-Video-Hallucination" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>Repository</a>
     </div>
@@ -202,11 +202,11 @@ redirect_from:
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Liang Shi, Yitian Zhang, Yi Xu, Yun Fu</div>
     </div>
     <div class="pub-labels">
-      <span class="pub-topic">Hallucination</span>
+      <span class="pub-topic" data-area="trust">Hallucination</span>
     </div>
     <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> SHIELD targets visual encoder bias and vulnerability with inference-time token edits and adversarial contrastive decoding. It reduced LLaVA-1.5’s object hallucination rate in captions by 27%.</div>
     <div class="pub-links">
-      <a class="resource-arxiv" href="https://arxiv.org/abs/2510.16596" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv 2510.16596</a>
+      <a class="resource-arxiv" href="https://arxiv.org/abs/2510.16596" title="arXiv 2510.16596" aria-label="arXiv 2510.16596" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/SHIELD/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
       <a class="resource-code" href="https://github.com/hukcc/SHIELD" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
     </div>
@@ -225,11 +225,11 @@ redirect_from:
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Yizhou Wang, Yun Fu</div>
     </div>
     <div class="pub-labels">
-      <span class="pub-topic">Efficient Video Understanding</span>
+      <span class="pub-topic" data-area="video">Efficient Video Understanding</span>
     </div>
     <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> D-CoDe adapts image-pretrained models to video by decomposing questions and dynamically compressing frames and tokens. With LLaVA-NeXT-7B, it achieved a 29% relative accuracy gain on egocentric videos.</div>
     <div class="pub-links">
-      <a class="resource-arxiv" href="https://arxiv.org/abs/2510.08818" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv 2510.08818</a>
+      <a class="resource-arxiv" href="https://arxiv.org/abs/2510.08818" title="arXiv 2510.08818" aria-label="arXiv 2510.08818" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/D-CoDe/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
       <a class="resource-code" href="https://github.com/hukcc/D-CoDe" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
     </div>
@@ -248,7 +248,7 @@ redirect_from:
       <div class="pub-authors">Mingyuan Zhang, Yue Bai, Yifan Wang, <strong>Yiyang Huang</strong>, Yun Fu</div>
     </div>
     <div class="pub-labels">
-      <span class="pub-topic">Efficient Fine-Tuning</span>
+      <span class="pub-topic" data-area="training">Efficient Fine-Tuning</span>
     </div>
     <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Mask Fine-Tuning (MFT) learns which connections to switch off while keeping the model’s weights frozen. It outperformed LoRA and full fine-tuning on multiple benchmarks.</div>
     <div class="pub-links">
@@ -269,7 +269,7 @@ redirect_from:
       <div class="pub-authors">Hailing Wang, Jianglin Lu, Xu Ma, <strong>Yiyang Huang</strong>, Yun Fu</div>
     </div>
     <div class="pub-labels">
-      <span class="pub-topic">Efficient Video Understanding</span>
+      <span class="pub-topic" data-area="video">Efficient Video Understanding</span>
     </div>
     <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> StreamVLM adapts offline vision-language models to streaming video. It groups the KV cache by event and uses k-nearest-neighbor search to retrieve events relevant to each question.</div>
   </div>
@@ -435,11 +435,14 @@ redirect_from:
   --card-hover: #FAFDFD;
   --card-shadow: rgba(38,50,56,.115);
   --card-line: #39ADB5;
-  --topic-bg: #F3EEFC;
-  --topic-text: #634497;
-  --topic-border: #C3ADE7;
-  --resource-bg: #E0F3F0;
-  --resource-ink: #006960;
+  --topic-agents: #7043A6;
+  --topic-training: #3759A9;
+  --topic-video: #386938;
+  --topic-trust: #905400;
+  --link-arxiv: #A33254;
+  --link-project: #006B63;
+  --link-code: #3D4C61;
+  --link-review: #325D98;
   --scroll-thumb: #90A4AE;
   --selection: #80CBC440;
   --material-accent: #39ADB5;
@@ -488,11 +491,14 @@ html[data-theme="dark"] {
   --card-hover: #344448;
   --card-shadow: rgba(0,0,0,.24);
   --card-line: #80CBC4;
-  --topic-bg: #41384F;
-  --topic-text: #DCC4FF;
-  --topic-border: #8667AA;
-  --resource-bg: #274746;
-  --resource-ink: #8BE3D5;
+  --topic-agents: #D9B7FF;
+  --topic-training: #A8C5FF;
+  --topic-video: #B8E69C;
+  --topic-trust: #FFD183;
+  --link-arxiv: #FFA9BB;
+  --link-project: #84E1CE;
+  --link-code: #D4DFEF;
+  --link-review: #9FD6FF;
   --scroll-thumb: #6c8692;
   --selection: #80CBC420;
   --material-accent: #80CBC4;
@@ -888,17 +894,18 @@ a.news-item--link.news-item--pinned:hover {
   min-width: 0;
   display: grid;
   grid-template-columns: 5rem minmax(0, 1fr);
-  gap: .4rem .58rem;
-  padding: .65rem;
+  gap: .46rem .6rem;
+  padding: .7rem;
   border: 1px solid var(--home-rule);
-  border-radius: 10px;
+  border-radius: 12px;
+  box-shadow: var(--home-shadow);
   background: var(--home-surface);
   color: var(--global-text-color);
   transition: box-shadow .2s ease, border-color .2s ease;
 }
 .pub-item:is(:hover, :focus-within) {
   background: var(--card-hover);
-  border-color: var(--global-border-color);
+  border-color: var(--tldr-line);
   box-shadow: 0 5px 14px var(--card-shadow);
 }
 .pub-item:target { border-color: var(--material-accent); }
@@ -998,23 +1005,28 @@ a.news-item--link.news-item--pinned:hover {
   display: inline-flex;
   align-items: center;
   gap: .25rem;
-  padding: .12rem .39rem;
+  padding: .12rem .42rem;
   border-radius: 5px;
   font-size: .705rem;
   line-height: 1.5;
   font-weight: 600;
   max-width: 100%;
 }
+/* Topics use a fine outline. The Adobe badge keeps its stronger coral fill. */
+.pub-topic[data-area="agents"]   { color: var(--topic-agents); }
+.pub-topic[data-area="training"] { color: var(--topic-training); }
+.pub-topic[data-area="video"]    { color: var(--topic-video); }
+.pub-topic[data-area="trust"]    { color: var(--topic-trust); }
 .pub-labels > span {
-  color: var(--topic-text);
-  background: var(--topic-bg);
-  box-shadow: inset 0 0 0 1px var(--topic-border);
   text-wrap: balance;
+  background: var(--home-wash);
+  background: color-mix(in srgb, currentColor 7%, var(--home-surface));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 35%, var(--home-surface));
 }
 .pub-labels .internship-badge {
-  --topic-text: var(--work-ink);
-  --topic-bg: var(--work-bg);
-  --topic-border: var(--work-border);
+  color: var(--work-ink);
+  background: var(--work-bg);
+  box-shadow: inset 0 0 0 1px var(--work-border);
   font-weight: 700;
 }
 .internship-badge img { flex: none; width: 1.15em; height: auto; }
@@ -1031,17 +1043,29 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   font-variant-numeric: tabular-nums;
 }
 .tldr-label { font-weight: 650; color: var(--tldr-label); }
-.pub-links a {
-  color: var(--resource-ink);
-  background: var(--resource-bg);
+/* Tinted pills distinguish clickable resources from the outlined topics. */
+.resource-arxiv { --resource-ink: var(--link-arxiv); }
+.resource-project, .resource-browser { --resource-ink: var(--link-project); }
+.resource-code { --resource-ink: var(--link-code); }
+.resource-paper { --resource-ink: var(--link-review); }
+.pub-links { gap: .36rem .42rem; }
+#main .pub-links a {
+  color: var(--resource-ink, var(--global-link-color));
+  background: var(--home-wash);
+  background: color-mix(in srgb, currentColor 12%, var(--home-surface));
+  padding-inline: .6rem;
+  border-radius: 999px;
   white-space: nowrap;
-  min-height: 1.45rem;
+  gap: .32rem;
+  font-weight: 650;
+  min-height: 1.56rem;
+  transition: background-color .15s ease, box-shadow .15s ease;
 }
-.pub-links a i { font-size: 1.08em; }
-.pub-links a .ai-arxiv { font-size: 1.2em; }
+.pub-links a i { font-size: 1.1em; }
+.pub-links a .ai-arxiv { font-size: 1.23em; }
 #main .pub-links a:is(:hover, :focus-visible) {
-  color: var(--resource-ink);
   text-decoration: none;
+  background: color-mix(in srgb, currentColor 16%, var(--home-surface));
   box-shadow: inset 0 0 0 1px currentColor;
 }
 @media (max-width: 720px) {
@@ -1050,7 +1074,7 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   .pub-authors { font-size: .8rem; }
   .pub-tldr { font-size: .85rem; }
   .pub-labels > span, .pub-links a { font-size: .76rem; }
-  .pub-links a { min-height: 1.85rem; }
+  #main .pub-links a { min-height: 1.85rem; }
 }
 @media (max-width: 375px) {
   .pub-item { grid-template-columns: 4.6rem minmax(0, 1fr); }
