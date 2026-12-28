@@ -25,7 +25,7 @@ redirect_from:
   </p>
   <ul class="research-interests">
     <li><strong>Multimodal Agents</strong> · Planning, <a href="#pub-racer" data-paper="RACER" aria-label="Tool Use — RACER">Tool Use</a>, and <a href="#pub-grace" data-paper="GRACE" aria-label="Recursive Self-Improvement (RSI) — GRACE">Recursive Self-Improvement (RSI)</a></li>
-    <li><strong>MLLMs</strong> · Reasoning, Reflection, <a href="#pub-mason" data-paper="MASON" aria-label="Mid-Training — MASON">Mid-Training</a>, and Post-Training</li>
+    <li><strong>MLLMs</strong> · Reasoning, Reflection, <a href="#pub-mason" data-paper="MASON" aria-label="Mid-Training — MASON">Mid-Training</a>, and <a href="#pub-grace" data-paper="GRACE" aria-label="Post-Training — GRACE">Post-Training</a></li>
     <li><strong>Trustworthy MLLMs</strong> · Alignment, Evaluation, <a href="#pub-videollm-hallucination" data-paper="Survey" aria-label="Hallucination Detection — Survey">Hallucination Detection</a> &amp; <a href="#pub-shield" data-paper="SHIELD" aria-label="Mitigation — SHIELD">Mitigation</a></li>
     <li><strong>Efficient MLLMs</strong> · <a href="#pub-mft-vlm" data-paper="MFT" aria-label="Efficient Training — MFT">Efficient Training</a> &amp; Inference, <a href="#pub-dcode" data-paper="D-CoDe" aria-label="Token Compression — D-CoDe">Token Compression</a>, and <a href="#pub-streamvlm" data-paper="StreamVLM" aria-label="Long-Context Modeling — StreamVLM">Long-Context Modeling</a></li>
   </ul>
