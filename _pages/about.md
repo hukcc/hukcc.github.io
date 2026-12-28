@@ -143,7 +143,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_racer.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> RACER uses visual feedback to select frames, improving accuracy by 4.3–6.6 percentage points over uniform sampling.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> RACER uses visual feedback to select frames, improving accuracy by <span class="pub-term">4.3–6.6</span> percentage points over uniform sampling.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2610.08954" title="arXiv 2610.08954" aria-label="arXiv 2610.08954" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
     </div>
@@ -247,7 +247,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_dcode.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> <span class="pub-term">D-CoDe</span> raised <span class="pub-term">LLaVA-NeXT-7B</span> accuracy on EgoSchema from 44.8% to 58.0% without additional training.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> <span class="pub-term">D-CoDe</span> raised <span class="pub-term">LLaVA-NeXT-7B</span> accuracy on EgoSchema from <span class="pub-term">44.8% to 58.0%</span> without additional training.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2510.08818" title="arXiv 2510.08818" aria-label="arXiv 2510.08818" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/D-CoDe/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -1551,7 +1551,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
       grid.style.removeProperty('grid-template-columns');
       if (shift < 1) return pack();
 
-      // Collect both sides of each split before choosing the shortest readable pair.
+      /* Collect both sides of each split before choosing the shortest readable pair. */
       const widths = [half, half - shift / 2, half + shift / 2, half - shift, half + shift];
       const samples = widths.map(width => {
         grid.style.gridTemplateColumns = 'repeat(2, ' + width + 'px)';
@@ -1571,7 +1571,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
           ends[side] += sample.height;
           text += sample.text;
         });
-        // Extra lines count even when they occur in the shorter column.
+        /* Extra lines count even when they occur in the shorter column. */
         const score = Math.max(...ends) + text + Math.abs(widths[left] - half) / 2;
         if (score < best) { best = score; split = widths[left]; }
       }
@@ -1582,7 +1582,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
     grid.classList.add('is-packed');
     const observer = new ResizeObserver(pack);
     cards.forEach(card => observer.observe(card));
-    // Packing changes the grid height. Only a change in available width calls for a new split.
+    /* Packing changes the grid height. Only a change in available width calls for a new split. */
     let lastWidth = grid.getBoundingClientRect().width;
     let fitFrame;
     const scheduleFit = () => {
