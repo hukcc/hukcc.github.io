@@ -66,7 +66,7 @@ redirect_from:
       <span class="news-date">Apr. 2026</span>
       <span class="news-text">Our survey on hallucinations in video LLMs was accepted for publication in <span class="news-venue">Findings of ACL 2026</span>.</span>
     </a>
-    <a id="pub-idea" href="https://doi.org/10.1109/FG67764.2026.11557073" class="news-item news-item--link" target="_blank" rel="noopener noreferrer">
+    <a href="#pub-idea" class="news-item news-item--link">
       <span class="news-date">Apr. 2026</span>
       <span class="news-text">One co-authored paper <em>IDEA</em> accepted by <span class="news-venue">IEEE FG 2026</span></span>
     </a>
@@ -93,7 +93,7 @@ redirect_from:
   </div>
 </div>
 
-<h1 id="research">Research<a class="section-link" href="https://scholar.google.com/citations?user=A0H2ZYQAAAAJ"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a></h1>
+<h1 id="research"><span id="publications"><span id="publications-google-scholar">Research</span></span><a class="section-link" href="https://scholar.google.com/citations?user=A0H2ZYQAAAAJ"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a></h1>
 
 <div class="ongoing-project" id="project-rsi" role="region" aria-labelledby="rsi-title">
   <span class="pub-badge">Ongoing</span>
@@ -116,12 +116,10 @@ redirect_from:
   </div>
 </div>
 
-<h2 id="publications"><span id="publications-google-scholar">Selected Publications</span></h2>
-
-<div class="pub-filter" role="group" aria-label="Filter selected publications">
+<div class="pub-filter" role="group" aria-label="Filter publications">
   <div class="pub-roles" role="radiogroup" aria-label="Authorship">
-    <label><input type="radio" name="pub-role" value="all" checked><span>All</span></label>
-    <label><input type="radio" name="pub-role" value="first"><span>First Author</span></label>
+    <label><input type="radio" name="pub-role" value="all"><span>All</span></label>
+    <label><input type="radio" name="pub-role" value="first" checked><span>First Author</span></label>
     <label><input type="radio" name="pub-role" value="co"><span>Co-author</span></label>
   </div>
   <select class="pub-filter__select" id="pub-filter-status" aria-label="Filter by status">
@@ -139,6 +137,7 @@ redirect_from:
     <option value="efficient-video">Efficient Video Understanding</option>
     <option value="hallucination">Hallucination</option>
     <option value="efficient-fine-tuning">Efficient Fine-Tuning</option>
+    <option value="other">Other</option>
   </select>
   <span class="pub-count" role="status" aria-live="polite"></span>
 </div>
@@ -202,7 +201,7 @@ redirect_from:
 </div>
 
 <div class="pub-item" id="pub-videollm-hallucination" data-first-author="true" data-status="published" data-topic="hallucination">
-  <div class="pub-badge">ACL 2026 (Findings)</div>
+  <div class="pub-badge">ACL 2026</div>
   <div class="pub-thumb">
     <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Distorted or Fabricated? A Survey on Hallucination in Video LLMs" aria-haspopup="dialog">
       <img class="pub-thumb-img" src="/images/pub_arr_hallucination.png" alt="Thumbnail: Video LLM Hallucination Survey paper" onerror="this.style.display='none'">
@@ -242,7 +241,7 @@ redirect_from:
 </div>
 
 <div class="pub-item" id="pub-dcode" data-first-author="true" data-status="published" data-topic="efficient-video">
-  <div class="pub-badge">EMNLP 2025 (Main)</div>
+  <div class="pub-badge">EMNLP 2025</div>
   <div class="pub-thumb">
     <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for D-CoDe: Scaling Image-Pretrained VLMs to Video via Dynamic Compression and Question Decomposition" aria-haspopup="dialog">
       <img class="pub-thumb-img" src="/images/pub_dcode.png" alt="Thumbnail: D-CoDe video understanding paper" onerror="this.style.display='none'">
@@ -257,6 +256,24 @@ redirect_from:
       <a class="resource-arxiv" href="https://arxiv.org/abs/2510.08818" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv 2510.08818</a>
       <a class="resource-project" href="https://hukcc.github.io/D-CoDe/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
       <a class="resource-code" href="https://github.com/hukcc/D-CoDe" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
+    </div>
+  </div>
+</div>
+
+<div class="pub-item" data-first-author="true" data-status="published" data-topic="other">
+  <div class="pub-badge">ACM MM 2021</div>
+  <div class="pub-thumb">
+    <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for CALLip: Lipreading using Contrastive and Attribute Learning" aria-haspopup="dialog">
+      <img class="pub-thumb-img" src="/images/pub_callip.png" alt="Thumbnail: CALLip lipreading paper" onerror="this.style.display='none'">
+      <img class="pub-thumb-preview" src="/images/pub_callip.png" alt="" aria-hidden="true" role="presentation">
+    </button>
+  </div>
+  <div class="pub-content">
+    <div class="pub-title">CALLip: Lipreading using Contrastive and Attribute Learning</div>
+    <div class="pub-authors"><strong>Yiyang Huang</strong>, Xuefeng Liang, Chaowei Fang</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> CALLip uses attribute learning to account for differences in lip movements across speakers and audiovisual contrastive learning to distinguish sounds that look alike on the lips.</div>
+    <div class="pub-links">
+      <a class="resource-paper" href="https://doi.org/10.1145/3474085.3475420" rel="noopener noreferrer"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>Paper</a>
     </div>
   </div>
 </div>
@@ -294,7 +311,60 @@ redirect_from:
   </div>
 </div>
 
-<p class="publication-note">Full publication list is available on <a href="https://scholar.google.com/citations?user=A0H2ZYQAAAAJ">Google Scholar</a>.</p>
+<div class="pub-item" id="pub-maskerade" data-first-author="false" data-status="preprint" data-topic="other">
+  <div class="pub-badge">Preprint</div>
+  <div class="pub-thumb">
+    <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for MASKerade: Token-Routed Mask Experts for Dense-to-MoE Upcycling" aria-haspopup="dialog">
+      <img class="pub-thumb-img" src="/images/pub_maskerade.png" alt="MASKerade framework compared with conventional mixture-of-experts" onerror="this.style.display='none'">
+      <img class="pub-thumb-preview" src="/images/pub_maskerade.png" alt="" aria-hidden="true" role="presentation">
+    </button>
+  </div>
+  <div class="pub-content">
+    <div class="pub-title">MASKerade: Token-Routed Mask Experts for Dense-to-MoE Upcycling</div>
+    <div class="pub-authors">Mingyuan Zhang, Yue Bai, Zhongruo Wang, Yupin Huang, <strong>Yiyang Huang</strong>, Hailing Wang, Huimin Zeng, Yun Fu</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> MASKerade converts a dense model into a mixture of experts by jointly learning sparse masks over frozen feed-forward weights and a router that selects experts for each token.</div>
+    <div class="pub-links">
+      <a class="resource-arxiv" href="https://arxiv.org/abs/2610.07809" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv 2610.07809</a>
+    </div>
+  </div>
+</div>
+
+<div class="pub-item" id="pub-idea" data-first-author="false" data-status="published" data-topic="other">
+  <div class="pub-badge">IEEE FG 2026</div>
+  <div class="pub-thumb">
+    <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Capturing Individual Differences of Facial Expression for Authentic Expression Generation" aria-haspopup="dialog">
+      <img class="pub-thumb-img" src="/images/pub_idea.png" alt="Thumbnail: IDEA facial expression generation paper" onerror="this.style.display='none'">
+      <img class="pub-thumb-preview" src="/images/pub_idea.png" alt="" aria-hidden="true" role="presentation">
+    </button>
+  </div>
+  <div class="pub-content">
+    <div class="pub-title">Capturing Individual Differences of Facial Expression for Authentic Expression Generation</div>
+    <div class="pub-authors">Liang Shi, <strong>Yiyang Huang</strong>, Yun Fu</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> IDEA uses contrastive learning to align facial identity and expression embeddings. It guides diffusion models to generate expressions characteristic of each person.</div>
+    <div class="pub-links">
+      <a class="resource-paper" href="https://doi.org/10.1109/FG67764.2026.11557073" rel="noopener noreferrer"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>Paper</a>
+      <a class="resource-code" href="https://github.com/shiliang26/ID-Expression-Alignment" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
+    </div>
+  </div>
+</div>
+
+<div class="pub-item" data-first-author="false" data-status="published" data-topic="other">
+  <div class="pub-badge">ICASSP 2025</div>
+  <div class="pub-thumb">
+    <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for LipReading for Low-resource Languages by Language Dynamic LoRA" aria-haspopup="dialog">
+      <img class="pub-thumb-img" src="/images/pub_lipreading.png" alt="Thumbnail: LipReading low-resource languages paper" onerror="this.style.display='none'">
+      <img class="pub-thumb-preview" src="/images/pub_lipreading.png" alt="" aria-hidden="true" role="presentation">
+    </button>
+  </div>
+  <div class="pub-content">
+    <div class="pub-title">LipReading for Low-resource Languages by Language Dynamic LoRA</div>
+    <div class="pub-authors">Shuai Zou, Xuefeng Liang, <strong>Yiyang Huang</strong></div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Language Dynamic LoRA learns how to weight visual adapters for each language. It combines shared lip-shape representations with multilingual instruction tuning to improve lipreading in low-resource languages.</div>
+    <div class="pub-links">
+      <a class="resource-paper" href="https://ieeexplore.ieee.org/abstract/document/10889645" rel="noopener noreferrer"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>Paper</a>
+    </div>
+  </div>
+</div>
 
 <div>
   <dialog id="figure-viewer" aria-label="Paper figure">
@@ -877,23 +947,6 @@ a.news-item--link.news-item--pinned:hover {
   }
 }
 
-#main #publications {
-  margin: 1.25rem 0 .65rem;
-  padding: 0;
-  border: 0;
-  color: var(--home-heading);
-  font-size: 1.12rem;
-  letter-spacing: -.02em;
-  line-height: 1.35;
-}
-#main .publication-note {
-  margin: .8rem 0 0;
-  color: var(--global-text-color-light);
-  font-size: .87rem;
-  text-wrap: pretty;
-}
-.publication-note a { font-weight: 600; white-space: nowrap; }
-
 /* Filter by author role, status and topic. */
 .pub-filter {
   display: flex;
@@ -1189,10 +1242,6 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
 @media (max-width: 720px) {
   .pub-links { gap: .35rem; }
   .pub-links a, .internship-badge { font-size: .8rem; min-height: 1.8rem; }
-}
-
-@media (min-width: 901px) {
-  .pub-badge { max-width: 120px; box-sizing: border-box; text-align: center; }
 }
 
 @media (max-width: 900px) {
