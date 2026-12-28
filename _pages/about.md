@@ -121,7 +121,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_grace.jpg?v=panels" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> <span class="pub-term">GRACE-27B</span> learns from <span class="pub-term">self-generated</span> preferences via GRPO, reaching 83.7% accuracy on DesignJudge.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> GRACE critiques a layout, guides a Codex editing agent, and scores the resulting revisions. It uses its own judgments to generate preference pairs for successive rounds of GRPO training. <span class="pub-term">GRACE-27B</span> reached 83.7% accuracy on DesignJudge, close to the 84.2% achieved by non-expert raters.</div>
   </div>
 
   <div class="pub-item" id="pub-racer" data-status="preprint">
@@ -143,7 +143,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_racer.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> RACER uses visual feedback to select frames, improving accuracy by <span class="pub-term">4.3–6.6</span> percentage points over uniform sampling.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> RACER is a reflective agent that breaks a question into search queries, retrieves video frames with a search tool, and uses visual feedback to refine its queries. With a <span class="pub-term">32-frame</span> budget, the four models we tested gained <span class="pub-term">4.3–6.6</span>&nbsp;points over uniform sampling, averaged across <span class="pub-term">Video-MME</span>, MLVU, and LongVideoBench.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2610.08954" title="arXiv 2610.08954" aria-label="arXiv 2610.08954" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
     </div>
@@ -169,7 +169,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> With MASON, <span class="pub-term">Qwen2.5-VL-7B</span> achieved 20% higher accuracy than <span class="pub-term">GPT-5</span> on CoDeLayout.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> To infer which elements of a design belong together, MASON matches design metadata to visible elements and models their 3D layer structure. On CoDeLayout, our benchmark of over 20,000&nbsp;examples, <span class="pub-term">Qwen2.5-VL-7B</span> with MASON achieved 91.66% weighted accuracy, a 20% relative improvement over <span class="pub-term">GPT-5</span>.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2608.26716" title="arXiv 2608.26716" aria-label="arXiv 2608.26716" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/Beyond-Atomic-Layouts/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -195,7 +195,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_arr_hallucination.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Our taxonomy distinguishes dynamic distortion from content fabrication in video LLMs.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> A video model can mistake sitting down for standing up or report a sound that never occurred. Our survey distinguishes dynamic distortion from content fabrication and maps each type of error to the benchmarks that measure it and the methods that address it.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2604.12944" title="arXiv 2604.12944" aria-label="arXiv 2604.12944" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-browser" href="https://hukcc.github.io/Awesome-Video-Hallucination/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Interactive Browser</a>
@@ -221,7 +221,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_shield.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> SHIELD cut the share of hallucinated objects in captions by at least 27% across three model families.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Visual encoders can favor familiar patterns or overreact to small changes in an image, leading models to describe objects that are absent. SHIELD edits visual tokens at inference time and uses adversarial contrastive decoding to reduce these errors. On <span class="pub-term">LLaVA-1.5</span>, it reduced the object hallucination rate in captions by 27% relative to the baseline.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2510.16596" title="arXiv 2510.16596" aria-label="arXiv 2510.16596" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/SHIELD/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -247,7 +247,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_dcode.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> <span class="pub-term">D-CoDe</span> raised <span class="pub-term">LLaVA-NeXT-7B</span> accuracy on EgoSchema from <span class="pub-term">44.8% to 58.0%</span> without additional training.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> <span class="pub-term">D-CoDe</span> adapts models pretrained on images to answer questions about long videos. It breaks a question into subquestions, selects relevant frames, and compresses visual tokens to fit more of the video into the model’s context. Without additional training, <span class="pub-term">D-CoDe</span> raised <span class="pub-term">LLaVA-NeXT-7B’s</span> accuracy on EgoSchema from 44.8% to&nbsp;58.0%.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2510.08818" title="arXiv 2510.08818" aria-label="arXiv 2510.08818" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/D-CoDe/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -273,7 +273,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_mft_vlm.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Learning which connections to disable outperformed LoRA and full <span class="pub-term">fine-tuning</span> on multiple benchmarks.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Mask <span class="pub-term">Fine-Tuning</span> (MFT) adapts a vision-language model to a new task while keeping its pretrained weights frozen. It learns a binary mask that switches off selected connections in the projector and language model. The resulting task-specific subnetworks outperformed both LoRA and full fine-tuning on multiple benchmarks.</div>
     <div class="pub-links">
       <a class="resource-paper" href="https://openreview.net/forum?id=0gHEpzGMuS" rel="noopener noreferrer"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>OpenReview</a>
     </div>
@@ -297,7 +297,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_streamvlm.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> StreamVLM retrieves relevant events from the KV cache to answer questions about streaming video.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> StreamVLM adapts offline vision-language models to answer questions as a video unfolds. It uses optical flow to divide the incoming video into events and stores their representations in the KV&nbsp;cache. When a question arrives, nearest-neighbor search retrieves relevant past events so the model can interpret the current frame in context.</div>
   </div>
 
 </div>
@@ -360,7 +360,7 @@ redirect_from:
           <span>Visiting Student</span>
           <span class="exp-date"><time datetime="2023-09">Sep. 2023</time> – <time datetime="2024-03">Mar. 2024</time></span>
         </div>
-        <div class="exp-supervisor">Supervisor: <a href="https://kdb.iimc.kyoto-u.ac.jp/profile/en.a61c204316cdb5fc.html#display-items_basic-information">Prof. Takatsune Kumada</a></div>
+        <div class="exp-supervisor">Advisor: <a href="https://kdb.iimc.kyoto-u.ac.jp/profile/en.a61c204316cdb5fc.html#display-items_basic-information">Prof. Takatsune Kumada</a></div>
       </div>
     </div>
   </div>
@@ -375,6 +375,7 @@ redirect_from:
           <span>M.S. in Computer Science</span>
           <span class="exp-date"><time datetime="2021-09">Sep. 2021</time> – <time datetime="2024-06">Jun. 2024</time></span>
         </div>
+        <div class="exp-supervisor">Advisor: <a href="https://web.xidian.edu.cn/xliang/en/index.html">Prof. Xuefeng Liang</a></div>
       </div>
       <div class="exp-entry">
         <div class="exp-role">
@@ -909,7 +910,11 @@ a.news-item--link.news-item--pinned:hover {
   gap: .75rem;
   align-items: start;
 }
-.pub-grid.is-packed { grid-auto-rows: 2px; row-gap: 0; }
+.pub-grid.is-packed {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 2px;
+  row-gap: 0;
+}
 .pub-item {
   min-width: 0;
   box-sizing: border-box;
@@ -1065,7 +1070,7 @@ a.news-item--link.news-item--pinned:hover {
   letter-spacing: -.015em;
   color: var(--home-heading);
   overflow-wrap: anywhere;
-  text-wrap: balance;
+  text-wrap: pretty;
 }
 .pub-authors {
   margin-top: .24rem;
@@ -1073,7 +1078,7 @@ a.news-item--link.news-item--pinned:hover {
   line-height: 1.4;
   color: var(--global-text-color-light);
   overflow-wrap: anywhere;
-  text-wrap: balance;
+  text-wrap: pretty;
 }
 .pub-authors strong { color: var(--global-link-color); font-weight: 700; }
 .pub-labels > span, .pub-links a {
@@ -1122,10 +1127,16 @@ a.news-item--link.news-item--pinned:hover {
 .internship-badge img { flex: none; width: 1.15em; height: auto; }
 html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1); }
 .pub-tldr {
+  padding: .42rem .55rem;
+  border-radius: 8px;
+  border: 1px solid var(--tldr-line);
+  border-color: color-mix(in srgb, var(--material-accent) 28%, var(--home-surface));
+  background: var(--home-accent);
+  background: color-mix(in srgb, var(--home-accent) 52%, var(--home-surface));
   font-size: .78rem;
-  line-height: 1.4;
+  line-height: 1.47;
   font-variant-numeric: tabular-nums;
-  text-wrap: balance;
+  text-wrap: pretty;
   overflow-wrap: anywhere;
 }
 .tldr-label {
@@ -1559,79 +1570,107 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
     hidePeek();
   }, true);
 
-  /* Use natural card heights to fill the shorter column, in CV order. */
-  /* Without ResizeObserver the grid falls back to ordinary rows. */
+  /* Keep CV order and align the outer edges. Adjacent cards can trade up to 7.5% of their width. */
   const grid = document.querySelector('.pub-grid');
   if (grid && 'ResizeObserver' in window) {
     const cards = Array.from(grid.children);
-    const spanFor = (height, gap) => Math.ceil((height + gap) / 2);
-    const pack = () => {
-      const gap = parseFloat(getComputedStyle(grid).columnGap);
-      const heights = cards.map(card => card.getBoundingClientRect().height);
-      cards.forEach((card, index) => {
-        const span = 'span ' + spanFor(heights[index], gap);
-        if (card.style.gridRowEnd !== span) card.style.gridRowEnd = span;
-      });
+    const range = document.createRange();
+    const shortLine = el => {
+      range.selectNodeContents(el);
+      const lines = range.getClientRects();
+      const box = el.getBoundingClientRect();
+      if (lines.length < 2) return 0;
+      const tail = lines[lines.length - 1].right - box.left;
+      return Math.max(0, box.width * .35 - tail) * .25;
     };
-    /* Compare a few near-even widths with the real type and figure sizes.
-       The shared column edge stays straight, even when the cards stagger. */
-    const fitColumns = () => {
+    const measure = (card, width, gap) => {
+      const height = card.getBoundingClientRect().height;
+      const figure = card.querySelector('.pub-body').getBoundingClientRect().height;
+      const header = card.querySelector('.pub-meta').getBoundingClientRect().height;
+      const tails = ['.pub-title', '.pub-authors', '.pub-tldr']
+        .reduce((sum, selector) => sum + shortLine(card.querySelector(selector)), 0);
+      return { width, height, rows: Math.ceil((height + gap) / 2),
+        cost: height - figure + 3 * header + tails };
+    };
+    let layout = [];
+    const fit = () => {
       const style = getComputedStyle(grid);
       const gap = parseFloat(style.columnGap);
       const half = (grid.getBoundingClientRect().width - gap) / 2;
       const min = parseFloat(style.getPropertyValue('--pub-min')) *
         parseFloat(getComputedStyle(document.documentElement).fontSize);
-      const shift = Math.min(half * .05, half - min);
-      grid.style.removeProperty('grid-template-columns');
-      if (shift < 1) return pack();
-
-      /* Collect both sides of each split before choosing the shortest readable pair. */
-      const widths = [half, half - shift / 2, half + shift / 2, half - shift, half + shift];
-      const samples = widths.map(width => {
-        grid.style.gridTemplateColumns = 'repeat(2, ' + width + 'px)';
-        return cards.map(card => {
-          const height = card.getBoundingClientRect().height;
-          const figure = card.querySelector('.pub-body').getBoundingClientRect().height;
-          return { height: spanFor(height, gap) * 2, text: height - figure };
+      grid.classList.toggle('is-packed', half >= min);
+      if (half < min) {
+        layout = [];
+        cards.forEach(card => {
+          for (const prop of ['width', 'grid-column', 'grid-row', 'justify-self']) card.style.removeProperty(prop);
         });
-      });
-      let best = Infinity, split = half;
-      for (const [left, right] of [[0,0], [1,2], [2,1], [3,4], [4,3]]) {
-        const ends = [0, 0];
-        let text = 0;
-        cards.forEach((card, i) => {
-          const side = ends[0] <= ends[1] ? 0 : 1;
-          const sample = samples[side ? right : left][i];
-          ends[side] += sample.height;
-          text += sample.text;
-        });
-        /* Extra lines count even when they occur in the shorter column. */
-        const score = Math.max(...ends) + text + Math.abs(widths[left] - half) / 2;
-        if (score < best) { best = score; split = widths[left]; }
+        return;
       }
-      grid.style.gridTemplateColumns = split + 'px minmax(0, 1fr)';
-      pack();
+
+      /* Batch writes so each width costs a single layout pass. */
+      const step = half * .025;
+      const samples = [0, 1, -1, 2, -2, 3, -3].map(offset => {
+        const width = half + offset * step;
+        cards.forEach(card => { card.style.width = width + 'px'; });
+        return cards.map(card => measure(card, width, gap));
+      });
+
+      /* Only the last card in the opposite column can overlap the next one.
+         Compare nearby fits, keeping the center gutter clear and nearly uniform. */
+      let fits = [{ ends: [0, 0], edges: [0, 0], cost: 0, items: [] }];
+      cards.forEach((card, i) => {
+        const next = [];
+        for (const fit of fits) {
+          const side = fit.ends[0] <= fit.ends[1] ? 0 : 1;
+          const start = fit.ends[side];
+          for (const sample of samples) {
+            const item = sample[i];
+            const delta = item.width - half;
+            const spare = start < fit.ends[1-side] ? -fit.edges[1-side] - delta : 0;
+            if (spare < -.01 || spare > 2 * step + .01) continue;
+            const ends = fit.ends.slice(), edges = fit.edges.slice();
+            ends[side] = start + item.rows;
+            edges[side] = delta;
+            const cost = fit.cost + item.cost + .14 * Math.abs(delta) + .85 * spare;
+            next.push({ ends, edges, cost, score: cost + 1.5 * Math.max(...ends),
+              items: [...fit.items, { ...item, side, start }] });
+          }
+        }
+        fits = next.sort((a, b) => a.score - b.score).slice(0, 24);
+      });
+      layout = fits[0].items;
+      cards.forEach((card, index) => {
+        const { width, side, start, rows } = layout[index];
+        card.style.width = width + 'px';
+        card.style.justifySelf = side ? 'end' : 'start';
+        card.style.gridColumn = String(side + 1);
+        card.style.gridRow = (start + 1) + ' / span ' + rows;
+      });
     };
-    pack();
-    grid.classList.add('is-packed');
-    const observer = new ResizeObserver(pack);
-    cards.forEach(card => observer.observe(card));
-    /* Packing changes the grid height. Only a change in available width calls for a new split. */
-    let lastWidth = grid.getBoundingClientRect().width;
-    let fitFrame;
+    let frame;
     const scheduleFit = () => {
-      cancelAnimationFrame(fitFrame);
-      fitFrame = requestAnimationFrame(fitColumns);
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(fit);
     };
-    const sizing = new ResizeObserver(([entry]) => {
-      const width = entry.contentRect.width;
-      if (width === lastWidth) return;
-      lastWidth = width;
-      scheduleFit();
+    let lastWidth = grid.getBoundingClientRect().width;
+    const observer = new ResizeObserver(entries => {
+      for (const entry of entries) {
+        if (entry.target === grid) {
+          if (entry.contentRect.width === lastWidth) continue;
+          lastWidth = entry.contentRect.width;
+        } else {
+          const item = layout[cards.indexOf(entry.target)];
+          if (!item || Math.abs(entry.target.getBoundingClientRect().height - item.height) < .5) continue;
+        }
+        scheduleFit();
+        break;
+      }
     });
-    sizing.observe(grid);
+    fit();
+    observer.observe(grid);
+    cards.forEach(card => observer.observe(card));
     if (document.fonts) document.fonts.ready.then(scheduleFit);
-    else scheduleFit();
   }
 
   const viewer = document.getElementById('figure-viewer');
