@@ -112,7 +112,7 @@ redirect_from:
       <div class="pub-title">When Plausibility Fails: Learning Human-Aligned Layout Evaluation with VLMs</div>
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Zhaowen Wang, Shraman Pramanick, Yun Fu</div>
     </div>
-    <div class="pub-body" data-figure="portrait">
+    <div class="pub-body" data-figure="panels">
       <div class="pub-copy">
         <div class="pub-work">
           <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
@@ -121,6 +121,7 @@ redirect_from:
       </div>
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for When Plausibility Fails: Learning Human-Aligned Layout Evaluation with VLMs" aria-haspopup="dialog">
         <img class="pub-thumb-img" src="/images/pub_grace.jpg?v=panels" alt="GRACE teaser comparing human-designed posters with alternative layouts and showing how human and model preferences differ." onerror="this.style.display='none'">
+        <img class="pub-thumb-panel" src="/images/pub_grace.jpg?v=panels" alt="" aria-hidden="true">
         <img class="pub-thumb-preview" src="/images/pub_grace.jpg?v=panels" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
@@ -163,7 +164,7 @@ redirect_from:
       <div class="pub-title">Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models</div>
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Zhaowen Wang, Simon Jenni, Jing Shi, Yitian Zhang, Yizhou Wang, Yun Fu</div>
     </div>
-    <div class="pub-body" data-figure="square">
+    <div class="pub-body" data-figure="panels">
       <div class="pub-copy">
         <div class="pub-work">
           <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
@@ -172,6 +173,7 @@ redirect_from:
       </div>
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models" aria-haspopup="dialog">
         <img class="pub-thumb-img" src="/images/beyondatomiclayout.png" alt="Thumbnail: Beyond Atomic Layouts paper" onerror="this.style.display='none'">
+        <img class="pub-thumb-panel" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true">
         <img class="pub-thumb-preview" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
@@ -940,24 +942,18 @@ a.news-item--link.news-item--pinned:hover {
   box-shadow: 0 5px 14px var(--card-shadow);
 }
 .pub-item:target { border-color: var(--material-accent); }
-/* Reserve a separate column for the figure so every summary line has the same measure. */
+/* Every summary uses the full card width, with the figure in its own row. */
 .pub-body {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 30%;
-  align-items: center;
-  gap: .6rem;
-}
-.pub-copy { min-width: 0; }
-.pub-body[data-figure="portrait"] { grid-template-columns: minmax(0, 1fr) 23%; }
-.pub-body[data-figure="landscape"] { grid-template-columns: minmax(0, 1fr) 36%; }
-.pub-body[data-figure="wide"] {
   grid-template-columns: minmax(0, 1fr);
   gap: .36rem;
 }
 #main .pub-thumb-link {
   display: block;
   position: relative;
-  width: 100%;
+  justify-self: center;
+  width: fit-content;
+  max-width: 100%;
   min-width: 0;
   box-sizing: border-box;
   margin: 0;
@@ -971,11 +967,39 @@ a.news-item--link.news-item--pinned:hover {
 #main .pub-thumb-link:is(:hover, :focus-visible) { border-color: var(--material-accent); }
 .pub-thumb-img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
   max-height: 5.1rem;
   object-fit: contain;
   border-radius: 4px;
+}
+.pub-body[data-figure="landscape"] .pub-thumb-img { max-height: 5.8rem; }
+.pub-body[data-figure="square"] .pub-thumb-img { max-height: 6.5rem; }
+/* Split at the original white gutters (source pixels). The viewer uses the whole image. */
+#pub-grace { --panel-width: 1280; --upper: 603; --lower: 937; }
+#pub-mason { --panel-width: 2134; --upper: 777; --lower: 1023; }
+#main .pub-body[data-figure="panels"] .pub-thumb-link {
+  display: flex;
+  align-items: center;
+  gap: .24rem;
+  width: min(100%, 22rem);
+}
+.pub-body[data-figure="panels"] .pub-thumb-img,
+.pub-thumb-panel {
+  flex: var(--lower) 1 0px;
+  min-width: 0;
+  max-height: none;
+  height: auto;
+  aspect-ratio: var(--panel-width) / var(--upper);
+  object-fit: cover;
+  object-position: top;
+  border-radius: 3px;
+}
+.pub-thumb-panel {
+  flex-grow: var(--upper);
+  aspect-ratio: var(--panel-width) / var(--lower);
+  object-position: bottom;
 }
 .pub-thumb-preview {
   display: none;
@@ -1119,10 +1143,6 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   .pub-tldr { font-size: .86rem; }
   .pub-labels > span, .pub-work > span, #main .pub-links a { font-size: .75rem; }
   #main .pub-links a { min-height: 1.9rem; }
-}
-
-@media (max-width: 360px) {
-  .pub-body:not([data-figure="wide"]) { grid-template-columns: minmax(0, 1fr) 27%; gap: .42rem; }
 }
 
 #figure-viewer {
