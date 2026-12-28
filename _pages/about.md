@@ -113,7 +113,7 @@ redirect_from:
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Zhaowen Wang, Shraman Pramanick, Yun Fu</div>
     </div>
     <div class="pub-work">
-      <span class="internship-badge"><img src="/images/Adobe.png" alt=""> Adobe Research Internship · 2026</span>
+      <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
     </div>
     <div class="pub-body" data-figure="portrait">
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for When Plausibility Fails: Learning Human-Aligned Layout Evaluation with VLMs" aria-haspopup="dialog">
@@ -160,7 +160,7 @@ redirect_from:
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Zhaowen Wang, Simon Jenni, Jing Shi, Yitian Zhang, Yizhou Wang, Yun Fu</div>
     </div>
     <div class="pub-work">
-      <span class="internship-badge"><img src="/images/Adobe.png" alt=""> Adobe Research Internship · 2025</span>
+      <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
     </div>
     <div class="pub-body" data-figure="square">
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models" aria-haspopup="dialog">
