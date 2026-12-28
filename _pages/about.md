@@ -104,6 +104,7 @@ redirect_from:
     <div class="pub-meta">
       <div class="pub-badge">Under review</div>
       <div class="pub-labels">
+        <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
         <span class="pub-topic" data-area="agents">Recursive Self-Improvement</span>
         <span class="pub-topic" data-area="training">Post-Training</span>
       </div>
@@ -113,12 +114,6 @@ redirect_from:
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Zhaowen Wang, Shraman Pramanick, Yun Fu</div>
     </div>
     <div class="pub-body" data-figure="panels">
-      <div class="pub-copy">
-        <div class="pub-work">
-          <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
-        </div>
-        <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> GRACE-27B learns from self-generated preferences via GRPO, reaching 83.7% accuracy on DesignJudge.</div>
-      </div>
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for When Plausibility Fails: Learning Human-Aligned Layout Evaluation with VLMs" aria-haspopup="dialog">
         <img class="pub-thumb-img" src="/images/pub_grace.jpg?v=panels" alt="GRACE teaser comparing human-designed posters with alternative layouts and showing how human and model preferences differ." onerror="this.style.display='none'">
         <img class="pub-thumb-panel" src="/images/pub_grace.jpg?v=panels" alt="" aria-hidden="true">
@@ -140,9 +135,6 @@ redirect_from:
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Yitian Zhang, Yizhou Wang, Jianglin Lu, Qihua Dong, Hailing Wang, Huimin Zeng, Mingyuan Zhang, Yun Fu</div>
     </div>
     <div class="pub-body" data-figure="wide">
-      <div class="pub-copy">
-        <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> RACER uses visual feedback to select frames, improving accuracy by 4.3–6.6 percentage points over uniform sampling.</div>
-      </div>
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for RACER: Reflective Agent Coupling Query Interpretation and Tool-Based Retrieval for Frame Selection in Long Video Understanding" aria-haspopup="dialog">
         <img class="pub-thumb-img" src="/images/pub_racer.png" alt="RACER framework: query comprehension, tool-based retrieval, and reflection" onerror="this.style.display='none'">
         <img class="pub-thumb-preview" src="/images/pub_racer.png" alt="" aria-hidden="true" role="presentation">
@@ -157,6 +149,7 @@ redirect_from:
     <div class="pub-meta">
       <div class="pub-badge">ECCV 2026</div>
       <div class="pub-labels">
+        <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
         <span class="pub-topic" data-area="training">Mid-Training</span>
       </div>
     </div>
@@ -165,12 +158,6 @@ redirect_from:
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Zhaowen Wang, Simon Jenni, Jing Shi, Yitian Zhang, Yizhou Wang, Yun Fu</div>
     </div>
     <div class="pub-body" data-figure="panels">
-      <div class="pub-copy">
-        <div class="pub-work">
-          <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
-        </div>
-        <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> With MASON, Qwen2.5-VL-7B achieved 20% higher accuracy than GPT-5 on CoDeLayout.</div>
-      </div>
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models" aria-haspopup="dialog">
         <img class="pub-thumb-img" src="/images/beyondatomiclayout.png" alt="Thumbnail: Beyond Atomic Layouts paper" onerror="this.style.display='none'">
         <img class="pub-thumb-panel" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true">
@@ -196,9 +183,6 @@ redirect_from:
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Yitian Zhang, Yizhou Wang, Mingyuan Zhang, Liang Shi, Huimin Zeng, Yun Fu</div>
     </div>
     <div class="pub-body" data-figure="wide">
-      <div class="pub-copy">
-        <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Our taxonomy distinguishes dynamic distortion from content fabrication in video LLMs.</div>
-      </div>
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Distorted or Fabricated? A Survey on Hallucination in Video LLMs" aria-haspopup="dialog">
         <img class="pub-thumb-img" src="/images/pub_arr_hallucination.png" alt="Thumbnail: Video LLM Hallucination Survey paper" onerror="this.style.display='none'">
         <img class="pub-thumb-preview" src="/images/pub_arr_hallucination.png" alt="" aria-hidden="true" role="presentation">
@@ -222,10 +206,7 @@ redirect_from:
       <div class="pub-title">SHIELD: Suppressing Hallucinations in LVLM Encoders via Bias and Vulnerability Defense</div>
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Liang Shi, Yitian Zhang, Yi Xu, Yun Fu</div>
     </div>
-    <div class="pub-body" data-figure="landscape">
-      <div class="pub-copy">
-        <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> SHIELD cut the share of hallucinated objects in captions by at least 27% across three model families.</div>
-      </div>
+    <div class="pub-body" data-figure="full">
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for SHIELD: Suppressing Hallucinations in LVLM Encoders via Bias and Vulnerability Defense" aria-haspopup="dialog">
         <img class="pub-thumb-img" src="/images/pub_shield.png" alt="Thumbnail: SHIELD hallucination mitigation paper" onerror="this.style.display='none'">
         <img class="pub-thumb-preview" src="/images/pub_shield.png" alt="" aria-hidden="true" role="presentation">
@@ -249,10 +230,7 @@ redirect_from:
       <div class="pub-title">D-CoDe: Scaling Image-Pretrained VLMs to Video via Dynamic Compression and Question Decomposition</div>
       <div class="pub-authors"><strong>Yiyang Huang</strong>, Yizhou Wang, Yun Fu</div>
     </div>
-    <div class="pub-body" data-figure="square">
-      <div class="pub-copy">
-        <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> D-CoDe raised LLaVA-NeXT-7B accuracy on EgoSchema from 44.8% to 58.0% without additional training.</div>
-      </div>
+    <div class="pub-body" data-figure="full">
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for D-CoDe: Scaling Image-Pretrained VLMs to Video via Dynamic Compression and Question Decomposition" aria-haspopup="dialog">
         <img class="pub-thumb-img" src="/images/pub_dcode.png" alt="Thumbnail: D-CoDe video understanding paper" onerror="this.style.display='none'">
         <img class="pub-thumb-preview" src="/images/pub_dcode.png" alt="" aria-hidden="true" role="presentation">
@@ -277,9 +255,6 @@ redirect_from:
       <div class="pub-authors">Mingyuan Zhang, Yue Bai, Yifan Wang, <strong>Yiyang Huang</strong>, Yun Fu</div>
     </div>
     <div class="pub-body" data-figure="landscape">
-      <div class="pub-copy">
-        <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Learning which connections to disable outperformed LoRA and full fine-tuning on multiple benchmarks.</div>
-      </div>
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models" aria-haspopup="dialog">
         <img class="pub-thumb-img" src="/images/pub_mft_vlm.png" alt="Thumbnail: Rethinking Fine-Tuning for VLMs paper" onerror="this.style.display='none'">
         <img class="pub-thumb-preview" src="/images/pub_mft_vlm.png" alt="" aria-hidden="true" role="presentation">
@@ -302,9 +277,6 @@ redirect_from:
       <div class="pub-authors">Hailing Wang, Jianglin Lu, Xu Ma, <strong>Yiyang Huang</strong>, Yun Fu</div>
     </div>
     <div class="pub-body" data-figure="wide">
-      <div class="pub-copy">
-        <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> StreamVLM retrieves relevant events from the KV cache to answer questions about streaming video.</div>
-      </div>
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for StreamVLM: Adapting Offline Vision-Language Models for Streaming Understanding" aria-haspopup="dialog">
         <img class="pub-thumb-img" src="/images/pub_streamvlm.png" alt="Thumbnail: StreamVLM paper" onerror="this.style.display='none'">
         <img class="pub-thumb-preview" src="/images/pub_streamvlm.png" alt="" aria-hidden="true" role="presentation">
@@ -512,7 +484,6 @@ redirect_from:
   --review-bg: #EFF1F2;
   --review-text: #536D79;
   --tldr-line: #9CD6DA;
-  --tldr-label: #257076;
 
   --work-bg: #FFE2DC;
   --work-ink: #A42420;
@@ -563,7 +534,6 @@ html[data-theme="dark"] {
   --review-bg: #3A484E;
   --review-text: #B2CCD6;
   --tldr-line: #6097AD;
-  --tldr-label: #89DDFF;
 
   --work-bg: #512A28;
   --work-ink: #FFD0BA;
@@ -942,11 +912,9 @@ a.news-item--link.news-item--pinned:hover {
   box-shadow: 0 5px 14px var(--card-shadow);
 }
 .pub-item:target { border-color: var(--material-accent); }
-/* Every summary uses the full card width, with the figure in its own row. */
 .pub-body {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: .36rem;
 }
 #main .pub-thumb-link {
   display: block;
@@ -975,7 +943,14 @@ a.news-item--link.news-item--pinned:hover {
   border-radius: 4px;
 }
 .pub-body[data-figure="landscape"] .pub-thumb-img { max-height: 5.8rem; }
-.pub-body[data-figure="square"] .pub-thumb-img { max-height: 6.5rem; }
+/* Keep continuous diagrams intact at the same width as multi-panel previews. */
+#main .pub-body:is([data-figure="full"], [data-figure="panels"]) .pub-thumb-link {
+  width: min(100%, 22rem);
+}
+.pub-body[data-figure="full"] .pub-thumb-img {
+  width: 100%;
+  max-height: none;
+}
 /* Split at the original white gutters (source pixels). The viewer uses the whole image. */
 #pub-grace { --panel-width: 1280; --upper: 603; --lower: 937; }
 #pub-mason { --panel-width: 2134; --upper: 777; --lower: 1023; }
@@ -983,7 +958,6 @@ a.news-item--link.news-item--pinned:hover {
   display: flex;
   align-items: center;
   gap: .24rem;
-  width: min(100%, 22rem);
 }
 .pub-body[data-figure="panels"] .pub-thumb-img,
 .pub-thumb-panel {
@@ -1067,7 +1041,7 @@ a.news-item--link.news-item--pinned:hover {
   overflow-wrap: anywhere;
 }
 .pub-authors strong { color: var(--home-heading); }
-.pub-labels > span, .pub-work > span, .pub-links a {
+.pub-labels > span, .pub-links a {
   display: inline-flex;
   align-items: center;
   gap: .25rem;
@@ -1079,7 +1053,6 @@ a.news-item--link.news-item--pinned:hover {
   max-width: 100%;
 }
 .pub-labels > span { font-size: .65rem; padding: .11rem .34rem; }
-.pub-work { display: flex; margin-bottom: .28rem; }
 /* Topics use a fine outline. The Adobe badge keeps its stronger coral fill. */
 .pub-topic[data-area="agents"]   { color: var(--topic-agents); }
 .pub-topic[data-area="training"] { color: var(--topic-training); }
@@ -1091,7 +1064,8 @@ a.news-item--link.news-item--pinned:hover {
   background: color-mix(in srgb, currentColor 7%, var(--home-surface));
   box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 35%, var(--home-surface));
 }
-.pub-work .internship-badge {
+.pub-labels .internship-badge {
+  white-space: nowrap;
   color: var(--work-ink);
   background: var(--work-bg);
   box-shadow: inset 0 0 0 1px var(--work-border);
@@ -1099,14 +1073,6 @@ a.news-item--link.news-item--pinned:hover {
 }
 .internship-badge img { flex: none; width: 1.15em; height: auto; }
 html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1); }
-.pub-tldr {
-  color: var(--global-text-color);
-  font-size: .79rem;
-  line-height: 1.4;
-  overflow-wrap: anywhere;
-  font-variant-numeric: tabular-nums;
-}
-.tldr-label { font-weight: 650; color: var(--tldr-label); }
 /* Tinted pills distinguish clickable resources from the outlined topics. */
 .resource-arxiv { --resource-ink: var(--link-arxiv); }
 .resource-project, .resource-browser { --resource-ink: var(--link-project); }
@@ -1140,8 +1106,7 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   .pub-item { padding: .7rem; }
   .pub-title { font-size: .98rem; }
   .pub-authors { font-size: .81rem; }
-  .pub-tldr { font-size: .86rem; }
-  .pub-labels > span, .pub-work > span, #main .pub-links a { font-size: .75rem; }
+  .pub-labels > span, #main .pub-links a { font-size: .75rem; }
   #main .pub-links a { min-height: 1.9rem; }
 }
 
