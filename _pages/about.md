@@ -314,8 +314,8 @@ redirect_from:
     <div class="exp-entries">
       <div class="exp-entry">
         <div class="exp-role">
-          <span>Ph.D. in Computer Engineering <span class="exp-expected">(expected <time datetime="2029-05">May 2029</time>)</span></span>
-          <span class="exp-date"><time datetime="2024-09">Sep. 2024</time> – Present</span>
+          <span>Ph.D. in Computer Engineering</span>
+          <span class="exp-date"><time datetime="2024-09">Sep. 2024</time> – Present <span class="exp-expected">(expected <time datetime="2029-05">May 2029</time>)</span></span>
         </div>
         <div class="exp-supervisor"><span class="exp-lab"><a href="https://fulab.sites.northeastern.edu/">SMILE Lab</a></span>Advisor: <a href="https://www1.ece.neu.edu/~yunfu/">Prof. Yun Raymond Fu</a></div>
       </div>
@@ -325,7 +325,7 @@ redirect_from:
     <div class="exp-media">
       <img src="/images/Adobe.png" alt="Adobe Research">
     </div>
-    <div class="exp-org" id="adobe-2025"><a href="https://research.adobe.com/">Adobe Research</a></div>
+    <div class="exp-org" id="adobe-2025"><a href="https://research.adobe.com/">Adobe Research</a> <span class="exp-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>San Jose, CA</span></div>
     <div class="exp-entries">
       <div class="exp-entry">
         <div class="exp-role">
@@ -1203,7 +1203,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
-#northeastern .exp-date { color: var(--global-link-color); }
+#northeastern .exp-date { color: var(--global-link-color); white-space: normal; }
 .exp-supervisor {
   margin-top: .09rem;
   font-size: .78rem;
