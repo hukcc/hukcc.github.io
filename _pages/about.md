@@ -121,6 +121,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_grace.jpg?v=panels" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> GRACE-27B learns from self-generated preferences via GRPO, reaching 83.7% accuracy on DesignJudge.</div>
   </div>
 
   <div class="pub-item" id="pub-racer" data-status="preprint">
@@ -142,6 +143,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_racer.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> RACER uses visual feedback to select frames, improving accuracy by 4.3–6.6 percentage points over uniform sampling.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2610.08954" title="arXiv 2610.08954" aria-label="arXiv 2610.08954" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
     </div>
@@ -167,6 +169,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> With MASON, Qwen2.5-VL-7B achieved 20% higher accuracy than GPT-5 on CoDeLayout.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2608.26716" title="arXiv 2608.26716" aria-label="arXiv 2608.26716" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/Beyond-Atomic-Layouts/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -192,6 +195,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_arr_hallucination.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Our taxonomy distinguishes dynamic distortion from content fabrication in video LLMs.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2604.12944" title="arXiv 2604.12944" aria-label="arXiv 2604.12944" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-browser" href="https://hukcc.github.io/Awesome-Video-Hallucination/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Interactive Browser</a>
@@ -217,6 +221,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_shield.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> SHIELD cut the share of hallucinated objects in captions by at least 27% across three model families.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2510.16596" title="arXiv 2510.16596" aria-label="arXiv 2510.16596" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/SHIELD/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -242,6 +247,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_dcode.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> D-CoDe raised LLaVA-NeXT-7B accuracy on EgoSchema from 44.8% to 58.0% without additional training.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2510.08818" title="arXiv 2510.08818" aria-label="arXiv 2510.08818" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/D-CoDe/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -267,6 +273,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_mft_vlm.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Learning which connections to disable outperformed LoRA and full fine-tuning on multiple benchmarks.</div>
     <div class="pub-links">
       <a class="resource-paper" href="https://openreview.net/forum?id=0gHEpzGMuS" rel="noopener noreferrer"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>OpenReview</a>
     </div>
@@ -290,6 +297,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_streamvlm.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> StreamVLM retrieves relevant events from the KV cache to answer questions about streaming video.</div>
   </div>
 
 </div>
@@ -899,8 +907,8 @@ a.news-item--link.news-item--pinned:hover {
   min-width: 0;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: .48rem;
-  padding: .74rem .76rem;
+  gap: .44rem;
+  padding: .72rem .76rem;
   border: 1px solid var(--home-rule);
   border-radius: 12px;
   box-shadow: var(--home-shadow);
@@ -1075,6 +1083,18 @@ a.news-item--link.news-item--pinned:hover {
 }
 .internship-badge img { flex: none; width: 1.15em; height: auto; }
 html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1); }
+.pub-tldr {
+  font-size: .78rem;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+.tldr-label {
+  color: var(--global-link-color);
+  font-weight: 700;
+  white-space: nowrap;
+}
 /* Tinted pills distinguish clickable resources from the outlined topics. */
 .resource-arxiv { --resource-ink: var(--link-arxiv); }
 .resource-project, .resource-browser { --resource-ink: var(--link-project); }
@@ -1108,6 +1128,7 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   .pub-item { padding: .7rem; }
   .pub-title { font-size: .98rem; }
   .pub-authors { font-size: .81rem; }
+  .pub-tldr { font-size: .86rem; }
   .pub-labels > span, #main .pub-links a { font-size: .75rem; }
   #main .pub-links a { min-height: 1.9rem; }
 }
