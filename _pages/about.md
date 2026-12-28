@@ -1397,8 +1397,8 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
     hidePeek();
   }, true);
 
-  // Use natural card heights to fill the shorter column, in CV order.
-  // Without ResizeObserver the grid falls back to ordinary rows.
+  /* Use natural card heights to fill the shorter column, in CV order. */
+  /* Without ResizeObserver the grid falls back to ordinary rows. */
   const grid = document.querySelector('.pub-grid');
   if (grid && 'ResizeObserver' in window) {
     const cards = Array.from(grid.children);
@@ -1433,7 +1433,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
     button.addEventListener('mouseenter', function () {
       const box = button.getBoundingClientRect();
       const preview = button.querySelector('.pub-thumb-preview');
-      // Put the preview on the side with more space, even for the right column.
+      /* Put the preview on the side with more space, even for the right column. */
       const left = box.left > document.documentElement.clientWidth - box.right;
       const room = left ? box.left : document.documentElement.clientWidth - box.right;
       preview.style.maxWidth = Math.min(room - 24, window.innerWidth * .53) + 'px';
