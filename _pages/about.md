@@ -42,10 +42,6 @@ redirect_from:
     <span class="news-text">Paper list of Video LLM hallucination. Welcome to Star and Contribute!</span>
   </a>
   <div class="news-scroll" role="region" aria-label="Recent news" tabindex="0">
-    <a href="#contact" class="news-item news-item--link">
-      <span class="news-date">Dec. 2026</span>
-      <span class="news-text">I’m exploring <span class="news-venue">Recursive Self-Improvement (RSI)</span> in agents. Reach out if you’d like to collaborate!</span>
-    </a>
     <a href="#pub-mft-vlm" class="news-item news-item--link">
       <span class="news-date">Dec. 2026</span>
       <span class="news-text">Our paper <em>Rethinking Fine-Tuning</em> was accepted to <span class="news-venue">ICLR 2027</span>.</span>
