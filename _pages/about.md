@@ -102,7 +102,7 @@ redirect_from:
 
   <div class="pub-item" id="pub-grace" data-status="under-review">
     <div class="pub-meta">
-      <div class="pub-badge">Under review</div>
+      <div class="pub-badge"><i class="fa-regular fa-clock" aria-hidden="true"></i>Under review</div>
       <div class="pub-labels">
         <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
         <span class="pub-topic" data-area="agents">Recursive Self-Improvement</span>
@@ -111,12 +111,13 @@ redirect_from:
     </div>
     <div class="pub-content">
       <div class="pub-title">When Plausibility Fails: Learning Human-Aligned Layout Evaluation with VLMs</div>
-      <div class="pub-authors"><strong>Yiyang Huang</strong>, Zhaowen Wang, Shraman Pramanick, Yun Fu</div>
+      <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Zhaowen&nbsp;Wang, Shraman&nbsp;Pramanick, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="panels">
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for When Plausibility Fails: Learning Human-Aligned Layout Evaluation with VLMs" aria-haspopup="dialog">
         <img class="pub-thumb-img" src="/images/pub_grace.jpg?v=panels" alt="GRACE teaser comparing human-designed posters with alternative layouts and showing how human and model preferences differ." onerror="this.style.display='none'">
         <img class="pub-thumb-panel" src="/images/pub_grace.jpg?v=panels" alt="" aria-hidden="true">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
         <img class="pub-thumb-preview" src="/images/pub_grace.jpg?v=panels" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
@@ -124,7 +125,7 @@ redirect_from:
 
   <div class="pub-item" id="pub-racer" data-status="preprint">
     <div class="pub-meta">
-      <div class="pub-badge" id="pub-scout">Preprint</div>
+      <div class="pub-badge" id="pub-scout"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>Preprint</div>
       <div class="pub-labels">
         <span class="pub-topic" data-area="agents">Multimodal Agents</span>
         <span class="pub-topic" data-area="video">Efficient Video Understanding</span>
@@ -132,11 +133,12 @@ redirect_from:
     </div>
     <div class="pub-content">
       <div class="pub-title">RACER: Reflective Agent Coupling Query Interpretation and Tool-Based Retrieval for Frame Selection in Long Video Understanding</div>
-      <div class="pub-authors"><strong>Yiyang Huang</strong>, Yitian Zhang, Yizhou Wang, Jianglin Lu, Qihua Dong, Hailing Wang, Huimin Zeng, Mingyuan Zhang, Yun Fu</div>
+      <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Yitian&nbsp;Zhang, Yizhou&nbsp;Wang, Jianglin&nbsp;Lu, Qihua&nbsp;Dong, Hailing&nbsp;Wang, Huimin&nbsp;Zeng, Mingyuan&nbsp;Zhang, Yun&nbsp;Fu</div>
     </div>
-    <div class="pub-body" data-figure="wide">
+    <div class="pub-body" data-figure="full">
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for RACER: Reflective Agent Coupling Query Interpretation and Tool-Based Retrieval for Frame Selection in Long Video Understanding" aria-haspopup="dialog">
-        <img class="pub-thumb-img" src="/images/pub_racer.png" alt="RACER framework: query comprehension, tool-based retrieval, and reflection" onerror="this.style.display='none'">
+        <img class="pub-thumb-img" width="2000" height="481" src="/images/pub_racer.png" alt="RACER framework: query comprehension, tool-based retrieval, and reflection" onerror="this.style.display='none'">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
         <img class="pub-thumb-preview" src="/images/pub_racer.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
@@ -147,7 +149,7 @@ redirect_from:
 
   <div class="pub-item" id="pub-mason" data-status="published">
     <div class="pub-meta">
-      <div class="pub-badge">ECCV 2026</div>
+      <div class="pub-badge"><i class="fa-solid fa-book-open" aria-hidden="true"></i>ECCV 2026</div>
       <div class="pub-labels">
         <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
         <span class="pub-topic" data-area="training">Mid-Training</span>
@@ -155,12 +157,13 @@ redirect_from:
     </div>
     <div class="pub-content">
       <div class="pub-title">Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models</div>
-      <div class="pub-authors"><strong>Yiyang Huang</strong>, Zhaowen Wang, Simon Jenni, Jing Shi, Yitian Zhang, Yizhou Wang, Yun Fu</div>
+      <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Zhaowen&nbsp;Wang, Simon&nbsp;Jenni, Jing&nbsp;Shi, Yitian&nbsp;Zhang, Yizhou&nbsp;Wang, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="panels">
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models" aria-haspopup="dialog">
         <img class="pub-thumb-img" src="/images/beyondatomiclayout.png" alt="Thumbnail: Beyond Atomic Layouts paper" onerror="this.style.display='none'">
         <img class="pub-thumb-panel" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
         <img class="pub-thumb-preview" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
@@ -173,18 +176,19 @@ redirect_from:
 
   <div class="pub-item" id="pub-videollm-hallucination" data-status="published">
     <div class="pub-meta">
-      <div class="pub-badge">ACL 2026</div>
+      <div class="pub-badge"><i class="fa-solid fa-book-open" aria-hidden="true"></i>ACL 2026</div>
       <div class="pub-labels">
         <span class="pub-topic" data-area="trust">Hallucination</span>
       </div>
     </div>
     <div class="pub-content">
       <div class="pub-title">Distorted or Fabricated? A Survey on Hallucination in Video LLMs</div>
-      <div class="pub-authors"><strong>Yiyang Huang</strong>, Yitian Zhang, Yizhou Wang, Mingyuan Zhang, Liang Shi, Huimin Zeng, Yun Fu</div>
+      <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Yitian&nbsp;Zhang, Yizhou&nbsp;Wang, Mingyuan&nbsp;Zhang, Liang&nbsp;Shi, Huimin&nbsp;Zeng, Yun&nbsp;Fu</div>
     </div>
-    <div class="pub-body" data-figure="wide">
+    <div class="pub-body" data-figure="full">
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Distorted or Fabricated? A Survey on Hallucination in Video LLMs" aria-haspopup="dialog">
-        <img class="pub-thumb-img" src="/images/pub_arr_hallucination.png" alt="Thumbnail: Video LLM Hallucination Survey paper" onerror="this.style.display='none'">
+        <img class="pub-thumb-img" width="1778" height="610" src="/images/pub_arr_hallucination.png" alt="Thumbnail: Video LLM Hallucination Survey paper" onerror="this.style.display='none'">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
         <img class="pub-thumb-preview" src="/images/pub_arr_hallucination.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
@@ -197,18 +201,19 @@ redirect_from:
 
   <div class="pub-item" id="pub-shield" data-status="published">
     <div class="pub-meta">
-      <div class="pub-badge">ICLR 2026</div>
+      <div class="pub-badge"><i class="fa-solid fa-book-open" aria-hidden="true"></i>ICLR 2026</div>
       <div class="pub-labels">
         <span class="pub-topic" data-area="trust">Hallucination</span>
       </div>
     </div>
     <div class="pub-content">
       <div class="pub-title">SHIELD: Suppressing Hallucinations in LVLM Encoders via Bias and Vulnerability Defense</div>
-      <div class="pub-authors"><strong>Yiyang Huang</strong>, Liang Shi, Yitian Zhang, Yi Xu, Yun Fu</div>
+      <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Liang&nbsp;Shi, Yitian&nbsp;Zhang, Yi&nbsp;Xu, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="full">
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for SHIELD: Suppressing Hallucinations in LVLM Encoders via Bias and Vulnerability Defense" aria-haspopup="dialog">
-        <img class="pub-thumb-img" src="/images/pub_shield.png" alt="Thumbnail: SHIELD hallucination mitigation paper" onerror="this.style.display='none'">
+        <img class="pub-thumb-img" width="1004" height="496" src="/images/pub_shield.png" alt="Thumbnail: SHIELD hallucination mitigation paper" onerror="this.style.display='none'">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
         <img class="pub-thumb-preview" src="/images/pub_shield.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
@@ -221,18 +226,19 @@ redirect_from:
 
   <div class="pub-item" id="pub-dcode" data-status="published">
     <div class="pub-meta">
-      <div class="pub-badge">EMNLP 2025</div>
+      <div class="pub-badge"><i class="fa-solid fa-book-open" aria-hidden="true"></i>EMNLP 2025</div>
       <div class="pub-labels">
         <span class="pub-topic" data-area="video">Efficient Video Understanding</span>
       </div>
     </div>
     <div class="pub-content">
       <div class="pub-title">D-CoDe: Scaling Image-Pretrained VLMs to Video via Dynamic Compression and Question Decomposition</div>
-      <div class="pub-authors"><strong>Yiyang Huang</strong>, Yizhou Wang, Yun Fu</div>
+      <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Yizhou&nbsp;Wang, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="full">
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for D-CoDe: Scaling Image-Pretrained VLMs to Video via Dynamic Compression and Question Decomposition" aria-haspopup="dialog">
-        <img class="pub-thumb-img" src="/images/pub_dcode.png" alt="Thumbnail: D-CoDe video understanding paper" onerror="this.style.display='none'">
+        <img class="pub-thumb-img" width="1094" height="844" src="/images/pub_dcode.png" alt="Thumbnail: D-CoDe video understanding paper" onerror="this.style.display='none'">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
         <img class="pub-thumb-preview" src="/images/pub_dcode.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
@@ -245,18 +251,19 @@ redirect_from:
 
   <div class="pub-item" id="pub-mft-vlm" data-status="published">
     <div class="pub-meta">
-      <div class="pub-badge">ICLR 2027</div>
+      <div class="pub-badge"><i class="fa-solid fa-book-open" aria-hidden="true"></i>ICLR 2027</div>
       <div class="pub-labels">
         <span class="pub-topic" data-area="training">Efficient Fine-Tuning</span>
       </div>
     </div>
     <div class="pub-content">
       <div class="pub-title">Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models</div>
-      <div class="pub-authors">Mingyuan Zhang, Yue Bai, Yifan Wang, <strong>Yiyang Huang</strong>, Yun Fu</div>
+      <div class="pub-authors">Mingyuan&nbsp;Zhang, Yue&nbsp;Bai, Yifan&nbsp;Wang, <strong>Yiyang&nbsp;Huang</strong>, Yun&nbsp;Fu</div>
     </div>
-    <div class="pub-body" data-figure="landscape">
+    <div class="pub-body" data-figure="full">
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models" aria-haspopup="dialog">
-        <img class="pub-thumb-img" src="/images/pub_mft_vlm.png" alt="Thumbnail: Rethinking Fine-Tuning for VLMs paper" onerror="this.style.display='none'">
+        <img class="pub-thumb-img" width="1464" height="647" src="/images/pub_mft_vlm.png" alt="Thumbnail: Rethinking Fine-Tuning for VLMs paper" onerror="this.style.display='none'">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
         <img class="pub-thumb-preview" src="/images/pub_mft_vlm.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
@@ -267,18 +274,19 @@ redirect_from:
 
   <div class="pub-item" id="pub-streamvlm" data-status="under-review">
     <div class="pub-meta">
-      <div class="pub-badge">Under review</div>
+      <div class="pub-badge"><i class="fa-regular fa-clock" aria-hidden="true"></i>Under review</div>
       <div class="pub-labels">
         <span class="pub-topic" data-area="video">Efficient Video Understanding</span>
       </div>
     </div>
     <div class="pub-content">
       <div class="pub-title">StreamVLM: Adapting Offline Vision-Language Models for Streaming Understanding</div>
-      <div class="pub-authors">Hailing Wang, Jianglin Lu, Xu Ma, <strong>Yiyang Huang</strong>, Yun Fu</div>
+      <div class="pub-authors">Hailing&nbsp;Wang, Jianglin&nbsp;Lu, Xu&nbsp;Ma, <strong>Yiyang&nbsp;Huang</strong>, Yun&nbsp;Fu</div>
     </div>
-    <div class="pub-body" data-figure="wide">
+    <div class="pub-body" data-figure="full">
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for StreamVLM: Adapting Offline Vision-Language Models for Streaming Understanding" aria-haspopup="dialog">
-        <img class="pub-thumb-img" src="/images/pub_streamvlm.png" alt="Thumbnail: StreamVLM paper" onerror="this.style.display='none'">
+        <img class="pub-thumb-img" width="2544" height="872" src="/images/pub_streamvlm.png" alt="Thumbnail: StreamVLM paper" onerror="this.style.display='none'">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
         <img class="pub-thumb-preview" src="/images/pub_streamvlm.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
@@ -477,11 +485,8 @@ redirect_from:
   --pin-hover: #DAF0EE;
   --date-bg: #F0F3F8;
   --date-text: #4E6893;
-  --badge-bg: #E9EEF5;
   --badge-text: #4B648E;
-  --preprint-bg: #F4EAFB;
   --preprint-text: #933ACD;
-  --review-bg: #EFF1F2;
   --review-text: #536D79;
   --tldr-line: #9CD6DA;
 
@@ -527,11 +532,8 @@ html[data-theme="dark"] {
   --pin-hover: #374E52;
   --date-bg: #263243;
   --date-text: #82AAFF;
-  --badge-bg: #2B394D;
   --badge-text: #82AAFF;
-  --preprint-bg: #393348;
   --preprint-text: #C792EA;
-  --review-bg: #3A484E;
   --review-text: #B2CCD6;
   --tldr-line: #6097AD;
 
@@ -897,14 +899,14 @@ a.news-item--link.news-item--pinned:hover {
   min-width: 0;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: .4rem;
-  padding: .7rem .76rem;
+  gap: .48rem;
+  padding: .74rem .76rem;
   border: 1px solid var(--home-rule);
   border-radius: 12px;
   box-shadow: var(--home-shadow);
   background: var(--home-surface);
   color: var(--global-text-color);
-  transition: box-shadow .2s ease, border-color .2s ease;
+  transition: box-shadow .18s ease, border-color .18s ease, background-color .18s ease;
 }
 .pub-item:is(:hover, :focus-within) {
   background: var(--card-hover);
@@ -912,44 +914,32 @@ a.news-item--link.news-item--pinned:hover {
   box-shadow: 0 5px 14px var(--card-shadow);
 }
 .pub-item:target { border-color: var(--material-accent); }
-.pub-body {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-}
+.pub-body { min-width: 0; }
 #main .pub-thumb-link {
   display: block;
   position: relative;
-  justify-self: center;
-  width: fit-content;
-  max-width: 100%;
+  width: 100%;
   min-width: 0;
   box-sizing: border-box;
   margin: 0;
-  padding: .14rem;
+  padding: .12rem;
   appearance: none;
   cursor: zoom-in;
   border: 1px solid var(--home-rule);
   background: #fff;
-  border-radius: 7px;
+  border-radius: 8px;
+  transition: border-color .15s ease;
 }
 #main .pub-thumb-link:is(:hover, :focus-visible) { border-color: var(--material-accent); }
 .pub-thumb-img {
   display: block;
-  width: auto;
-  max-width: 100%;
   height: auto;
-  max-height: 5.1rem;
-  object-fit: contain;
-  border-radius: 4px;
+  border-radius: 5px;
 }
-.pub-body[data-figure="landscape"] .pub-thumb-img { max-height: 5.8rem; }
-/* Keep continuous diagrams intact at the same width as multi-panel previews. */
-#main .pub-body:is([data-figure="full"], [data-figure="panels"]) .pub-thumb-link {
-  width: min(100%, 22rem);
-}
+/* Use the entire card column, preserving each diagram's native proportions. */
 .pub-body[data-figure="full"] .pub-thumb-img {
   width: 100%;
-  max-height: none;
+  object-fit: contain;
 }
 /* Split at the original white gutters (source pixels). The viewer uses the whole image. */
 #pub-grace { --panel-width: 1280; --upper: 603; --lower: 937; }
@@ -975,6 +965,25 @@ a.news-item--link.news-item--pinned:hover {
   aspect-ratio: var(--panel-width) / var(--lower);
   object-position: bottom;
 }
+.pub-zoom {
+  position: absolute;
+  top: .35rem;
+  right: .35rem;
+  display: grid;
+  place-items: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  font-size: .77rem;
+  color: #fff;
+  background: rgba(38,50,56,.88);
+  border-radius: 50%;
+  box-shadow: 0 1px 5px rgba(38,50,56,.16);
+  visibility: hidden;
+}
+.pub-thumb-link:focus-visible .pub-zoom { visibility: visible; }
+@media (hover: hover) {
+  .pub-thumb-link:hover .pub-zoom { visibility: visible; }
+}
 .pub-thumb-preview {
   display: none;
   pointer-events: none;
@@ -988,14 +997,12 @@ a.news-item--link.news-item--pinned:hover {
   box-shadow: 0 6px 25px rgba(0,0,0,.22);
 }
 @media (hover: hover) and (min-width: 901px) {
-  .pub-thumb-link:hover .pub-thumb-preview { display: block; }
+  .pub-zoom:hover + .pub-thumb-preview { display: block; }
 }
 .pub-item[data-status="preprint"] .pub-badge {
-  --badge-bg: var(--preprint-bg);
   --badge-text: var(--preprint-text);
 }
 .pub-item[data-status="under-review"] .pub-badge {
-  --badge-bg: var(--review-bg);
   --badge-text: var(--review-text);
 }
 .pub-meta, .pub-labels {
@@ -1008,39 +1015,32 @@ a.news-item--link.news-item--pinned:hover {
 .pub-badge {
   display: inline-flex;
   align-items: center;
-  gap: .34rem;
-  font-size: .71rem;
+  gap: .31rem;
+  font-size: .735rem;
   line-height: 1.5;
   color: var(--badge-text);
   font-weight: 700;
   white-space: nowrap;
 }
-.pub-badge::before {
-  content: "";
-  width: .46rem;
-  height: .46rem;
-  border-radius: 50%;
-  background: currentColor;
-  box-shadow: 0 0 0 .14rem var(--badge-bg);
-  margin-left: .14rem;
-}
+.pub-badge i { font-size: 1.02em; }
 .pub-title {
-  font-size: .93rem;
-  line-height: 1.25;
+  font-size: .95rem;
+  line-height: 1.28;
   font-weight: 700;
-  letter-spacing: -.016em;
+  letter-spacing: -.015em;
   color: var(--home-heading);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.pub-authors {
+  margin-top: .24rem;
+  font-size: .75rem;
+  line-height: 1.4;
+  color: var(--global-text-color-light);
   overflow-wrap: anywhere;
   text-wrap: pretty;
 }
-.pub-authors {
-  margin-top: .18rem;
-  font-size: .745rem;
-  line-height: 1.35;
-  color: var(--global-text-color-light);
-  overflow-wrap: anywhere;
-}
-.pub-authors strong { color: var(--home-heading); }
+.pub-authors strong { color: var(--global-link-color); font-weight: 700; }
 .pub-labels > span, .pub-links a {
   display: inline-flex;
   align-items: center;
@@ -1052,17 +1052,19 @@ a.news-item--link.news-item--pinned:hover {
   font-weight: 600;
   max-width: 100%;
 }
-.pub-labels > span { font-size: .65rem; padding: .11rem .34rem; }
 /* Topics use a fine outline. The Adobe badge keeps its stronger coral fill. */
 .pub-topic[data-area="agents"]   { color: var(--topic-agents); }
 .pub-topic[data-area="training"] { color: var(--topic-training); }
 .pub-topic[data-area="video"]    { color: var(--topic-video); }
 .pub-topic[data-area="trust"]    { color: var(--topic-trust); }
 .pub-labels > span {
+  font-size: .65rem;
+  padding: .11rem .32rem;
+  border-radius: 6px;
   text-wrap: balance;
   background: var(--home-wash);
-  background: color-mix(in srgb, currentColor 7%, var(--home-surface));
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 35%, var(--home-surface));
+  background: color-mix(in srgb, currentColor 6%, var(--home-surface));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 24%, var(--home-surface));
 }
 .pub-labels .internship-badge {
   white-space: nowrap;
@@ -1087,12 +1089,12 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   color: var(--resource-ink, var(--global-link-color));
   background: var(--home-wash);
   background: color-mix(in srgb, currentColor 12%, var(--home-surface));
-  padding-inline: .6rem;
+  padding-inline: .64rem;
   border-radius: 999px;
   white-space: nowrap;
   gap: .32rem;
   font-weight: 650;
-  min-height: 1.56rem;
+  min-height: 1.62rem;
   transition: background-color .15s ease, box-shadow .15s ease;
 }
 .pub-links a i { font-size: 1.1em; }
@@ -1531,12 +1533,15 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
       figure.src = image.src;
       viewer.showModal();
     });
-    button.addEventListener('mouseenter', function () {
+    /* Moving across a figure should never obscure the neighboring card. */
+    button.querySelector('.pub-zoom').addEventListener('mouseenter', function () {
       const box = button.getBoundingClientRect();
       const preview = button.querySelector('.pub-thumb-preview');
       /* Put the preview on the side with more space, even for the right column. */
       const left = box.left > document.documentElement.clientWidth - box.right;
       const room = left ? box.left : document.documentElement.clientWidth - box.right;
+      preview.hidden = room < 280;
+      if (preview.hidden) return;
       preview.style.maxWidth = Math.min(room - 24, window.innerWidth * .53) + 'px';
       preview.style.left = left ? 'auto' : 'calc(100% + 10px)';
       preview.style.right = left ? 'calc(100% + 10px)' : 'auto';
