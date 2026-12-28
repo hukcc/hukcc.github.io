@@ -289,7 +289,10 @@ redirect_from:
   <div class="exp-item" id="northeastern">
     <div class="exp-text">
       <div class="exp-org"><a href="https://fulab.sites.northeastern.edu/">SMILE Lab</a>, Northeastern University, Boston, MA</div>
-      <div class="exp-role">Ph.D. in Computer Engineering, Sep. 2024 – Present (expected May 2029)</div>
+      <div class="exp-role">
+        <span>Ph.D. in Computer Engineering <span class="exp-expected">(expected <time datetime="2029-05">May 2029</time>)</span></span>
+        <span class="exp-date"><time datetime="2024-09">Sep. 2024</time> – Present</span>
+      </div>
       <div class="exp-supervisor">Advisor: <a href="https://www1.ece.neu.edu/~yunfu/">Prof. Yun Raymond Fu</a></div>
     </div>
     <div class="exp-media">
@@ -299,9 +302,15 @@ redirect_from:
   <div class="exp-item" id="adobe-2026">
     <div class="exp-text">
       <div class="exp-org" id="adobe-2025"><a href="https://research.adobe.com/">Adobe Research</a></div>
-      <div class="exp-role">Research Intern, May 2026 – Nov. 2026</div>
+      <div class="exp-role">
+        <span>Research Intern</span>
+        <span class="exp-date"><time datetime="2026-05">May 2026</time> – <time datetime="2026-11">Nov. 2026</time></span>
+      </div>
       <div class="exp-supervisor">Mentors: <a href="https://scholar.google.com/citations?user=lwlYARMAAAAJ&hl">Zhaowen Wang</a> and <a href="https://shramanpramanick.github.io/">Shraman Pramanick</a></div>
-      <div class="exp-role">Research Intern, May 2025 – Nov. 2025</div>
+      <div class="exp-role">
+        <span>Research Intern</span>
+        <span class="exp-date"><time datetime="2025-05">May 2025</time> – <time datetime="2025-11">Nov. 2025</time></span>
+      </div>
       <div class="exp-supervisor">Mentors: <a href="https://scholar.google.com/citations?user=lwlYARMAAAAJ&hl">Zhaowen Wang</a>, <a href="https://sjenni.github.io/">Simon Jenni</a>, and <a href="https://jshi31.github.io/jingshi/">Jing Shi</a></div>
     </div>
     <div class="exp-media">
@@ -311,7 +320,10 @@ redirect_from:
   <div class="exp-item">
     <div class="exp-text">
       <div class="exp-org"><a href="https://www.kyoto-u.ac.jp/en">Kyoto University</a>, Kyoto, Japan</div>
-      <div class="exp-role">Visiting Student, Sep. 2023 – Mar. 2024</div>
+      <div class="exp-role">
+        <span>Visiting Student</span>
+        <span class="exp-date"><time datetime="2023-09">Sep. 2023</time> – <time datetime="2024-03">Mar. 2024</time></span>
+      </div>
       <div class="exp-supervisor">Supervisor: <a href="https://kdb.iimc.kyoto-u.ac.jp/profile/en.a61c204316cdb5fc.html#display-items_basic-information">Prof. Takatsune Kumada</a></div>
     </div>
     <div class="exp-media">
@@ -321,9 +333,14 @@ redirect_from:
   <div class="exp-item">
     <div class="exp-text">
       <div class="exp-org"><a href="https://en.xidian.edu.cn/">Xidian University</a>, Xi’an, China</div>
-      <div class="exp-role">M.S. in Computer Science, Sep. 2021 – Jun. 2024</div>
-      <div class="exp-role">B.Eng. in Intelligence Science and Technology, Sep. 2017 – Jun. 2021</div>
-      <div class="exp-supervisor">Master’s advisor: <a href="https://web.xidian.edu.cn/xliang/en/index.html">Prof. Xuefeng Liang</a></div>
+      <div class="exp-role">
+        <span>M.S. in Computer Science</span>
+        <span class="exp-date"><time datetime="2021-09">Sep. 2021</time> – <time datetime="2024-06">Jun. 2024</time></span>
+      </div>
+      <div class="exp-role">
+        <span>B.Eng. in Intelligence Science and Technology</span>
+        <span class="exp-date"><time datetime="2017-09">Sep. 2017</time> – <time datetime="2021-06">Jun. 2021</time></span>
+      </div>
     </div>
     <div class="exp-media">
       <img src="/images/xdu.png" alt="Xidian University">
@@ -1113,10 +1130,36 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
 }
 
 .exp-role {
-  margin-top: 0.05em;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .16em 1em;
+  margin-top: .12em;
   color: var(--global-text-color);
   font-size: 0.82em;
 }
+
+.exp-expected {
+  white-space: nowrap;
+  color: var(--global-text-color-light);
+}
+
+.exp-date {
+  box-sizing: border-box;
+  min-width: min(12.25em, 100%);
+  padding: .12em .5em;
+  border-radius: 6px;
+  color: var(--date-text);
+  background: var(--date-bg);
+  font-size: .96em;
+  line-height: 1.4;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.exp-role + .exp-role { margin-top: .3em; }
 
 .exp-supervisor {
   margin-top: 0.05em;
@@ -1249,6 +1292,14 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   .exp-supervisor {
     font-size: 0.78em;
   }
+
+  .exp-role {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .exp-date { min-width: 0; }
+  .exp-role + .exp-role { margin-top: .5em; }
 
   .exp-media {
     flex-shrink: 0;
