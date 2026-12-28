@@ -105,7 +105,7 @@ redirect_from:
       <div class="pub-badge">Under review</div>
       <div class="pub-labels">
         <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
-        <span class="pub-topic" data-area="agents">Recursive Self-Improvement</span>
+        <span class="pub-topic" data-area="agents">Self-Improvement</span>
         <span class="pub-topic" data-area="training">Post-Training</span>
       </div>
     </div>
@@ -1023,14 +1023,21 @@ a.news-item--link.news-item--pinned:hover {
   --badge-bg: var(--review-bg);
   --badge-text: var(--review-text);
 }
-.pub-meta, .pub-labels {
+.pub-meta {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: center;
+  column-gap: .24rem;
+  container-type: inline-size;
+}
+.pub-labels {
   display: flex;
+  justify-content: flex-end;
   align-items: center;
   flex-wrap: wrap;
-  gap: .3rem;
+  gap: .22rem;
+  min-width: 0;
 }
-.pub-meta { justify-content: space-between; }
-.pub-labels { min-width: 0; }
 .pub-badge {
   display: inline-flex;
   align-items: center;
@@ -1087,12 +1094,23 @@ a.news-item--link.news-item--pinned:hover {
 .pub-topic[data-area="trust"]    { color: var(--topic-trust); }
 .pub-labels > span {
   font-size: .65rem;
-  padding: .11rem .32rem;
+  padding: .11rem .29rem;
   border-radius: 6px;
   text-wrap: balance;
   background: var(--home-wash);
   background: color-mix(in srgb, currentColor 6%, var(--home-surface));
   box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 24%, var(--home-surface));
+}
+/* Keep the status in its own column even when a narrow card needs two rows of tags. */
+#pub-grace .pub-labels > span {
+  padding-inline: .22rem;
+  gap: .16rem;
+}
+#pub-grace .pub-meta, #pub-racer .pub-meta { letter-spacing: -.012em; }
+@container (min-width: 19.5rem) and (max-width: 22rem) {
+  #pub-grace .pub-labels > span, #pub-racer .pub-labels > span {
+    font-size: clamp(11px, 3cqi, .65rem);
+  }
 }
 .pub-labels .internship-badge {
   white-space: nowrap;
