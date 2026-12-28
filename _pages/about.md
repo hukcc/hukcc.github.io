@@ -24,8 +24,8 @@ redirect_from:
     I aim to build capable, reliable, and efficient <strong>multimodal large language models (MLLMs) and agents</strong> through post-training and self-improvement, with a focus on video understanding, layout &amp; document understanding, and visual hallucination detection &amp; mitigation.
   </p>
   <ul class="research-interests">
-    <li><strong>Multimodal Agents</strong> · Planning, <a href="#pub-racer" data-paper="RACER" aria-label="Tool Use — RACER">Tool Use</a>, and <a href="#project-rsi" data-paper="Agent RSI" aria-label="Recursive Self-Improvement (RSI) — ongoing project">Recursive Self-Improvement (RSI)</a></li>
-    <li><strong>MLLMs</strong> · Reasoning, Reflection, <a href="#pub-mason" data-paper="MASON" aria-label="Mid-Training — MASON">Mid-Training</a>, and <a href="#pub-grace" data-paper="GRACE" aria-label="Post-Training — GRACE">Post-Training</a></li>
+    <li><strong>Multimodal Agents</strong> · Planning, <a href="#pub-racer" data-paper="RACER" aria-label="Tool Use — RACER">Tool Use</a>, and <a href="#pub-grace" data-paper="GRACE" aria-label="Recursive Self-Improvement (RSI) — GRACE">Recursive Self-Improvement (RSI)</a></li>
+    <li><strong>MLLMs</strong> · Reasoning, Reflection, <a href="#pub-mason" data-paper="MASON" aria-label="Mid-Training — MASON">Mid-Training</a>, and Post-Training</li>
     <li><strong>Trustworthy MLLMs</strong> · Alignment, Evaluation, <a href="#pub-videollm-hallucination" data-paper="Survey" aria-label="Hallucination Detection — Survey">Hallucination Detection</a> &amp; <a href="#pub-shield" data-paper="SHIELD" aria-label="Mitigation — SHIELD">Mitigation</a></li>
     <li><strong>Efficient MLLMs</strong> · <a href="#pub-mft-vlm" data-paper="MFT" aria-label="Efficient Training — MFT">Efficient Training</a> &amp; Inference, <a href="#pub-dcode" data-paper="D-CoDe" aria-label="Token Compression — D-CoDe">Token Compression</a>, and <a href="#pub-streamvlm" data-paper="StreamVLM" aria-label="Long-Context Modeling — StreamVLM">Long-Context Modeling</a></li>
   </ul>
@@ -93,28 +93,7 @@ redirect_from:
   </div>
 </div>
 
-<h1 id="research"><span id="publications"><span id="publications-google-scholar">Selected Research</span></span><a class="section-link" href="https://scholar.google.com/citations?user=A0H2ZYQAAAAJ"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a></h1>
-
-<div class="ongoing-project" id="project-rsi" role="region" aria-labelledby="rsi-title">
-  <span class="pub-badge">Ongoing</span>
-  <div class="pub-thumb" aria-hidden="true">
-    <svg width="116" height="92" viewBox="0 0 116 92" font-size="12" font-weight="600" text-anchor="middle">
-      <rect x="20" y="7" width="76" height="26" rx="6" fill="var(--home-accent)" stroke="var(--tldr-line)"/>
-      <text x="58" y="24" fill="var(--global-link-color)">Model</text>
-      <rect x="20" y="59" width="76" height="26" rx="6" fill="var(--project-bg)" stroke="var(--badge-border)"/>
-      <text x="58" y="76" fill="var(--project-ink)">Harness</text>
-      <g fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M96 20 C117 20 117 72 96 72 m5 -4 -5 4 5 4" stroke="var(--global-link-color)"/>
-        <path d="M20 72 C-1 72 -1 20 20 20 m-5 -4 5 4 -5 4" stroke="var(--project-ink)"/>
-      </g>
-    </svg>
-  </div>
-  <div class="pub-content">
-    <div class="pub-title" id="rsi-title">Agent RSI via Model–Harness Co-Evolution with Activation Steering and Channel Pruning</div>
-    <div class="pub-authors">Recursive Self-Improvement · Multimodal Agents</div>
-    <div class="pub-tldr">I’m exploring whether an agent can use shifts in neural activations to identify which channels to steer or prune after an error, then use the updated model to refine its harness for the next round.</div>
-  </div>
-</div>
+<h1 id="research"><span id="publications"><span id="publications-google-scholar">Selected Publications</span></span><a class="section-link" href="https://scholar.google.com/citations?user=A0H2ZYQAAAAJ"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a></h1>
 
 <div class="pub-filter" role="group" aria-label="Filter publications">
   <div class="pub-roles" role="radiogroup" aria-label="Authorship">
@@ -595,7 +574,7 @@ body [hidden] { display: none !important; }
   outline: 2px solid var(--home-focus);
   outline-offset: 3px;
 }
-#main :is(h1[id], .exp-item[id], .pub-item[id], .ongoing-project),
+#main :is(h1[id], .exp-item[id], .pub-item[id]),
 #publications, #publications-google-scholar, #honors-awards, #pub-scout {
   scroll-margin-top: 5rem;
 }
@@ -960,8 +939,8 @@ a.news-item--link.news-item--pinned:hover {
 .pub-empty { padding: 1rem; text-align: center; background: var(--home-wash); font-size: .9rem; }
 .pub-empty button { border: 0; padding: .3em; background: transparent; font-size: inherit; color: var(--global-link-color); }
 
-/* The ongoing project shares the card design but is outside the publication filters. */
-.pub-item, .ongoing-project {
+/* Publication cards */
+.pub-item {
   color: var(--global-text-color);
   display: flex;
   align-items: stretch;
@@ -975,20 +954,11 @@ a.news-item--link.news-item--pinned:hover {
   position: relative;
 }
 
-.pub-item:hover, .ongoing-project:hover {
+.pub-item:hover {
   background: var(--card-hover);
   border-color: var(--global-border-color);
   box-shadow: 0 6px 16px var(--card-shadow);
 }
-
-.ongoing-project {
-  --badge-bg: var(--home-accent);
-  --badge-text: var(--global-link-color);
-  --badge-border: var(--tldr-line);
-  margin-bottom: 1rem;
-}
-.ongoing-project .pub-thumb { padding-top: 1.2rem; }
-.ongoing-project .pub-thumb svg { max-width: 100%; }
 
 .pub-thumb {
   flex-shrink: 0;
@@ -1171,16 +1141,14 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
 }
 
 @media (max-width: 900px) {
-  .pub-item, .ongoing-project { flex-direction: column; }
-  .ongoing-project .pub-thumb { display: none; }
-  .ongoing-project .pub-badge { position: static; align-self: flex-start; }
+  .pub-item { flex-direction: column; }
   .pub-thumb { width: 100%; height: 140px; }
   .pub-thumb-preview { display: none !important; }
   .pub-badge { font-size: .72em; padding: .12em .38em; font-weight: 600; }
 }
 
 @media (max-width: 600px) {
-  .pub-item, .ongoing-project {
+  .pub-item {
     padding: 0.4em 0.45em;
     margin-bottom: 0.5em;
     gap: 0.4em;
@@ -1474,7 +1442,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   .sidebar .author__content { padding-inline: .55rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  #main, .masthead, .pub-item, .ongoing-project { animation: none; transition: none; }
+  #main, .masthead, .pub-item { animation: none; transition: none; }
 }
 </style>
 
