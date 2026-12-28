@@ -110,7 +110,7 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <div class="pub-title">When Plausibility Fails: Learning Human-Aligned Layout Evaluation with VLMs</div>
+      <div class="pub-title">When Plausibility Fails: Learning <span class="pub-term">Human-Aligned</span> Layout Evaluation with VLMs</div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Zhaowen&nbsp;Wang, Shraman&nbsp;Pramanick, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="panels">
@@ -121,7 +121,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_grace.jpg?v=panels" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> GRACE-27B learns from self-generated preferences via GRPO, reaching 83.7% accuracy on DesignJudge.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> <span class="pub-term">GRACE-27B</span> learns from <span class="pub-term">self-generated</span> preferences via GRPO, reaching 83.7% accuracy on DesignJudge.</div>
   </div>
 
   <div class="pub-item" id="pub-racer" data-status="preprint">
@@ -133,7 +133,7 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <div class="pub-title">RACER: Reflective Agent Coupling Query Interpretation and Tool-Based Retrieval for Frame Selection in Long Video Understanding</div>
+      <div class="pub-title">RACER: Reflective Agent Coupling Query Interpretation and <span class="pub-term">Tool-Based</span> Retrieval for Frame Selection in Long Video Understanding</div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Yitian&nbsp;Zhang, Yizhou&nbsp;Wang, Jianglin&nbsp;Lu, Qihua&nbsp;Dong, Hailing&nbsp;Wang, Huimin&nbsp;Zeng, Mingyuan&nbsp;Zhang, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="full">
@@ -158,7 +158,7 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <div class="pub-title">Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models</div>
+      <div class="pub-title">Beyond Atomic Layouts: Compositional Design Understanding with <span class="pub-term">Vision-Language</span> Models</div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Zhaowen&nbsp;Wang, Simon&nbsp;Jenni, Jing&nbsp;Shi, Yitian&nbsp;Zhang, Yizhou&nbsp;Wang, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="panels">
@@ -169,7 +169,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> With MASON, Qwen2.5-VL-7B achieved 20% higher accuracy than GPT-5 on CoDeLayout.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> With MASON, <span class="pub-term">Qwen2.5-VL-7B</span> achieved 20% higher accuracy than <span class="pub-term">GPT-5</span> on CoDeLayout.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2608.26716" title="arXiv 2608.26716" aria-label="arXiv 2608.26716" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/Beyond-Atomic-Layouts/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -237,7 +237,7 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <div class="pub-title">D-CoDe: Scaling Image-Pretrained VLMs to Video via Dynamic Compression and Question Decomposition</div>
+      <div class="pub-title"><span class="pub-term">D-CoDe</span>: Scaling <span class="pub-term">Image-Pretrained</span> VLMs to Video via Dynamic Compression and Question Decomposition</div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Yizhou&nbsp;Wang, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="full">
@@ -247,7 +247,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_dcode.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> D-CoDe raised LLaVA-NeXT-7B accuracy on EgoSchema from 44.8% to 58.0% without additional training.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> <span class="pub-term">D-CoDe</span> raised <span class="pub-term">LLaVA-NeXT-7B</span> accuracy on EgoSchema from 44.8% to 58.0% without additional training.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2510.08818" title="arXiv 2510.08818" aria-label="arXiv 2510.08818" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/D-CoDe/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -263,7 +263,7 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <div class="pub-title">Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models</div>
+      <div class="pub-title">Rethinking <span class="pub-term">Fine-Tuning</span>: Unlocking Hidden Capabilities in <span class="pub-term">Vision-Language</span> Models</div>
       <div class="pub-authors">Mingyuan&nbsp;Zhang, Yue&nbsp;Bai, Yifan&nbsp;Wang, <strong>Yiyang&nbsp;Huang</strong>, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="full">
@@ -273,7 +273,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_mft_vlm.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Learning which connections to disable outperformed LoRA and full fine-tuning on multiple benchmarks.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Learning which connections to disable outperformed LoRA and full <span class="pub-term">fine-tuning</span> on multiple benchmarks.</div>
     <div class="pub-links">
       <a class="resource-paper" href="https://openreview.net/forum?id=0gHEpzGMuS" rel="noopener noreferrer"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>OpenReview</a>
     </div>
@@ -287,7 +287,7 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <div class="pub-title">StreamVLM: Adapting Offline Vision-Language Models for Streaming Understanding</div>
+      <div class="pub-title">StreamVLM: Adapting Offline <span class="pub-term">Vision-Language</span> Models for Streaming Understanding</div>
       <div class="pub-authors">Hailing&nbsp;Wang, Jianglin&nbsp;Lu, Xu&nbsp;Ma, <strong>Yiyang&nbsp;Huang</strong>, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="full">
@@ -898,13 +898,15 @@ a.news-item--link.news-item--pinned:hover {
 
 .pub-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+  --pub-min: 21rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--pub-min)), 1fr));
   gap: .75rem;
   align-items: start;
 }
 .pub-grid.is-packed { grid-auto-rows: 2px; row-gap: 0; }
 .pub-item {
   min-width: 0;
+  box-sizing: border-box;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: .44rem;
@@ -1020,6 +1022,7 @@ a.news-item--link.news-item--pinned:hover {
   gap: .3rem;
 }
 .pub-meta { justify-content: space-between; }
+.pub-labels { min-width: 0; }
 .pub-badge {
   display: inline-flex;
   align-items: center;
@@ -1031,6 +1034,7 @@ a.news-item--link.news-item--pinned:hover {
   white-space: nowrap;
 }
 .pub-badge i { font-size: 1.02em; }
+.pub-term { white-space: nowrap; }
 .pub-title {
   font-size: .95rem;
   line-height: 1.28;
@@ -1046,7 +1050,7 @@ a.news-item--link.news-item--pinned:hover {
   line-height: 1.4;
   color: var(--global-text-color-light);
   overflow-wrap: anywhere;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 .pub-authors strong { color: var(--global-link-color); font-weight: 700; }
 .pub-labels > span, .pub-links a {
@@ -1087,7 +1091,7 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   font-size: .78rem;
   line-height: 1.4;
   font-variant-numeric: tabular-nums;
-  text-wrap: pretty;
+  text-wrap: balance;
   overflow-wrap: anywhere;
 }
 .tldr-label {
@@ -1526,18 +1530,74 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   const grid = document.querySelector('.pub-grid');
   if (grid && 'ResizeObserver' in window) {
     const cards = Array.from(grid.children);
+    const spanFor = (height, gap) => Math.ceil((height + gap) / 2);
     const pack = () => {
       const gap = parseFloat(getComputedStyle(grid).columnGap);
       const heights = cards.map(card => card.getBoundingClientRect().height);
       cards.forEach((card, index) => {
-        const span = 'span ' + Math.ceil((heights[index] + gap) / 2);
+        const span = 'span ' + spanFor(heights[index], gap);
         if (card.style.gridRowEnd !== span) card.style.gridRowEnd = span;
       });
+    };
+    /* Compare a few near-even widths with the real type and figure sizes.
+       The shared column edge stays straight, even when the cards stagger. */
+    const fitColumns = () => {
+      const style = getComputedStyle(grid);
+      const gap = parseFloat(style.columnGap);
+      const half = (grid.getBoundingClientRect().width - gap) / 2;
+      const min = parseFloat(style.getPropertyValue('--pub-min')) *
+        parseFloat(getComputedStyle(document.documentElement).fontSize);
+      const shift = Math.min(half * .05, half - min);
+      grid.style.removeProperty('grid-template-columns');
+      if (shift < 1) return pack();
+
+      // Collect both sides of each split before choosing the shortest readable pair.
+      const widths = [half, half - shift / 2, half + shift / 2, half - shift, half + shift];
+      const samples = widths.map(width => {
+        grid.style.gridTemplateColumns = 'repeat(2, ' + width + 'px)';
+        return cards.map(card => {
+          const height = card.getBoundingClientRect().height;
+          const figure = card.querySelector('.pub-body').getBoundingClientRect().height;
+          return { height: spanFor(height, gap) * 2, text: height - figure };
+        });
+      });
+      let best = Infinity, split = half;
+      for (const [left, right] of [[0,0], [1,2], [2,1], [3,4], [4,3]]) {
+        const ends = [0, 0];
+        let text = 0;
+        cards.forEach((card, i) => {
+          const side = ends[0] <= ends[1] ? 0 : 1;
+          const sample = samples[side ? right : left][i];
+          ends[side] += sample.height;
+          text += sample.text;
+        });
+        // Extra lines count even when they occur in the shorter column.
+        const score = Math.max(...ends) + text + Math.abs(widths[left] - half) / 2;
+        if (score < best) { best = score; split = widths[left]; }
+      }
+      grid.style.gridTemplateColumns = split + 'px minmax(0, 1fr)';
+      pack();
     };
     pack();
     grid.classList.add('is-packed');
     const observer = new ResizeObserver(pack);
     cards.forEach(card => observer.observe(card));
+    // Packing changes the grid height. Only a change in available width calls for a new split.
+    let lastWidth = grid.getBoundingClientRect().width;
+    let fitFrame;
+    const scheduleFit = () => {
+      cancelAnimationFrame(fitFrame);
+      fitFrame = requestAnimationFrame(fitColumns);
+    };
+    const sizing = new ResizeObserver(([entry]) => {
+      const width = entry.contentRect.width;
+      if (width === lastWidth) return;
+      lastWidth = width;
+      scheduleFit();
+    });
+    sizing.observe(grid);
+    if (document.fonts) document.fonts.ready.then(scheduleFit);
+    else scheduleFit();
   }
 
   const viewer = document.getElementById('figure-viewer');
