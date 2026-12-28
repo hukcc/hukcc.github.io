@@ -117,7 +117,7 @@ redirect_from:
       <span class="pub-topic" data-area="training">Post-Training</span>
       <span class="internship-badge"><img src="/images/Adobe.png" alt=""> Adobe Research Internship · 2026</span>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> GRACE critiques layouts, guides a Codex editing agent, and learns from self-generated preference pairs through iterative GRPO. GRACE-27B reached 83.7% accuracy on DesignJudge.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> GRACE guides a Codex agent through a critique–edit–score loop for layouts. It learns from self-generated preference pairs via iterative GRPO. On DesignJudge, GRACE-27B achieved 83.7% accuracy versus 84.2% for non-expert raters.</div>
   </div>
 
   <div class="pub-item" id="pub-racer" data-status="preprint">
@@ -136,7 +136,7 @@ redirect_from:
       <span class="pub-topic" data-area="agents">Multimodal Agents</span>
       <span class="pub-topic" data-area="video">Efficient Video Understanding</span>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> RACER breaks a question into subqueries, retrieves frames with search tools, and refines its queries using visual feedback. Across four video LLMs, it improved accuracy over uniform sampling by 4.3–6.6 percentage points on Video-MME, MLVU, and LongVideoBench.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> RACER decomposes questions, retrieves frames with tools, and refines queries using visual feedback. Across four video LLMs, it improved accuracy over uniform sampling by 4.3–6.6 percentage points on Video-MME, MLVU, and LongVideoBench. Gains reached 11.6 points on MLVU with 32 frames.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2610.08954" title="arXiv 2610.08954" aria-label="arXiv 2610.08954" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
     </div>
@@ -158,7 +158,7 @@ redirect_from:
       <span class="pub-topic" data-area="training">Mid-Training</span>
       <span class="internship-badge"><img src="/images/Adobe.png" alt=""> Adobe Research Internship · 2025</span>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> MASON links metadata to visual elements and models 3D layout structure. On CoDeLayout, Qwen2.5-VL-7B with MASON achieved 26% higher weighted accuracy than Gemini 2.5 Pro, 20% higher than GPT-5, and 15% higher than GPT-o3.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> MASON grounds metadata in visual elements and models 3D layout structure. With Qwen2.5-VL-7B on CoDeLayout (~20K examples), it achieved relative accuracy gains of 26% over Gemini 2.5 Pro, 20% over GPT-5, and 15% over GPT-o3.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2608.26716" title="arXiv 2608.26716" aria-label="arXiv 2608.26716" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/Beyond-Atomic-Layouts/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -181,7 +181,7 @@ redirect_from:
     <div class="pub-labels">
       <span class="pub-topic" data-area="trust">Hallucination</span>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> We distinguish dynamic distortion from content fabrication in video LLMs and group benchmarks and mitigation methods by the errors they address.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Our taxonomy of video hallucinations distinguishes dynamic distortion from content fabrication. We organize benchmarks and mitigation methods by the errors they address.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2604.12944" title="arXiv 2604.12944" aria-label="arXiv 2604.12944" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-browser" href="https://hukcc.github.io/Awesome-Video-Hallucination/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Interactive Browser</a>
@@ -204,7 +204,7 @@ redirect_from:
     <div class="pub-labels">
       <span class="pub-topic" data-area="trust">Hallucination</span>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> SHIELD targets visual encoder bias and vulnerability with inference-time token edits and adversarial contrastive decoding. It reduced LLaVA-1.5’s object hallucination rate in captions by 27%.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> SHIELD combines inference-time visual token interventions with adversarial contrastive decoding to address encoder bias and sensitivity to noise. Across three MLLM families, it reduced the share of hallucinated objects in captions by at least 27%.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2510.16596" title="arXiv 2510.16596" aria-label="arXiv 2510.16596" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/SHIELD/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -227,7 +227,7 @@ redirect_from:
     <div class="pub-labels">
       <span class="pub-topic" data-area="video">Efficient Video Understanding</span>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> D-CoDe adapts image-pretrained models to video by decomposing questions and dynamically compressing frames and tokens. With LLaVA-NeXT-7B, it achieved a 29% relative accuracy gain on egocentric videos.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> D-CoDe adapts image-pretrained MLLMs to VideoQA through question decomposition and dynamic frame and token compression. On egocentric videos in EgoSchema, it raised LLaVA-NeXT-7B accuracy from 44.8% to 58.0%, a 29% relative gain.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2510.08818" title="arXiv 2510.08818" aria-label="arXiv 2510.08818" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/D-CoDe/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -250,7 +250,7 @@ redirect_from:
     <div class="pub-labels">
       <span class="pub-topic" data-area="training">Efficient Fine-Tuning</span>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Mask Fine-Tuning (MFT) learns which connections to switch off while keeping the model’s weights frozen. It outperformed LoRA and full fine-tuning on multiple benchmarks.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Mask Fine-Tuning (MFT) learns which connections to disable while keeping pretrained weights frozen. It outperformed LoRA and full fine-tuning on multiple benchmarks.</div>
     <div class="pub-links">
       <a class="resource-paper" href="https://openreview.net/forum?id=0gHEpzGMuS" rel="noopener noreferrer"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>OpenReview</a>
     </div>
@@ -271,7 +271,7 @@ redirect_from:
     <div class="pub-labels">
       <span class="pub-topic" data-area="video">Efficient Video Understanding</span>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> StreamVLM adapts offline vision-language models to streaming video. It groups the KV cache by event and uses k-nearest-neighbor search to retrieve events relevant to each question.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> StreamVLM adapts offline vision-language models to streaming video by grouping the KV cache by event. It uses k-nearest-neighbor search to retrieve events relevant to each question.</div>
   </div>
 
 </div>
