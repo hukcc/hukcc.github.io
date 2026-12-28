@@ -102,7 +102,7 @@ redirect_from:
 
   <div class="pub-item" id="pub-grace" data-status="under-review">
     <div class="pub-meta">
-      <div class="pub-badge"><i class="fa-regular fa-clock" aria-hidden="true"></i>Under review</div>
+      <div class="pub-badge">Under review</div>
       <div class="pub-labels">
         <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
         <span class="pub-topic" data-area="agents">Recursive Self-Improvement</span>
@@ -126,7 +126,7 @@ redirect_from:
 
   <div class="pub-item" id="pub-racer" data-status="preprint">
     <div class="pub-meta">
-      <div class="pub-badge" id="pub-scout"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>Preprint</div>
+      <div class="pub-badge" id="pub-scout">Preprint</div>
       <div class="pub-labels">
         <span class="pub-topic" data-area="agents">Multimodal Agents</span>
         <span class="pub-topic" data-area="video">Efficient Video Understanding</span>
@@ -151,7 +151,7 @@ redirect_from:
 
   <div class="pub-item" id="pub-mason" data-status="published">
     <div class="pub-meta">
-      <div class="pub-badge"><i class="fa-solid fa-book-open" aria-hidden="true"></i>ECCV 2026</div>
+      <div class="pub-badge">ECCV 2026</div>
       <div class="pub-labels">
         <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
         <span class="pub-topic" data-area="training">Mid-Training</span>
@@ -179,7 +179,7 @@ redirect_from:
 
   <div class="pub-item" id="pub-videollm-hallucination" data-status="published">
     <div class="pub-meta">
-      <div class="pub-badge"><i class="fa-solid fa-book-open" aria-hidden="true"></i>ACL 2026</div>
+      <div class="pub-badge">ACL 2026</div>
       <div class="pub-labels">
         <span class="pub-topic" data-area="trust">Hallucination</span>
       </div>
@@ -205,7 +205,7 @@ redirect_from:
 
   <div class="pub-item" id="pub-shield" data-status="published">
     <div class="pub-meta">
-      <div class="pub-badge"><i class="fa-solid fa-book-open" aria-hidden="true"></i>ICLR 2026</div>
+      <div class="pub-badge">ICLR 2026</div>
       <div class="pub-labels">
         <span class="pub-topic" data-area="trust">Hallucination</span>
       </div>
@@ -231,7 +231,7 @@ redirect_from:
 
   <div class="pub-item" id="pub-dcode" data-status="published">
     <div class="pub-meta">
-      <div class="pub-badge"><i class="fa-solid fa-book-open" aria-hidden="true"></i>EMNLP 2025</div>
+      <div class="pub-badge">EMNLP 2025</div>
       <div class="pub-labels">
         <span class="pub-topic" data-area="video">Efficient Video Understanding</span>
       </div>
@@ -257,7 +257,7 @@ redirect_from:
 
   <div class="pub-item" id="pub-mft-vlm" data-status="published">
     <div class="pub-meta">
-      <div class="pub-badge"><i class="fa-solid fa-book-open" aria-hidden="true"></i>ICLR 2027</div>
+      <div class="pub-badge">ICLR 2027</div>
       <div class="pub-labels">
         <span class="pub-topic" data-area="training">Efficient Fine-Tuning</span>
       </div>
@@ -281,7 +281,7 @@ redirect_from:
 
   <div class="pub-item" id="pub-streamvlm" data-status="under-review">
     <div class="pub-meta">
-      <div class="pub-badge"><i class="fa-regular fa-clock" aria-hidden="true"></i>Under review</div>
+      <div class="pub-badge">Under review</div>
       <div class="pub-labels">
         <span class="pub-topic" data-area="video">Efficient Video Understanding</span>
       </div>
@@ -493,8 +493,11 @@ redirect_from:
   --pin-hover: #DAF0EE;
   --date-bg: #F0F3F8;
   --date-text: #4E6893;
+  --badge-bg: #E9EEF5;
   --badge-text: #4B648E;
+  --preprint-bg: #F4EAFB;
   --preprint-text: #933ACD;
+  --review-bg: #EFF1F2;
   --review-text: #536D79;
   --tldr-line: #9CD6DA;
 
@@ -540,8 +543,11 @@ html[data-theme="dark"] {
   --pin-hover: #374E52;
   --date-bg: #263243;
   --date-text: #82AAFF;
+  --badge-bg: #2B394D;
   --badge-text: #82AAFF;
+  --preprint-bg: #393348;
   --preprint-text: #C792EA;
+  --review-bg: #3A484E;
   --review-text: #B2CCD6;
   --tldr-line: #6097AD;
 
@@ -1010,9 +1016,11 @@ a.news-item--link.news-item--pinned:hover {
   .pub-zoom:hover + .pub-thumb-preview { display: block; }
 }
 .pub-item[data-status="preprint"] .pub-badge {
+  --badge-bg: var(--preprint-bg);
   --badge-text: var(--preprint-text);
 }
 .pub-item[data-status="under-review"] .pub-badge {
+  --badge-bg: var(--review-bg);
   --badge-text: var(--review-text);
 }
 .pub-meta, .pub-labels {
@@ -1026,14 +1034,22 @@ a.news-item--link.news-item--pinned:hover {
 .pub-badge {
   display: inline-flex;
   align-items: center;
-  gap: .31rem;
-  font-size: .735rem;
+  gap: .34rem;
+  font-size: .71rem;
   line-height: 1.5;
   color: var(--badge-text);
   font-weight: 700;
   white-space: nowrap;
 }
-.pub-badge i { font-size: 1.02em; }
+.pub-badge::before {
+  content: "";
+  width: .46rem;
+  height: .46rem;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 0 .14rem var(--badge-bg);
+  margin-left: .14rem;
+}
 .pub-term { white-space: nowrap; }
 .pub-title {
   font-size: .95rem;
