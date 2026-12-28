@@ -95,7 +95,7 @@ redirect_from:
 
 <div class="pub-heading">
   <h1 id="research"><span id="publications"><span id="publications-google-scholar">Selected Publications</span></span></h1>
-  <p class="pub-note">Full publication list is available on <a href="https://scholar.google.com/citations?user=A0H2ZYQAAAAJ"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a>.</p>
+  <p class="pub-note">Full publication list is available on <a href="https://scholar.google.com/citations?user=A0H2ZYQAAAAJ">Google Scholar</a>.</p>
 </div>
 
 <div class="pub-grid">
@@ -883,16 +883,10 @@ a.news-item--link.news-item--pinned:hover {
 }
 
 /* Selected publications */
-.pub-heading {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: .25rem 1rem;
-  margin: 1.6rem 0 .8rem;
-}
+.pub-heading { margin: 1.6rem 0 .8rem; }
 #main .page__content .pub-heading h1 { margin: 0; }
 #main .pub-note {
-  margin: 0;
+  margin: .22rem 0 0;
   font-size: .84rem;
   line-height: 1.4;
   color: var(--global-text-color-light);
@@ -900,10 +894,9 @@ a.news-item--link.news-item--pinned:hover {
 }
 #main .pub-note a {
   white-space: nowrap;
-  font-weight: 650;
+  font-weight: 700;
   color: var(--global-link-color);
 }
-.pub-note i { margin-right: .2em; font-size: 1.16em; }
 
 .pub-grid {
   display: grid;
