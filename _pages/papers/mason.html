@@ -5,7 +5,7 @@ paper_id: "mason"
 title: "Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models"
 share_title: "MASON · Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models"
 venue: "ECCV 2026"
-excerpt: "To infer which elements of a design belong together, MASON matches design metadata to visible elements and models their 3D layer structure."
+excerpt: "MASON uses design metadata and 3D layer structure to group visual elements. It beats full-data direct fine-tuning with 30% of the training data."
 share_image: "/images/beyondatomiclayout.png"
 share_image_alt: "Thumbnail: Beyond Atomic Layouts paper"
 share_image_width: 2134
@@ -19,4 +19,4 @@ resources:
   - label: "Code"
     url: "https://github.com/hukcc/Beyond-Atomic-Layouts"
 ---
-To infer which elements of a design belong together, MASON matches design metadata to visible elements and models their 3D layer structure. On CoDeLayout, our benchmark of over 20,000&nbsp;examples, Qwen2.5-VL-7B with MASON achieved <strong>91.66% weighted accuracy</strong>, a 20% relative improvement over GPT-5.
+MASON matches design metadata to visual elements and models their 3D layer structure to identify which elements belong together. On CoDeLayout, our benchmark of about 20,000&nbsp;examples, Qwen2.5-VL-7B with MASON achieved <strong>91.66% weighted accuracy</strong>, a 15% relative gain over GPT-o3. With just 30% of the training data, MASON outperformed direct fine-tuning on the full dataset (89.32% vs. 88.80%).

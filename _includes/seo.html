@@ -96,11 +96,21 @@
 {% if site.social %}
   <script type="application/ld+json">
     {
-      "@context" : "http://schema.org",
-      "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
-      "name" : "{{ site.social.name | default: site.name }}",
-      "url" : {{ seo_url | jsonify }},
-      "sameAs" : {{ site.social.links | jsonify }}
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": {{ '/' | absolute_url | append: '#person' | jsonify }},
+      "name": {{ site.social.name | default: site.name | jsonify }},
+      "alternateName": "黄奕洋",
+      "url": {{ '/' | absolute_url | jsonify }},
+      "image": {{ site.author.avatar | prepend: '/images/' | absolute_url | jsonify }},
+      "jobTitle": "Ph.D. candidate in Computer Engineering",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": {{ site.author.employer | jsonify }},
+        "url": "https://www.northeastern.edu/"
+      },
+      "knowsAbout": ["Multimodal agents", "Reinforcement learning", "Self-improvement", "Video understanding", "Document understanding"],
+      "sameAs": {{ site.social.links | jsonify }}
     }
   </script>
 {% endif %}
@@ -141,13 +151,24 @@
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
 {% endif %}
 
-{% if site.og_image %}
+{% if page.url == '/' %}
+  {% assign papers = site.pages | where: 'layout', 'paper' | sort: 'paper_id' %}
   <script type="application/ld+json">
     {
-      "@context": "http://schema.org",
-      "@type": "Organization",
-      "url": {{ seo_url | jsonify }},
-      "logo": {{ site.og_image | prepend: "/images/" | prepend: base_path | jsonify }}
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": {{ '/' | absolute_url | jsonify }},
+      "mainEntity": { "@id": {{ '/' | absolute_url | append: '#person' | jsonify }} },
+      "hasPart": [
+        {% for paper in papers %}
+        {
+          "@type": "ScholarlyArticle",
+          "@id": {{ paper.url | absolute_url | append: '#article' | jsonify }},
+          "name": {{ paper.title | jsonify }},
+          "url": {{ paper.url | absolute_url | jsonify }}
+        }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
     }
   </script>
 {% endif %}

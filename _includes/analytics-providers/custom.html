@@ -1,5 +1,37 @@
 <!-- start custom analytics snippet -->
 {% if site.analytics.goatcounter_code %}
+{% if page.url == '/' or page.layout == 'paper' %}
+<script>
+(function () {
+  /* Set explicit event titles before count.js binds links. Never use
+     addresses, query strings or the text of email links as event data. */
+  const paperPage = {{ page.paper_id | default: '' | jsonify }};
+  function tag(link, id, label) {
+    link.dataset.goatcounterClick = id;
+    link.dataset.goatcounterTitle = label;
+  }
+  document.querySelectorAll('a[href]').forEach(function (link) {
+    if (link.protocol === 'mailto:') return tag(link, 'contact-email', 'Email link');
+    if (link.pathname === '/files/cv-yiyang.pdf') return tag(link, 'cv-open', 'Open CV');
+    if (link.href === {{ site.author.googlescholar | jsonify }}) {
+      return tag(link, 'google-scholar', 'Google Scholar profile');
+    }
+    if (link.matches('.news-item--pinned')) return tag(link, 'rsi-repository', 'RSI reading list');
+    if (link.matches('.research-interests a[data-paper]')) {
+      return tag(link, 'interest-' + link.hash.slice(5), 'Research interest · ' + link.dataset.paper);
+    }
+    const card = link.closest('.pub-item');
+    const slug = card ? card.id.slice(4) : paperPage;
+    if (!slug || !(card || link.closest('article nav'))) return;
+    let action = 'paper';
+    if (link.hostname === 'github.com') action = 'code';
+    else if (link.matches('.resource-project, .resource-browser') ||
+             (!card && link.hostname === location.hostname)) action = 'project';
+    tag(link, action + '-' + slug, action + ' · ' + slug);
+  });
+})();
+</script>
+{% endif %}
 <script data-goatcounter="https://{{ site.analytics.goatcounter_code }}.goatcounter.com/count"
         async src="https://gc.zgo.at/count.js"></script>
 {% endif %}

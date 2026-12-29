@@ -37,9 +37,10 @@ redirect_from:
 <h1 id="news">News</h1>
 
 <div class="news-wrapper">
-  <a href="https://github.com/hukcc/Awesome-Video-Hallucination" class="news-item news-item--pinned news-item--link" target="_blank" rel="noopener noreferrer">
+  <a href="https://github.com/hukcc/Awesome-Self-Improving-Agents" class="news-item news-item--pinned news-item--link" target="_blank" rel="noopener noreferrer">
     <span class="news-date">TOP</span>
-    <span class="news-text">Paper list of Video LLM hallucination. Welcome to Star and Contribute!</span>
+    <span class="news-text"><strong>Awesome Recursive Self-Improvement&nbsp;(RSI)</strong><span class="pin-description"> · Papers and code on self-improving agents</span></span>
+    <i class="fa-brands fa-github" aria-hidden="true"></i>
   </a>
   <div class="news-scroll" role="region" aria-label="Recent news" tabindex="0">
     <a href="#pub-mft-vlm" class="news-item news-item--link">
@@ -111,7 +112,7 @@ redirect_from:
     </div>
     <div class="pub-content">
       <button type="button" class="pub-copy" data-url="/papers/grace/" aria-label="Copy link to When Plausibility Fails: Learning Human-Aligned Layout Evaluation with VLMs" title="Copy paper link"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
-      <div class="pub-title"><a href="/papers/grace/">When Plausibility Fails: Learning <span class="pub-term">Human-Aligned</span> Layout Evaluation with VLMs</a></div>
+      <div class="pub-title"><a href="/papers/grace/">When Plausibility Fails: Learning <span class="pub-term">Human-Aligned</span> Layout Evaluation with&nbsp;VLMs</a></div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Zhaowen&nbsp;Wang, Shraman&nbsp;Pramanick, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="panels">
@@ -125,7 +126,7 @@ redirect_from:
     <div class="pub-actions">
       <details class="pub-summary">
         <summary>TL;DR</summary>
-        <div class="pub-tldr">GRACE critiques a layout, guides a Codex editing agent, and scores the resulting revisions. It uses its own judgments to generate preference pairs for successive rounds of GRPO training. <span class="pub-term">GRACE-27B</span> reached <strong>83.7% accuracy on DesignJudge</strong>, close to the 84.2% achieved by <span class="pub-phrase">non-expert raters.</span></div>
+        <div class="pub-tldr">GRACE critiques layouts, guides a Codex editing agent, and ranks the edits it helped produce. In each round, GRACE uses those rankings to create preference pairs for its next GRPO update. <span class="pub-term">GRACE-27B</span> achieved <strong>83.7% mean accuracy</strong> on DesignJudge. In a user study, a majority of raters preferred edits guided by <span class="pub-term">GRACE-27B</span> over those guided by <span class="pub-term">Gemini-4-argon</span> on <strong>70% of Crello layouts</strong>.</div>
       </details>
     </div>
   </div>
@@ -185,7 +186,7 @@ redirect_from:
     <div class="pub-actions">
       <details class="pub-summary">
         <summary>TL;DR</summary>
-        <div class="pub-tldr">To infer which elements of a design belong together, MASON matches design metadata to visible elements and models their 3D layer structure. On CoDeLayout, our benchmark of over 20,000&nbsp;examples, <span class="pub-term">Qwen2.5-VL-7B</span> with MASON achieved <strong>91.66% weighted accuracy</strong>, a 20% relative improvement over <span class="pub-term">GPT-5</span>.</div>
+        <div class="pub-tldr">MASON matches design metadata to visual elements and models their 3D layer structure to identify which elements belong together. On CoDeLayout, our benchmark of about 20,000&nbsp;examples, <span class="pub-term">Qwen2.5-VL-7B</span> with MASON achieved <strong>91.66% weighted accuracy</strong>, a 15% relative gain over <span class="pub-term">GPT-o3</span>. With just 30% of the training data, MASON outperformed direct fine-tuning on the full dataset (89.32% vs. 88.80%).</div>
       </details>
       <div class="pub-links">
         <a class="resource-arxiv" href="https://arxiv.org/abs/2608.26716" title="arXiv 2608.26716" aria-label="arXiv 2608.26716" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
@@ -528,9 +529,9 @@ redirect_from:
   --home-wash: #EFF1F2;
   --home-rule: #E0E6E8;
   --home-focus: #339CA3;
-  --home-shadow: 0 2px 7px rgba(38,50,56,.045);
+  --home-shadow: 0 1px 4px rgba(38,50,56,.04);
   --card-hover: #FAFDFD;
-  --card-shadow: rgba(38,50,56,.115);
+  --card-shadow: rgba(38,50,56,.10);
   --card-line: #39ADB5;
   --topic-agents: #7043A6;
   --topic-training: #3759A9;
@@ -553,7 +554,7 @@ redirect_from:
   --date-bg: #F0F3F8;
   --date-text: #4E6893;
   --badge-bg: #E9EEF5;
-  --badge-text: #4B648E;
+  --badge-text: #315E9E;
   --preprint-bg: #F4EAFB;
   --preprint-text: #933ACD;
   --review-bg: #EFF1F2;
@@ -568,7 +569,7 @@ html[data-theme="dark"] {
   color-scheme: dark;
   --global-bg-color: #263238;
   --global-text-color: #EEFFFF;
-  --global-text-color-light: #B2CCD6;
+  --global-text-color-light: #BED3DB;
   --global-link-color: #80CBC4;
   --global-link-color-hover: #EEFFFF;
   --global-border-color: #465A64;
@@ -603,7 +604,7 @@ html[data-theme="dark"] {
   --date-bg: #263243;
   --date-text: #82AAFF;
   --badge-bg: #2B394D;
-  --badge-text: #82AAFF;
+  --badge-text: #9BBEFF;
   --preprint-bg: #393348;
   --preprint-text: #C792EA;
   --review-bg: #3A484E;
@@ -818,6 +819,10 @@ body [hidden] { display: none !important; }
   margin: 1.22rem 0 .6rem;
 }
 #main .page__title { margin-top: -.24rem; }
+#main .page__content :is(#news, #research, #experience) {
+  font-weight: 680;
+  font-size: clamp(25px, 1.45rem, 27px);
+}
 #main .section-link {
   display: inline-flex;
   align-items: center;
@@ -970,6 +975,12 @@ a.news-item--link.news-item--pinned:hover {
   background: var(--pin-hover);
 }
 
+.news-item--pinned strong { font-weight: 650; }
+.news-item--pinned > i { color: var(--global-link-color); font-size: 1rem; }
+.news-item--pinned .news-text { text-wrap: pretty; }
+@media (max-width: 720px), (min-width: 925px) and (max-width: 1040px) {
+  .news-item--pinned .pin-description { display: none; }
+}
 .news-item--pinned .news-date {
   background: var(--pin-bg);
   color: var(--pin-text);
@@ -1042,7 +1053,7 @@ a.news-item--link.news-item--pinned:hover {
   --pub-min: 18.5rem;
   container: papers / inline-size;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--pub-min)), 1fr));
-  gap: .65rem .75rem;
+  gap: clamp(12px, .75rem, 14px);
   align-items: start;
 }
 .pub-grid.is-packed {
@@ -1184,6 +1195,12 @@ a.news-item--link.news-item--pinned:hover {
 @media (hover: hover) and (min-width: 901px) {
   .pub-zoom:hover + .pub-thumb-preview { display: block; }
 }
+.pub-item[data-status="published"] .pub-badge {
+  font-weight: 740;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .01em;
+}
+.pub-item[data-status="published"] .pub-badge::before { box-shadow: 0 0 0 .16rem var(--badge-bg); }
 .pub-item[data-status="preprint"] .pub-badge {
   --badge-bg: var(--preprint-bg);
   --badge-text: var(--preprint-text);
@@ -1231,7 +1248,7 @@ a.news-item--link.news-item--pinned:hover {
 .pub-title {
   font-size: clamp(17px, .97rem, 18px);
   line-height: 1.33;
-  font-weight: 600;
+  font-weight: 620;
   letter-spacing: -.019em;
   color: var(--home-heading);
   overflow-wrap: anywhere;
@@ -1244,6 +1261,7 @@ a.news-item--link.news-item--pinned:hover {
   letter-spacing: -.016em;
   word-spacing: -.02em;
   color: var(--global-text-color-light);
+  color: color-mix(in srgb, var(--global-text-color-light) 94%, var(--home-surface));
   overflow-wrap: anywhere;
   text-wrap: wrap;
 }
@@ -1255,7 +1273,7 @@ a.news-item--link.news-item--pinned:hover {
   place-items: center;
   width: 28px;
   height: 28px;
-  margin: -2px -4px -4px 4px;
+  margin: -4px -4px -2px 4px;
   border-radius: 7px;
   border: 0;
   padding: 0;
@@ -1295,8 +1313,10 @@ a.news-item--link.news-item--pinned:hover {
 .pub-topic[data-area="trust"]    { color: var(--topic-trust); }
 .pub-labels > span {
   font-size: 12px;
+  min-height: 22px;
+  box-sizing: border-box;
   text-align: center;
-  padding: .13rem .32rem;
+  padding: 2px .4em;
   border-radius: 6px;
   text-wrap: balance;
   background: var(--home-wash);
@@ -1308,7 +1328,7 @@ a.news-item--link.news-item--pinned:hover {
   color: var(--work-ink);
   background: var(--work-bg);
   box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--work-border) 64%, var(--work-bg));
-  font-weight: 700;
+  font-weight: 600;
 }
 .internship-badge img { flex: none; width: 1.15em; height: auto; }
 html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1); }
@@ -1351,13 +1371,13 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   flex-basis: 100%;
   border-radius: 7px;
   background: var(--home-accent);
-  background: color-mix(in srgb, var(--home-accent) 38%, var(--home-surface));
-  box-shadow: inset 3px 0 var(--tldr-line);
+  background: color-mix(in srgb, var(--global-link-color) 7%, var(--home-surface));
+  box-shadow: inset 3px 0 var(--tldr-line), inset 0 0 0 1px var(--home-rule);
 }
 .pub-summary[open] summary { background: transparent; }
 .pub-summary[open] summary::after { transform: translateY(.1em) rotate(225deg); }
 .pub-tldr {
-  padding: 0 .6rem .42rem;
+  padding: .08rem .68rem .55rem;
   font-size: 14px;
   line-height: 1.47;
   letter-spacing: -.008em;
@@ -1395,8 +1415,16 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   min-height: 1.7rem;
   transition: background-color .15s ease, box-shadow .15s ease;
 }
-.pub-links a i { font-size: 1.1em; }
-.pub-links a .ai-arxiv { font-size: 1.23em; }
+.pub-links a i {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 1em;
+  height: 1em;
+  font-size: 1.08em;
+  line-height: 1;
+}
+.pub-links a .ai-arxiv::before { font-size: 1.15em; }
 #main .pub-links a:is(:hover, :focus-visible) {
   text-decoration: none;
   background: color-mix(in srgb, currentColor 16%, var(--home-surface));
@@ -1488,7 +1516,7 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
 html:has(#figure-viewer[open]) { overflow: hidden; }
 
 /* Experience */
-.exp-card { margin-top: .65rem; }
+.exp-card { margin-top: clamp(12px, .75rem, 14px); }
 .exp-list {
   container: roles / inline-size;
   display: grid;
@@ -1533,7 +1561,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   align-items: baseline;
   gap: .08rem .62rem;
   font-size: 15.5px;
-  font-weight: 640;
+  font-weight: 680;
   letter-spacing: -.017em;
   line-height: 1.3;
   color: var(--home-heading);
@@ -1568,7 +1596,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   color: var(--date-text);
   font-size: 13.5px;
   font-weight: 600;
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: lining-nums tabular-nums;
   white-space: nowrap;
   transition: none;
 }
@@ -1579,6 +1607,8 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   line-height: 1.4;
   color: var(--global-text-color-light);
 }
+#adobe-2026 .exp-role > span:first-child { color: var(--home-heading); font-weight: 620; }
+#adobe-2026 .exp-entry::after { background: var(--global-link-color); }
 .exp-supervisor a { color: var(--global-link-color); }
 .exp-lab { font-weight: 600; }
 .exp-lab::after {
@@ -1642,12 +1672,12 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
 /* The sidebar changes the usable column width at the desktop breakpoint. */
 .profile-details {
   container-type: inline-size;
-  margin-top: .62rem;
+  margin-top: clamp(12px, .75rem, 14px);
 }
 .detail-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: .56rem .7rem;
+  gap: clamp(12px, .75rem, 14px);
 }
 .detail-card {
   min-width: 0;
@@ -1663,10 +1693,12 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
 #main .page__content .detail-card h1 {
   margin: 0 0 .08rem;
   font-size: 18px;
+  font-weight: 680;
   line-height: 1.32;
   gap: .46rem;
   letter-spacing: -.025em;
 }
+#main .page__content .exp-card #experience i { font-size: .78em; }
 .detail-card h1 i {
   color: var(--global-link-color);
   font-size: 15px;
@@ -1856,11 +1888,39 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
 }
 @media (max-width: 720px) {
   #main .page__title, #main .page__content h1 { font-size: 24px; gap: .65rem; }
+  #main .page__content :is(#news, #research, #experience) { font-size: 24px; }
+  #site-nav .hidden-links {
+    width: min(13rem, calc(100vw - 2.4rem));
+    max-height: calc(100dvh - 5.5rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border-radius: 12px;
+    border-color: var(--home-rule);
+    padding: .32rem;
+    margin-top: .48rem;
+    box-shadow: 0 6px 24px var(--card-shadow);
+  }
+  #site-nav .hidden-links::before, #site-nav .hidden-links::after { display: none; }
+  #site-nav .hidden-links li { border: 0; padding: 0; }
+  #site-nav .hidden-links a {
+    margin: 0;
+    padding: .6rem .75rem;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    line-height: 1.35;
+    border-radius: 7px;
+    font-size: 15px;
+  }
+  #site-nav .hidden-links a:is(:hover, :focus-visible, [aria-current="location"]) {
+    color: var(--global-link-color);
+    background: var(--home-accent);
+  }
   #main .intro-block p { font-size: 1rem; }
   #main .section-link { font-size: .86rem; }
 }
 @media (max-width: 404px) {
-  #main #research { font-size: 22px; }
+  #main .page__content #research { font-size: 22px; }
 }
 @media (max-width: 375px) {
   .greedy-nav .masthead__menu-item--lg a { font-size: .94rem; }
@@ -1943,6 +2003,8 @@ html[data-theme="dark"] .sidebar .author__urls .fa-linkedin { color: #87ccf8; }
   const dropdown = document.querySelector('#site-nav .hidden-links');
   if (menu && dropdown) {
     menu.setAttribute('aria-label', 'Navigation menu');
+    dropdown.id = 'mobile-navigation';
+    menu.setAttribute('aria-controls', dropdown.id);
     const syncMenu = () => menu.setAttribute('aria-expanded', String(!dropdown.classList.contains('hidden')));
     new MutationObserver(syncMenu).observe(dropdown, { attributes: true, attributeFilter: ['class'] });
     syncMenu();
@@ -2115,6 +2177,14 @@ html[data-theme="dark"] .sidebar .author__urls .fa-linkedin { color: #87ccf8; }
     const title = card.querySelector('.pub-title');
     if (!badge || !title) return;
     link.setAttribute('aria-description', title.textContent.trim());
+    /* Expand before the native anchor jump so the browser keeps its history
+       and the selected card stays in its original column. */
+    link.addEventListener('click', function (event) {
+      if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey ||
+          event.shiftKey || event.altKey) return;
+      const details = card.querySelector('details.pub-summary');
+      if (details) details.open = true;
+    });
 
     function showPeek() {
       const heading = document.createElement('b');

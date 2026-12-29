@@ -5,11 +5,11 @@ paper_id: "grace"
 title: "When Plausibility Fails: Learning Human-Aligned Layout Evaluation with VLMs"
 share_title: "GRACE · When Plausibility Fails: Learning Human-Aligned Layout Evaluation with VLMs"
 venue: "Under review"
-excerpt: "GRACE critiques a layout, guides a Codex editing agent, and scores the resulting revisions."
+excerpt: "GRACE learns from the edits it guides by ranking them and using those rankings to train the next version of the evaluator."
 share_image: "/images/pub_grace.jpg"
 share_image_alt: "GRACE teaser comparing human-designed posters with alternative layouts and showing how human and model preferences differ."
 share_image_width: 1280
 share_image_height: 1540
 paper_authors: ["Yiyang Huang", "Zhaowen Wang", "Shraman Pramanick", "Yun Fu"]
 ---
-GRACE critiques a layout, guides a Codex editing agent, and scores the resulting revisions. It uses its own judgments to generate preference pairs for successive rounds of GRPO training. GRACE-27B reached <strong>83.7% accuracy on DesignJudge</strong>, close to the 84.2% achieved by non-expert raters.
+GRACE critiques layouts, guides a Codex editing agent, and ranks the edits it helped produce. In each round, GRACE uses those rankings to create preference pairs for its next GRPO update. GRACE-27B achieved <strong>83.7% mean accuracy</strong> on DesignJudge. In a user study, a majority of raters preferred edits guided by GRACE-27B over those guided by Gemini-4-argon on <strong>70% of Crello layouts</strong>.
