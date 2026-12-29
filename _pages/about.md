@@ -16,23 +16,19 @@ redirect_from:
 <div class="intro-block">
   <p>
     I am a third-year Ph.D. candidate at <a href="https://www.northeastern.edu/">Northeastern University</a> in Boston,
-    advised by <a href="https://www1.ece.neu.edu/~yunfu/">Prof. Yun Raymond&nbsp;Fu</a> in the
+    advised by <a href="https://www1.ece.neu.edu/~yunfu/">Prof. Yun Raymond Fu</a> in the
     <a href="https://fulab.sites.northeastern.edu/">SMILE Lab</a>.
     I interned at <a class="intro-company" href="https://research.adobe.com/"><img src="/images/Adobe.png" alt=""> <strong>Adobe Research</strong></a> in the summers of 2025 and 2026.
   </p>
   <p>
     I aim to build capable, reliable, and efficient <strong>multimodal large language models (MLLMs) and agents</strong> through post-training and self-improvement, with a focus on video understanding, layout &amp; document understanding, and visual hallucination detection &amp; mitigation.
   </p>
-  <dl class="research-interests">
-    <dt>Multimodal Agents</dt>
-    <dd>Planning, <a href="#pub-racer" data-paper="RACER" aria-label="Tool Use — RACER">Tool Use</a>, and <a href="#pub-grace" data-paper="GRACE" aria-label="Recursive Self-Improvement (RSI) — GRACE">Recursive Self-Improvement (RSI)</a></dd>
-    <dt>MLLMs</dt>
-    <dd>Reasoning, Reflection, <a href="#pub-mason" data-paper="MASON" aria-label="Mid-Training — MASON">Mid-Training</a>, and <a href="#pub-grace" data-paper="GRACE" aria-label="Post-Training — GRACE">Post-Training</a></dd>
-    <dt>Trustworthy MLLMs</dt>
-    <dd>Alignment, Evaluation, <a href="#pub-videollm-hallucination" data-paper="Survey" aria-label="Hallucination Detection — Survey">Hallucination Detection</a> &amp; <a href="#pub-shield" data-paper="SHIELD" aria-label="Mitigation — SHIELD">Mitigation</a></dd>
-    <dt>Efficient MLLMs</dt>
-    <dd><a href="#pub-mft-vlm" data-paper="MFT" aria-label="Efficient Training — MFT">Efficient Training</a> &amp; Inference, <a href="#pub-dcode" data-paper="D-CoDe" aria-label="Token Compression — D-CoDe">Token Compression</a>, and <a href="#pub-streamvlm" data-paper="StreamVLM" aria-label="Long-Context Modeling — StreamVLM">Long-Context Modeling</a></dd>
-  </dl>
+  <ul class="research-interests">
+    <li><strong>Multimodal Agents</strong> · Planning, <a href="#pub-racer" data-paper="RACER" aria-label="Tool Use — RACER">Tool Use</a>, and <a href="#pub-grace" data-paper="GRACE" aria-label="Recursive Self-Improvement (RSI) — GRACE">Recursive Self-Improvement (RSI)</a></li>
+    <li><strong>MLLMs</strong> · Reasoning, Reflection, <a href="#pub-mason" data-paper="MASON" aria-label="Mid-Training — MASON">Mid-Training</a>, and <a href="#pub-grace" data-paper="GRACE" aria-label="Post-Training — GRACE">Post-Training</a></li>
+    <li><strong>Trustworthy MLLMs</strong> · Alignment, Evaluation, <a href="#pub-videollm-hallucination" data-paper="Survey" aria-label="Hallucination Detection — Survey">Hallucination Detection</a> &amp; <a href="#pub-shield" data-paper="SHIELD" aria-label="Mitigation — SHIELD">Mitigation</a></li>
+    <li><strong>Efficient MLLMs</strong> · <a href="#pub-mft-vlm" data-paper="MFT" aria-label="Efficient Training — MFT">Efficient Training</a> &amp; Inference, <a href="#pub-dcode" data-paper="D-CoDe" aria-label="Token Compression — D-CoDe">Token Compression</a>, and <a href="#pub-streamvlm" data-paper="StreamVLM" aria-label="Long-Context Modeling — StreamVLM">Long-Context Modeling</a></li>
+  </ul>
   <div class="intro-callout">
     <em class="intro-callout__text">Actively seeking internship opportunities for <strong>Spring/Summer 2027</strong>.</em>
   </div>
@@ -809,38 +805,21 @@ body [hidden] { display: none !important; }
 .section-link .ai { font-size: 1.25em; }
 #main .intro-block p {
   margin: 0 0 .78rem;
-  line-height: 1.6;
-  font-size: clamp(16px, .92rem, 17px);
-  letter-spacing: -.008em;
-  text-align: justify;
-  text-align-last: left;
-  text-justify: inter-word;
-  hyphens: auto;
-  hyphenate-limit-chars: 9 4 4;
-  overflow-wrap: anywhere;
-}
-.intro-block strong { font-weight: 650; }
-#main .intro-block p:last-of-type { margin-bottom: .58rem; }
-#main .research-interests {
-  display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  gap: .25rem 1.12rem;
-  margin: 0 0 .88rem;
-  padding: 0;
-  font-size: clamp(15px, .85rem, 16px);
-  line-height: 1.5;
-}
-#main .research-interests :is(dt, dd) {
-  font: inherit;
-  margin: 0;
-  padding: 0;
+  line-height: 1.66;
+  font-size: .97rem;
   text-wrap: pretty;
 }
-#main .research-interests dt {
-  color: var(--home-heading);
-  font-weight: 650;
-  letter-spacing: -.019em;
+.intro-block strong { font-weight: 650; }
+#main .intro-block p:last-of-type { margin-bottom: .38rem; }
+#main .research-interests {
+  margin: 0 0 .76rem;
+  padding-left: 1.12rem;
+  font-size: .9rem;
+  line-height: 1.5;
 }
+#main .research-interests li { margin: .16rem 0; padding-left: .08rem; text-wrap: pretty; }
+#main .research-interests li::marker { color: var(--material-accent); }
+.research-interests strong { color: var(--home-heading); }
 #main .research-interests a {
   color: var(--global-link-color);
   font-weight: 500;
@@ -871,9 +850,9 @@ body [hidden] { display: none !important; }
   line-height: 1.38;
 }
 .paper-peek b { color: var(--global-link-color); display: block; margin-bottom: .23rem; }
-@media (max-width: 660px) {
-  #main .research-interests { grid-template-columns: minmax(0, 1fr); gap: .09rem; }
-  #main .research-interests dd + dt { margin-top: .4rem; }
+@media (max-width: 600px) {
+  #main .research-interests { font-size: .93rem; }
+  #main .research-interests li { margin-block: .34rem; }
 }
 .intro-company { white-space: nowrap; }
 .intro-company img { width: 1.05em; height: auto; vertical-align: -.1em; }
@@ -1600,6 +1579,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
 }
 @media (max-width: 720px) {
   #main .page__title, #main .page__content h1 { font-size: 24px; gap: .65rem; margin-bottom: .78rem; }
+  #main .intro-block p { font-size: 1rem; line-height: 1.59; }
   #main .section-link { font-size: .86rem; }
 }
 @media (max-width: 404px) {
