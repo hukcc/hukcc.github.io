@@ -1133,7 +1133,11 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   font-size: .78rem;
   line-height: 1.49;
   font-variant-numeric: tabular-nums;
-  text-wrap: pretty;
+  text-align: justify;
+  text-align-last: left;
+  text-justify: inter-word;
+  hyphens: auto;
+  hyphenate-limit-chars: 9 4 4;
   overflow-wrap: anywhere;
 }
 .pub-tldr strong { font-weight: 650; color: var(--home-heading); }
