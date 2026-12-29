@@ -350,8 +350,8 @@ redirect_from:
   </dialog>
 </div>
 
-# Experience
-
+<section class="detail-card exp-card" aria-labelledby="experience">
+<h1 id="experience"><i class="fa-solid fa-briefcase" aria-hidden="true"></i>Experience</h1>
 <div class="exp-list">
   <div class="exp-item" id="northeastern">
     <div class="exp-media">
@@ -427,6 +427,7 @@ redirect_from:
     </div>
   </div>
 </div>
+</section>
 
 <div class="profile-details">
   <div class="detail-grid">
@@ -506,7 +507,7 @@ redirect_from:
    Light text colors are darkened where needed for contrast on card backgrounds. */
 :root {
   color-scheme: light;
-  --home-width: 63rem;
+  --home-width: 76rem;
   --global-bg-color: #FAFAFA;
   --global-text-color: #37474F;
   --global-text-color-light: #536D79;
@@ -1030,21 +1031,38 @@ a.news-item--link.news-item--pinned:hover {
 
 .pub-grid {
   display: grid;
-  --pub-min: 21rem;
+  --pub-min: 18.5rem;
+  container: papers / inline-size;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--pub-min)), 1fr));
   gap: .65rem .75rem;
   align-items: start;
 }
-/* CSS owns the column widths. Keep the slightly wider first column for GRACE. */
 .pub-grid.is-packed {
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   grid-auto-rows: 2px;
   grid-auto-flow: row dense;
   row-gap: 0;
 }
-/* Opening an abstract should only move the cards below it in that column. */
-.pub-grid.is-packed > :nth-child(odd) { grid-column: 1; }
-.pub-grid.is-packed > :nth-child(even) { grid-column: 2; }
+/* Keep each publication in the same column when its abstract opens. */
+.pub-grid.is-packed > :nth-child(odd) { grid-column: 1 / span 3; }
+.pub-grid.is-packed > :nth-child(even) { grid-column: 4 / span 3; }
+@media (min-width: 1308px) {
+  /* Give the wide opening figures a little more room on the left. */
+  .pub-grid.is-packed {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 1.2fr) minmax(0, .8fr) repeat(2, minmax(0, 1fr));
+  }
+}
+@container papers (max-width: 43rem) {
+  .pub-grid.is-packed > .pub-item { padding-inline: .65rem; }
+  .pub-grid.is-packed .pub-labels { gap: .2rem; }
+  .pub-grid.is-packed .pub-labels > span { padding-inline: .28em; font-size: 11.5px; }
+}
+@container papers (min-width: 52rem) {
+  .pub-grid.is-packed > :nth-child(n+3) { padding-inline: .68rem; }
+  .pub-grid.is-packed > :nth-child(3n+3) { grid-column: 1 / span 2; }
+  .pub-grid.is-packed > :nth-child(3n+4) { grid-column: 3 / span 2; }
+  .pub-grid.is-packed > :nth-child(3n+5) { grid-column: 5 / span 2; }
+}
 /* The global theme animates all properties on spans and images. Never animate
    type or figure dimensions while the page is finding its final layout. */
 .pub-item :is(span, img, strong, i) { transition: none; }
@@ -1345,6 +1363,7 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   box-shadow: inset 0 0 0 1px currentColor;
 }
 @media (max-width: 720px) {
+  .pub-grid { --pub-min: 19.5rem; }
   .pub-item { padding: .58rem .7rem; }
   .pub-phrase { white-space: nowrap; }
   .pub-labels > span, #main .pub-links a { font-size: .75rem; }
@@ -1367,7 +1386,12 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   .pub-summary summary { padding-inline: .44rem; gap: .35rem; }
   #main .pub-links a { padding-inline: .36rem; }
 }
-@container (max-width: 285px) {
+@media (min-width: 721px) {
+  @container (max-width: 335px) {
+    .pub-summary summary, #main .pub-links a { font-size: 12px; padding-inline: .42rem; }
+  }
+}
+@container (max-width: 292px) {
   .pub-links:has(a:nth-child(3)) .ai-arxiv { display: none; }
 }
 @media (max-width: 370px) {
@@ -1416,11 +1440,13 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
 html:has(#figure-viewer[open]) { overflow: hidden; }
 
 /* Experience */
+.exp-card { margin-top: .65rem; }
 .exp-list {
+  container: roles / inline-size;
   display: grid;
-  gap: .44rem;
+  gap: .78rem;
 }
-.exp-item, .detail-card {
+.detail-card {
   border: 1px solid var(--home-rule);
   border-radius: 12px;
   background: var(--home-surface);
@@ -1428,13 +1454,12 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
 }
 .exp-item {
   display: grid;
-  grid-template-columns: 2.5rem minmax(0, 1fr);
+  grid-template-columns: 2.15rem minmax(0, 1fr);
   grid-template-areas: "logo org" "logo roles";
   align-items: start;
-  gap: .12rem .78rem;
-  padding: .5rem .86rem;
+  gap: .1rem .62rem;
 }
-.exp-item:is(:target, :focus-within) { border-color: var(--material-accent); }
+.exp-item:is(:target, :focus-within) .exp-org { color: var(--global-link-color); }
 .exp-media {
   grid-area: logo;
   display: grid;
@@ -1455,7 +1480,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   flex-wrap: wrap;
   align-items: baseline;
   gap: .08rem .62rem;
-  font-size: 17px;
+  font-size: 15.5px;
   font-weight: 640;
   letter-spacing: -.017em;
   line-height: 1.3;
@@ -1534,23 +1559,28 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   border-radius: 50%;
   box-shadow: 0 0 0 2px var(--home-surface);
 }
-@media (max-width: 660px) {
+@container roles (min-width: 760px) {
   .exp-item {
-    grid-template-columns: 2.3rem minmax(0,1fr);
+    grid-template-columns: 2.15rem minmax(202px, 23%) minmax(0, 1fr);
+    grid-template-areas: "logo org roles";
+  }
+  .exp-org { flex-direction: column; }
+}
+@container roles (max-width: 580px) {
+  .exp-item {
     grid-template-areas: "logo org" "roles roles";
     align-items: center;
-    gap: .36rem .65rem;
-    padding: .6rem .75rem;
+    row-gap: .24rem;
   }
   .exp-media { margin: 0; }
   .exp-org { flex-direction: column; }
-  .exp-role { font-size: .9rem; }
-  .exp-date { font-size: .82rem; }
+  .exp-role { font-size: 14px; }
+  .exp-date { font-size: 13px; }
   .exp-role > span:first-child, .exp-supervisor { text-wrap: balance; }
   .exp-supervisor a { white-space: nowrap; }
   .exp-entry:not(:last-child) { padding-bottom: .46rem; }
 }
-@media (max-width: 360px) {
+@container roles (max-width: 302px) {
   .exp-lab { display: block; }
   .exp-lab::after { content: none; }
 }
