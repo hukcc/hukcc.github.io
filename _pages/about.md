@@ -104,7 +104,7 @@ redirect_from:
     <div class="pub-meta">
       <div class="pub-badge">Under review</div>
       <div class="pub-labels">
-        <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
+        <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship</span>
         <span class="pub-topic" data-area="agents">Self-Improvement</span>
         <span class="pub-topic" data-area="training">Post-Training</span>
       </div>
@@ -121,7 +121,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_grace.jpg?v=panels" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> GRACE critiques a layout, guides a Codex editing agent, and scores the resulting revisions. It uses its own judgments to generate preference pairs for successive rounds of GRPO training. <span class="pub-term">GRACE-27B</span> reached 83.7% accuracy on DesignJudge, close to the 84.2% achieved by non-expert raters.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> GRACE critiques a layout, guides a Codex editing agent, and scores the resulting revisions. It uses its own judgments to generate preference pairs for successive rounds of GRPO training. <span class="pub-term">GRACE-27B</span> reached <strong>83.7% accuracy on DesignJudge</strong>, close to the 84.2% achieved by non-expert raters.</div>
   </div>
 
   <div class="pub-item" id="pub-racer" data-status="preprint">
@@ -143,7 +143,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_racer.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> RACER is a reflective agent that breaks a question into search queries, retrieves video frames with a search tool, and uses visual feedback to refine its queries. With a <span class="pub-term">32-frame</span> budget, the four models we tested gained <span class="pub-term">4.3–6.6</span>&nbsp;points over uniform sampling, averaged across <span class="pub-term">Video-MME</span>, MLVU, and LongVideoBench.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> RACER is a reflective agent that breaks a question into search queries, retrieves video frames with a search tool, and uses visual feedback to refine its queries. With a <span class="pub-term">32-frame</span> budget, the four models we tested gained <strong><span class="pub-term">4.3–6.6</span>&nbsp;points</strong> over uniform sampling, averaged across <span class="pub-term">Video-MME</span>, MLVU, and LongVideoBench.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2610.08954" title="arXiv 2610.08954" aria-label="arXiv 2610.08954" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
     </div>
@@ -153,7 +153,7 @@ redirect_from:
     <div class="pub-meta">
       <div class="pub-badge">ECCV 2026</div>
       <div class="pub-labels">
-        <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship Work</span>
+        <span class="internship-badge"><img src="/images/Adobe.png" alt="Adobe"> Internship</span>
         <span class="pub-topic" data-area="training">Mid-Training</span>
       </div>
     </div>
@@ -169,7 +169,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> To infer which elements of a design belong together, MASON matches design metadata to visible elements and models their 3D layer structure. On CoDeLayout, our benchmark of over 20,000&nbsp;examples, <span class="pub-term">Qwen2.5-VL-7B</span> with MASON achieved 91.66% weighted accuracy, a 20% relative improvement over <span class="pub-term">GPT-5</span>.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> To infer which elements of a design belong together, MASON matches design metadata to visible elements and models their 3D layer structure. On CoDeLayout, our benchmark of over 20,000&nbsp;examples, <span class="pub-term">Qwen2.5-VL-7B</span> with MASON achieved <strong>91.66% weighted accuracy</strong>, a 20% relative improvement over <span class="pub-term">GPT-5</span>.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2608.26716" title="arXiv 2608.26716" aria-label="arXiv 2608.26716" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/Beyond-Atomic-Layouts/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -195,7 +195,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_arr_hallucination.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> A video model can mistake sitting down for standing up or report a sound that never occurred. Our survey distinguishes dynamic distortion from content fabrication and maps each type of error to the benchmarks that measure it and the methods that address it.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> A video model can mistake sitting down for standing up or report a sound that never occurred. Our survey distinguishes <strong>dynamic distortion</strong> from <strong>content fabrication</strong> and maps each type of error to the benchmarks that measure it and the methods that address it.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2604.12944" title="arXiv 2604.12944" aria-label="arXiv 2604.12944" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-browser" href="https://hukcc.github.io/Awesome-Video-Hallucination/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Interactive Browser</a>
@@ -221,7 +221,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_shield.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Visual encoders can favor familiar patterns or overreact to small changes in an image, leading models to describe objects that are absent. SHIELD edits visual tokens at inference time and uses adversarial contrastive decoding to reduce these errors. On <span class="pub-term">LLaVA-1.5</span>, it reduced the object hallucination rate in captions by 27% relative to the baseline.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Visual encoders can favor familiar patterns or overreact to small changes in an image, leading models to describe objects that are absent. SHIELD edits visual tokens at inference time and uses adversarial contrastive decoding to reduce these errors. On <span class="pub-term">LLaVA-1.5</span>, it reduced the object hallucination rate in captions by <strong>27% relative to the baseline</strong>.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2510.16596" title="arXiv 2510.16596" aria-label="arXiv 2510.16596" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/SHIELD/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -247,7 +247,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_dcode.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> <span class="pub-term">D-CoDe</span> adapts models pretrained on images to answer questions about long videos. It breaks a question into subquestions, selects relevant frames, and compresses visual tokens to fit more of the video into the model’s context. Without additional training, <span class="pub-term">D-CoDe</span> raised <span class="pub-term">LLaVA-NeXT-7B’s</span> accuracy on EgoSchema from 44.8% to&nbsp;58.0%.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> <span class="pub-term">D-CoDe</span> adapts models pretrained on images to answer questions about long videos. It breaks a question into subquestions, selects relevant frames, and compresses visual tokens to fit more of the video into the model’s context. Without additional training, <span class="pub-term">D-CoDe</span> raised <span class="pub-term">LLaVA-NeXT-7B’s</span> accuracy on EgoSchema from <strong>44.8% to&nbsp;58.0%</strong>.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2510.08818" title="arXiv 2510.08818" aria-label="arXiv 2510.08818" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
       <a class="resource-project" href="https://hukcc.github.io/D-CoDe/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Project</a>
@@ -273,7 +273,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_mft_vlm.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Mask <span class="pub-term">Fine-Tuning</span> (MFT) adapts a vision-language model to a new task while keeping its pretrained weights frozen. It learns a binary mask that switches off selected connections in the projector and language model. The resulting task-specific subnetworks outperformed both LoRA and full fine-tuning on multiple benchmarks.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Mask <span class="pub-term">Fine-Tuning</span> (MFT) adapts a vision-language model to a new task while keeping its pretrained weights frozen. It learns a binary mask that switches off selected connections in the projector and language model. The resulting <strong>task-specific subnetworks</strong> outperformed both LoRA and full fine-tuning on multiple benchmarks.</div>
     <div class="pub-links">
       <a class="resource-paper" href="https://openreview.net/forum?id=0gHEpzGMuS" rel="noopener noreferrer"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>OpenReview</a>
     </div>
@@ -297,7 +297,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_streamvlm.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> StreamVLM adapts offline vision-language models to answer questions as a video unfolds. It uses optical flow to divide the incoming video into events and stores their representations in the KV&nbsp;cache. When a question arrives, nearest-neighbor search retrieves relevant past events so the model can interpret the current frame in context.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> StreamVLM adapts offline vision-language models to answer questions as a video unfolds. It uses optical flow to divide the incoming video into events and stores their representations in the KV&nbsp;cache. When a question arrives, <strong>nearest-neighbor search</strong> retrieves relevant past events so the model can interpret the current frame in context.</div>
   </div>
 
 </div>
@@ -920,11 +920,11 @@ a.news-item--link.news-item--pinned:hover {
   box-sizing: border-box;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: .44rem;
-  padding: .72rem .76rem;
+  gap: .53rem;
+  padding: .8rem .84rem;
   border: 1px solid var(--home-rule);
-  border-radius: 12px;
-  box-shadow: var(--home-shadow);
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(38,50,56,.035), 0 4px 14px rgba(38,50,56,.04);
   background: var(--home-surface);
   color: var(--global-text-color);
   transition: box-shadow .18s ease, border-color .18s ease, background-color .18s ease;
@@ -934,7 +934,10 @@ a.news-item--link.news-item--pinned:hover {
   border-color: var(--tldr-line);
   box-shadow: 0 5px 14px var(--card-shadow);
 }
-.pub-item:target { border-color: var(--material-accent); }
+.pub-item:target {
+  border-color: var(--material-accent);
+  box-shadow: 0 0 0 3px var(--home-accent), var(--home-shadow);
+}
 .pub-body { min-width: 0; }
 #main .pub-thumb-link {
   display: block;
@@ -946,12 +949,15 @@ a.news-item--link.news-item--pinned:hover {
   padding: .12rem;
   appearance: none;
   cursor: zoom-in;
-  border: 1px solid var(--home-rule);
+  border: 0;
   background: #fff;
-  border-radius: 8px;
-  transition: border-color .15s ease;
+  border-radius: 7px;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--home-rule) 64%, transparent);
+  transition: box-shadow .15s ease;
 }
-#main .pub-thumb-link:is(:hover, :focus-visible) { border-color: var(--material-accent); }
+#main .pub-thumb-link:is(:hover, :focus-visible) {
+  box-shadow: 0 0 0 1px var(--material-accent);
+}
 .pub-thumb-img {
   display: block;
   height: auto;
@@ -1032,7 +1038,7 @@ a.news-item--link.news-item--pinned:hover {
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr);
   align-items: center;
-  column-gap: .24rem;
+  column-gap: .42rem;
   container-type: inline-size;
 }
 .pub-labels {
@@ -1040,7 +1046,7 @@ a.news-item--link.news-item--pinned:hover {
   justify-content: flex-end;
   align-items: center;
   flex-wrap: wrap;
-  gap: .22rem;
+  gap: .28rem;
   min-width: 0;
 }
 .pub-badge {
@@ -1064,18 +1070,18 @@ a.news-item--link.news-item--pinned:hover {
 }
 .pub-term { white-space: nowrap; }
 .pub-title {
-  font-size: .95rem;
-  line-height: 1.28;
+  font-size: .97rem;
+  line-height: 1.31;
   font-weight: 700;
-  letter-spacing: -.015em;
+  letter-spacing: -.019em;
   color: var(--home-heading);
   overflow-wrap: anywhere;
   text-wrap: pretty;
 }
 .pub-authors {
-  margin-top: .24rem;
+  margin-top: .27rem;
   font-size: .75rem;
-  line-height: 1.4;
+  line-height: 1.42;
   color: var(--global-text-color-light);
   overflow-wrap: anywhere;
   text-wrap: pretty;
@@ -1098,47 +1104,37 @@ a.news-item--link.news-item--pinned:hover {
 .pub-topic[data-area="video"]    { color: var(--topic-video); }
 .pub-topic[data-area="trust"]    { color: var(--topic-trust); }
 .pub-labels > span {
-  font-size: .65rem;
-  padding: .11rem .29rem;
+  font-size: .665rem;
+  padding: .14rem .36rem;
   border-radius: 6px;
   text-wrap: balance;
   background: var(--home-wash);
-  background: color-mix(in srgb, currentColor 6%, var(--home-surface));
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 24%, var(--home-surface));
-}
-/* Keep the status in its own column even when a narrow card needs two rows of tags. */
-#pub-grace .pub-labels > span {
-  padding-inline: .22rem;
-  gap: .16rem;
-}
-#pub-grace .pub-meta, #pub-racer .pub-meta { letter-spacing: -.012em; }
-@container (min-width: 19.5rem) and (max-width: 22rem) {
-  #pub-grace .pub-labels > span, #pub-racer .pub-labels > span {
-    font-size: clamp(11px, 3cqi, .65rem);
-  }
+  background: color-mix(in srgb, currentColor 7%, var(--home-surface));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 18%, var(--home-surface));
 }
 .pub-labels .internship-badge {
   white-space: nowrap;
   color: var(--work-ink);
   background: var(--work-bg);
-  box-shadow: inset 0 0 0 1px var(--work-border);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--work-border) 64%, var(--work-bg));
   font-weight: 700;
 }
 .internship-badge img { flex: none; width: 1.15em; height: auto; }
 html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1); }
+/* Use one quiet margin for the takeaway, leaving the figure visually distinct. */
 .pub-tldr {
-  padding: .42rem .55rem;
-  border-radius: 8px;
-  border: 1px solid var(--tldr-line);
-  border-color: color-mix(in srgb, var(--material-accent) 28%, var(--home-surface));
+  padding: .44rem .56rem;
+  border-inline-start: 3px solid var(--tldr-line);
+  border-radius: 3px 8px 8px 3px;
   background: var(--home-accent);
-  background: color-mix(in srgb, var(--home-accent) 52%, var(--home-surface));
+  background: color-mix(in srgb, var(--home-accent) 38%, var(--home-surface));
   font-size: .78rem;
-  line-height: 1.47;
+  line-height: 1.49;
   font-variant-numeric: tabular-nums;
   text-wrap: pretty;
   overflow-wrap: anywhere;
 }
+.pub-tldr strong { font-weight: 650; color: var(--home-heading); }
 .tldr-label {
   color: var(--global-link-color);
   font-weight: 700;
@@ -1157,13 +1153,14 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
 #main .pub-links a {
   color: var(--resource-ink, var(--global-link-color));
   background: var(--home-wash);
-  background: color-mix(in srgb, currentColor 12%, var(--home-surface));
-  padding-inline: .64rem;
+  background: color-mix(in srgb, currentColor 10%, var(--home-surface));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 14%, var(--home-surface));
+  padding-inline: .66rem;
   border-radius: 999px;
   white-space: nowrap;
-  gap: .32rem;
-  font-weight: 650;
-  min-height: 1.62rem;
+  gap: .36rem;
+  font-weight: 600;
+  min-height: 1.7rem;
   transition: background-color .15s ease, box-shadow .15s ease;
 }
 .pub-links a i { font-size: 1.1em; }
@@ -1179,7 +1176,19 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   .pub-authors { font-size: .81rem; }
   .pub-tldr { font-size: .86rem; }
   .pub-labels > span, #main .pub-links a { font-size: .75rem; }
-  #main .pub-links a { min-height: 1.9rem; }
+  #main .pub-links a { min-height: 2rem; }
+}
+/* Make room for longer topic sets before wrapping within the right side. */
+@container (max-width: 22.5rem) {
+  :is(#pub-grace, #pub-racer) .pub-labels > span {
+    font-size: clamp(11px, 3.1cqi, .665rem);
+    padding-inline: .4em;
+    letter-spacing: -.008em;
+  }
+}
+@container (max-width: 20.5rem) {
+  :is(#pub-grace, #pub-racer) .pub-labels { gap: .19rem; }
+  :is(#pub-grace, #pub-racer) .pub-labels > span { padding-inline: .3em; }
 }
 
 #figure-viewer {
@@ -1632,12 +1641,15 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
             const ends = fit.ends.slice(), edges = fit.edges.slice();
             ends[side] = start + item.rows;
             edges[side] = delta;
-            const cost = fit.cost + item.cost + .14 * Math.abs(delta) + .85 * spare;
-            next.push({ ends, edges, cost, score: cost + 1.5 * Math.max(...ends),
+            const cost = fit.cost + item.cost + .14 * Math.abs(delta) + spare;
+            /* Favor level column ends without stretching the cards or their images. */
+            const uneven = i === cards.length - 1 ? 2 * Math.abs(ends[0] - ends[1]) : 0;
+            const score = cost + 1.5 * Math.max(...ends) + 1.15 * Math.max(0, uneven - gap);
+            next.push({ ends, edges, cost, score,
               items: [...fit.items, { ...item, side, start }] });
           }
         }
-        fits = next.sort((a, b) => a.score - b.score).slice(0, 24);
+        fits = next.sort((a, b) => a.score - b.score).slice(0, 64);
       });
       layout = fits[0].items;
       cards.forEach((card, index) => {
