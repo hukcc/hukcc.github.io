@@ -112,14 +112,14 @@ redirect_from:
     <div class="pub-content">
       <div class="pub-title">When Plausibility Fails: Learning <span class="pub-term">Human-Aligned</span> Layout Evaluation with VLMs</div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Zhaowen&nbsp;Wang, Shraman&nbsp;Pramanick, Yun&nbsp;Fu</div>
-      <div class="pub-body" data-figure="panels">
-        <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for When Plausibility Fails: Learning Human-Aligned Layout Evaluation with VLMs" aria-haspopup="dialog">
-          <img class="pub-thumb-img" src="/images/pub_grace.jpg?v=panels" alt="GRACE teaser comparing human-designed posters with alternative layouts and showing how human and model preferences differ." onerror="this.style.display='none'">
-          <img class="pub-thumb-panel" src="/images/pub_grace.jpg?v=panels" alt="" aria-hidden="true">
-          <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-          <img class="pub-thumb-preview" src="/images/pub_grace.jpg?v=panels" alt="" aria-hidden="true" role="presentation">
-        </button>
-      </div>
+    </div>
+    <div class="pub-body" data-figure="panels">
+      <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for When Plausibility Fails: Learning Human-Aligned Layout Evaluation with VLMs" aria-haspopup="dialog">
+        <img class="pub-thumb-img" src="/images/pub_grace.jpg?v=panels" alt="GRACE teaser comparing human-designed posters with alternative layouts and showing how human and model preferences differ." onerror="this.style.display='none'">
+        <img class="pub-thumb-panel" src="/images/pub_grace.jpg?v=panels" alt="" aria-hidden="true">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+        <img class="pub-thumb-preview" src="/images/pub_grace.jpg?v=panels" alt="" aria-hidden="true" role="presentation">
+      </button>
     </div>
     <div class="pub-actions">
       <details class="pub-summary">
@@ -140,13 +140,13 @@ redirect_from:
     <div class="pub-content">
       <div class="pub-title">RACER: Reflective Agent Coupling Query Interpretation and <span class="pub-term">Tool-Based</span> Retrieval for Frame Selection in Long Video Understanding</div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Yitian&nbsp;Zhang, Yizhou&nbsp;Wang, Jianglin&nbsp;Lu, Qihua&nbsp;Dong, Hailing&nbsp;Wang, Huimin&nbsp;Zeng, Mingyuan&nbsp;Zhang, Yun&nbsp;Fu</div>
-      <div class="pub-body" data-figure="full">
-        <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for RACER: Reflective Agent Coupling Query Interpretation and Tool-Based Retrieval for Frame Selection in Long Video Understanding" aria-haspopup="dialog">
-          <img class="pub-thumb-img" width="2000" height="481" src="/images/pub_racer.png" alt="RACER framework: query comprehension, tool-based retrieval, and reflection" onerror="this.style.display='none'">
-          <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-          <img class="pub-thumb-preview" src="/images/pub_racer.png" alt="" aria-hidden="true" role="presentation">
-        </button>
-      </div>
+    </div>
+    <div class="pub-body" data-figure="full">
+      <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for RACER: Reflective Agent Coupling Query Interpretation and Tool-Based Retrieval for Frame Selection in Long Video Understanding" aria-haspopup="dialog">
+        <img class="pub-thumb-img" width="2000" height="481" src="/images/pub_racer.png" alt="RACER framework: query comprehension, tool-based retrieval, and reflection" onerror="this.style.display='none'">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+        <img class="pub-thumb-preview" src="/images/pub_racer.png" alt="" aria-hidden="true" role="presentation">
+      </button>
     </div>
     <div class="pub-actions">
       <details class="pub-summary">
@@ -170,14 +170,14 @@ redirect_from:
     <div class="pub-content">
       <div class="pub-title"><span>Beyond Atomic Layouts:</span> Compositional Design <span>Understanding with</span> <span class="pub-term">Vision-Language</span> Models</div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Zhaowen&nbsp;Wang, Simon&nbsp;Jenni, Jing&nbsp;Shi, Yitian&nbsp;Zhang, Yizhou&nbsp;Wang, Yun&nbsp;Fu</div>
-      <div class="pub-body" data-figure="panels">
-        <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models" aria-haspopup="dialog">
-          <img class="pub-thumb-img" src="/images/beyondatomiclayout.png" alt="Thumbnail: Beyond Atomic Layouts paper" onerror="this.style.display='none'">
-          <img class="pub-thumb-panel" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true">
-          <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-          <img class="pub-thumb-preview" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true" role="presentation">
-        </button>
-      </div>
+    </div>
+    <div class="pub-body" data-figure="panels">
+      <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models" aria-haspopup="dialog">
+        <img class="pub-thumb-img" src="/images/beyondatomiclayout.png" alt="Thumbnail: Beyond Atomic Layouts paper" onerror="this.style.display='none'">
+        <img class="pub-thumb-panel" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+        <img class="pub-thumb-preview" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true" role="presentation">
+      </button>
     </div>
     <div class="pub-actions">
       <details class="pub-summary">
@@ -202,13 +202,13 @@ redirect_from:
     <div class="pub-content">
       <div class="pub-title">Distorted or Fabricated? A Survey on Hallucination in Video LLMs</div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Yitian&nbsp;Zhang, Yizhou&nbsp;Wang, Mingyuan&nbsp;Zhang, Liang&nbsp;Shi, Huimin&nbsp;Zeng, Yun&nbsp;Fu</div>
-      <div class="pub-body" data-figure="full">
-        <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Distorted or Fabricated? A Survey on Hallucination in Video LLMs" aria-haspopup="dialog">
-          <img class="pub-thumb-img" width="1778" height="610" src="/images/pub_arr_hallucination.png" alt="Thumbnail: Video LLM Hallucination Survey paper" onerror="this.style.display='none'">
-          <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-          <img class="pub-thumb-preview" src="/images/pub_arr_hallucination.png" alt="" aria-hidden="true" role="presentation">
-        </button>
-      </div>
+    </div>
+    <div class="pub-body" data-figure="full">
+      <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Distorted or Fabricated? A Survey on Hallucination in Video LLMs" aria-haspopup="dialog">
+        <img class="pub-thumb-img" width="1778" height="610" src="/images/pub_arr_hallucination.png" alt="Thumbnail: Video LLM Hallucination Survey paper" onerror="this.style.display='none'">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+        <img class="pub-thumb-preview" src="/images/pub_arr_hallucination.png" alt="" aria-hidden="true" role="presentation">
+      </button>
     </div>
     <div class="pub-actions">
       <details class="pub-summary">
@@ -233,13 +233,13 @@ redirect_from:
     <div class="pub-content">
       <div class="pub-title">SHIELD: Suppressing Hallucinations in LVLM Encoders via Bias and Vulnerability Defense</div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Liang&nbsp;Shi, Yitian&nbsp;Zhang, Yi&nbsp;Xu, Yun&nbsp;Fu</div>
-      <div class="pub-body" data-figure="full">
-        <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for SHIELD: Suppressing Hallucinations in LVLM Encoders via Bias and Vulnerability Defense" aria-haspopup="dialog">
-          <img class="pub-thumb-img" width="1004" height="496" src="/images/pub_shield.png" alt="Thumbnail: SHIELD hallucination mitigation paper" onerror="this.style.display='none'">
-          <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-          <img class="pub-thumb-preview" src="/images/pub_shield.png" alt="" aria-hidden="true" role="presentation">
-        </button>
-      </div>
+    </div>
+    <div class="pub-body" data-figure="full">
+      <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for SHIELD: Suppressing Hallucinations in LVLM Encoders via Bias and Vulnerability Defense" aria-haspopup="dialog">
+        <img class="pub-thumb-img" width="1004" height="496" src="/images/pub_shield.png" alt="Thumbnail: SHIELD hallucination mitigation paper" onerror="this.style.display='none'">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+        <img class="pub-thumb-preview" src="/images/pub_shield.png" alt="" aria-hidden="true" role="presentation">
+      </button>
     </div>
     <div class="pub-actions">
       <details class="pub-summary">
@@ -264,13 +264,13 @@ redirect_from:
     <div class="pub-content">
       <div class="pub-title"><span class="pub-term">D-CoDe</span>: Scaling <span class="pub-term">Image-Pretrained</span> VLMs to Video via Dynamic Compression and Question Decomposition</div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Yizhou&nbsp;Wang, Yun&nbsp;Fu</div>
-      <div class="pub-body" data-figure="full">
-        <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for D-CoDe: Scaling Image-Pretrained VLMs to Video via Dynamic Compression and Question Decomposition" aria-haspopup="dialog">
-          <img class="pub-thumb-img" width="1094" height="844" src="/images/pub_dcode.png" alt="Thumbnail: D-CoDe video understanding paper" onerror="this.style.display='none'">
-          <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-          <img class="pub-thumb-preview" src="/images/pub_dcode.png" alt="" aria-hidden="true" role="presentation">
-        </button>
-      </div>
+    </div>
+    <div class="pub-body" data-figure="full">
+      <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for D-CoDe: Scaling Image-Pretrained VLMs to Video via Dynamic Compression and Question Decomposition" aria-haspopup="dialog">
+        <img class="pub-thumb-img" width="1094" height="844" src="/images/pub_dcode.png" alt="Thumbnail: D-CoDe video understanding paper" onerror="this.style.display='none'">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+        <img class="pub-thumb-preview" src="/images/pub_dcode.png" alt="" aria-hidden="true" role="presentation">
+      </button>
     </div>
     <div class="pub-actions">
       <details class="pub-summary">
@@ -295,13 +295,13 @@ redirect_from:
     <div class="pub-content">
       <div class="pub-title">Rethinking <span class="pub-term">Fine-Tuning</span>: Unlocking Hidden Capabilities in <span class="pub-term">Vision-Language</span> Models</div>
       <div class="pub-authors">Mingyuan&nbsp;Zhang, Yue&nbsp;Bai, Yifan&nbsp;Wang, <strong>Yiyang&nbsp;Huang</strong>, Yun&nbsp;Fu</div>
-      <div class="pub-body" data-figure="full">
-        <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models" aria-haspopup="dialog">
-          <img class="pub-thumb-img" width="1464" height="647" src="/images/pub_mft_vlm.png" alt="Thumbnail: Rethinking Fine-Tuning for VLMs paper" onerror="this.style.display='none'">
-          <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-          <img class="pub-thumb-preview" src="/images/pub_mft_vlm.png" alt="" aria-hidden="true" role="presentation">
-        </button>
-      </div>
+    </div>
+    <div class="pub-body" data-figure="full">
+      <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models" aria-haspopup="dialog">
+        <img class="pub-thumb-img" width="1464" height="647" src="/images/pub_mft_vlm.png" alt="Thumbnail: Rethinking Fine-Tuning for VLMs paper" onerror="this.style.display='none'">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+        <img class="pub-thumb-preview" src="/images/pub_mft_vlm.png" alt="" aria-hidden="true" role="presentation">
+      </button>
     </div>
     <div class="pub-actions">
       <details class="pub-summary">
@@ -324,13 +324,13 @@ redirect_from:
     <div class="pub-content">
       <div class="pub-title">StreamVLM: Adapting Offline <span class="pub-term">Vision-Language</span> Models for Streaming Understanding</div>
       <div class="pub-authors">Hailing&nbsp;Wang, Jianglin&nbsp;Lu, Xu&nbsp;Ma, <strong>Yiyang&nbsp;Huang</strong>, Yun&nbsp;Fu</div>
-      <div class="pub-body" data-figure="full">
-        <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for StreamVLM: Adapting Offline Vision-Language Models for Streaming Understanding" aria-haspopup="dialog">
-          <img class="pub-thumb-img" width="2544" height="872" src="/images/pub_streamvlm.png" alt="Thumbnail: StreamVLM paper" onerror="this.style.display='none'">
-          <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
-          <img class="pub-thumb-preview" src="/images/pub_streamvlm.png" alt="" aria-hidden="true" role="presentation">
-        </button>
-      </div>
+    </div>
+    <div class="pub-body" data-figure="full">
+      <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for StreamVLM: Adapting Offline Vision-Language Models for Streaming Understanding" aria-haspopup="dialog">
+        <img class="pub-thumb-img" width="2544" height="872" src="/images/pub_streamvlm.png" alt="Thumbnail: StreamVLM paper" onerror="this.style.display='none'">
+        <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+        <img class="pub-thumb-preview" src="/images/pub_streamvlm.png" alt="" aria-hidden="true" role="presentation">
+      </button>
     </div>
     <div class="pub-actions">
       <details class="pub-summary">
@@ -1029,29 +1029,39 @@ a.news-item--link.news-item--pinned:hover {
   color: var(--global-link-color);
 }
 
-/* Six tracks allow a leading pair followed by triples on wide screens. */
 .pub-grid {
   display: grid;
+  --pub-min: 18.5rem;
   container: papers / inline-size;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--pub-min)), 1fr));
   gap: .65rem .75rem;
+  align-items: start;
 }
+.pub-grid.is-packed {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-auto-rows: 2px;
+  grid-auto-flow: row dense;
+  row-gap: 0;
+}
+/* Keep each publication in the same column when its abstract opens. */
+.pub-grid.is-packed > :nth-child(odd) { grid-column: 1 / span 3; }
+.pub-grid.is-packed > :nth-child(even) { grid-column: 4 / span 3; }
 @media (min-width: 1308px) {
-  .pub-grid {
+  /* Give the wide opening figures a little more room on the left. */
+  .pub-grid.is-packed {
     grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 1.2fr) minmax(0, .8fr) repeat(2, minmax(0, 1fr));
   }
 }
-.pub-item { grid-column: 1 / -1; }
-@container papers (min-width: 37.75rem) {
-  .pub-item { grid-column: span 3; }
-}
-@container papers (37.75rem <= width <= 43rem) {
-  .pub-grid > .pub-item { padding-inline: .65rem; }
-  .pub-grid .pub-labels { gap: .2rem; }
-  .pub-grid .pub-labels > span { padding-inline: .28em; font-size: 11.5px; }
+@container papers (max-width: 43rem) {
+  .pub-grid.is-packed > .pub-item { padding-inline: .65rem; }
+  .pub-grid.is-packed .pub-labels { gap: .2rem; }
+  .pub-grid.is-packed .pub-labels > span { padding-inline: .28em; font-size: 11.5px; }
 }
 @container papers (min-width: 52rem) {
-  .pub-item:nth-child(n+3) { grid-column: span 2; padding-inline: .68rem; }
+  .pub-grid.is-packed > :nth-child(n+3) { padding-inline: .68rem; }
+  .pub-grid.is-packed > :nth-child(3n+3) { grid-column: 1 / span 2; }
+  .pub-grid.is-packed > :nth-child(3n+4) { grid-column: 3 / span 2; }
+  .pub-grid.is-packed > :nth-child(3n+5) { grid-column: 5 / span 2; }
 }
 /* The global theme animates all properties on spans and images. Never animate
    type or figure dimensions while the page is finding its final layout. */
@@ -1061,8 +1071,6 @@ a.news-item--link.news-item--pinned:hover {
   box-sizing: border-box;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto 1fr auto;
-  align-items: start;
   gap: .4rem;
   padding: .64rem .84rem;
   border: 1px solid var(--home-rule);
@@ -1081,21 +1089,7 @@ a.news-item--link.news-item--pinned:hover {
   border-color: var(--material-accent);
   box-shadow: 0 0 0 3px var(--home-accent), var(--home-shadow);
 }
-/* Share the three tracks within a row so opening a summary expands only
-   the actions track, keeping figures and neighboring controls in place. */
-@supports (grid-template-rows: subgrid) {
-  .pub-item {
-    grid-row: span 3;
-    grid-template-rows: subgrid;
-  }
-}
-.pub-content {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto auto 1fr;
-  align-self: stretch;
-}
-.pub-body { min-width: 0; align-self: center; margin-top: .4rem; }
+.pub-body { min-width: 0; }
 #main .pub-thumb-link {
   display: block;
   position: relative;
@@ -1369,9 +1363,7 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   box-shadow: inset 0 0 0 1px currentColor;
 }
 @media (max-width: 720px) {
-  @container papers (width < 39.75rem) {
-    .pub-item { grid-column: 1 / -1; }
-  }
+  .pub-grid { --pub-min: 19.5rem; }
   .pub-item { padding: .58rem .7rem; }
   .pub-phrase { white-space: nowrap; }
   .pub-labels > span, #main .pub-links a { font-size: .75rem; }
@@ -1962,6 +1954,47 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
     }
     hidePeek();
   }, true);
+
+  /* Reserve grid rows for the natural height of each card. Never change a
+     card's width to measure it or feed its measured height back into sizing. */
+  const grid = document.querySelector('.pub-grid');
+  if (grid) {
+    const cards = Array.from(grid.children);
+    let frame;
+    const pack = () => {
+      frame = 0;
+      const style = getComputedStyle(grid);
+      const gap = parseFloat(style.columnGap);
+      const min = parseFloat(style.getPropertyValue('--pub-min')) *
+        parseFloat(getComputedStyle(document.documentElement).fontSize);
+      const wide = grid.clientWidth >= 2 * min + gap;
+      if (wide !== grid.classList.contains('is-packed')) grid.classList.toggle('is-packed', wide);
+      const row = wide ? parseFloat(getComputedStyle(grid).gridAutoRows) : 0;
+      const spans = cards.map(card => row ? 'span ' + Math.ceil((card.offsetHeight + gap) / row) : '');
+      cards.forEach((card, i) => {
+        if (card.style.gridRowEnd !== spans[i]) card.style.gridRowEnd = spans[i];
+      });
+    };
+    const schedulePack = () => {
+      if (!frame) frame = requestAnimationFrame(pack);
+    };
+    pack();
+    /* Resize before paint. Grid styles cannot retrigger this observer. */
+    new MutationObserver(pack).observe(grid, {
+      attributes: true, subtree: true, attributeFilter: ['open']
+    });
+    window.addEventListener('resize', schedulePack, { passive: true });
+    window.addEventListener('load', schedulePack, { once: true });
+    grid.querySelectorAll('img').forEach(image => {
+      if (image.complete) return;
+      image.addEventListener('load', schedulePack, { once: true });
+      image.addEventListener('error', schedulePack, { once: true });
+    });
+    if (document.fonts) {
+      document.fonts.ready.then(schedulePack);
+      document.fonts.addEventListener('loadingdone', schedulePack);
+    }
+  }
 
   const viewer = document.getElementById('figure-viewer');
   const figure = viewer.querySelector('img');
