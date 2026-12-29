@@ -38,8 +38,8 @@ redirect_from:
 
 <div class="news-wrapper">
   <a href="https://github.com/hukcc/Awesome-Video-Hallucination" class="news-item news-item--pinned news-item--link" target="_blank" rel="noopener noreferrer">
-    <i class="fa-solid fa-thumbtack" aria-hidden="true"></i>
-    <span class="news-text">Video LLM Hallucination — Paper List &amp; Resources <span aria-hidden="true">↗</span></span>
+    <span class="news-date">TOP</span>
+    <span class="news-text">Paper list of Video LLM hallucination. Welcome to Star and Contribute!</span>
   </a>
   <div class="news-scroll" role="region" aria-label="Recent news" tabindex="0">
     <a href="#pub-mft-vlm" class="news-item news-item--link">
@@ -136,16 +136,9 @@ redirect_from:
       <div class="pub-title">RACER: Reflective Agent Coupling Query Interpretation and <span class="pub-term">Tool-Based</span> Retrieval for Frame Selection in Long Video Understanding</div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Yitian&nbsp;Zhang, Yizhou&nbsp;Wang, Jianglin&nbsp;Lu, Qihua&nbsp;Dong, Hailing&nbsp;Wang, Huimin&nbsp;Zeng, Mingyuan&nbsp;Zhang, Yun&nbsp;Fu</div>
     </div>
-    <div class="pub-body" data-figure="teaser">
+    <div class="pub-body" data-figure="full">
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for RACER: Reflective Agent Coupling Query Interpretation and Tool-Based Retrieval for Frame Selection in Long Video Understanding" aria-haspopup="dialog">
         <img class="pub-thumb-img" width="2000" height="481" src="/images/pub_racer.png" alt="RACER framework: query comprehension, tool-based retrieval, and reflection" onerror="this.style.display='none'">
-        <span class="pub-teaser" aria-hidden="true">
-          <span class="teaser-query">Why did the milk spill?</span>
-          <svg viewBox="1734 292 112 55"><image href="/images/pub_racer.png" width="2000" height="481"/></svg>
-          <svg viewBox="1873 292 112 55"><image href="/images/pub_racer.png" width="2000" height="481"/></svg>
-          <svg viewBox="1595 371 112 55"><image href="/images/pub_racer.png" width="2000" height="481"/></svg>
-          <span>Retrieve</span><span>Reflect</span><span>Refine</span>
-        </span>
         <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
         <img class="pub-thumb-preview" src="/images/pub_racer.png" alt="" aria-hidden="true" role="presentation">
       </button>
@@ -168,15 +161,10 @@ redirect_from:
       <div class="pub-title">Beyond Atomic Layouts: Compositional Design Understanding with <span class="pub-term">Vision-Language</span> Models</div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Zhaowen&nbsp;Wang, Simon&nbsp;Jenni, Jing&nbsp;Shi, Yitian&nbsp;Zhang, Yizhou&nbsp;Wang, Yun&nbsp;Fu</div>
     </div>
-    <div class="pub-body" data-figure="teaser">
+    <div class="pub-body" data-figure="panels">
       <button type="button" class="pub-thumb-link" aria-label="Enlarge figure for Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models" aria-haspopup="dialog">
-        <img class="pub-thumb-img" src="/images/beyondatomiclayout.png" alt="MASON identifies related layers in a poster so the runner and background can be edited together." onerror="this.style.display='none'">
-        <span class="pub-teaser" aria-hidden="true">
-          <svg viewBox="879 1367 336 336"><image href="/images/beyondatomiclayout.png" width="2134" height="1800"/></svg>
-          <svg viewBox="1274 1354 390 350"><image href="/images/beyondatomiclayout.png" width="2134" height="1800"/></svg>
-          <svg viewBox="372 1359 351 351"><image href="/images/beyondatomiclayout.png" width="2134" height="1800"/></svg>
-          <span>Original</span><span>Layers</span><span>Paired edit</span>
-        </span>
+        <img class="pub-thumb-img" src="/images/beyondatomiclayout.png" alt="Thumbnail: Beyond Atomic Layouts paper" onerror="this.style.display='none'">
+        <img class="pub-thumb-panel" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true">
         <span class="pub-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
         <img class="pub-thumb-preview" src="/images/beyondatomiclayout.png" alt="" aria-hidden="true" role="presentation">
       </button>
@@ -514,6 +502,8 @@ redirect_from:
   --callout-bg: #FBF1E2;
   --callout-text: #7A4F10;
   --callout-line: #E2931D;
+  --pin-bg: #80CBC4;
+  --pin-text: #263238;
   --pin-hover: #DAF0EE;
   --date-bg: #F0F3F8;
   --date-text: #4E6893;
@@ -562,6 +552,8 @@ html[data-theme="dark"] {
   --callout-bg: #3D433E;
   --callout-text: #FFCB6B;
   --callout-line: #FFCB6B;
+  --pin-bg: #80CBC4;
+  --pin-text: #263238;
   --pin-hover: #374E52;
   --date-bg: #263243;
   --date-text: #82AAFF;
@@ -895,17 +887,10 @@ body [hidden] { display: none !important; }
   gap: 0.5em;
 }
 
-#main .news-item--pinned {
-  background: transparent;
-  color: var(--global-link-color);
-  font-weight: 550;
-  margin-block: .1em;
-  gap: .57em;
+.news-item--pinned {
+  background: var(--home-accent);
+  margin-bottom: 0.15em;
 }
-.news-item--pinned i { font-size: .76rem; transform: rotate(28deg); }
-.news-item--pinned .news-text { font-size: max(14px, .82rem); }
-.news-item--pinned .news-text span { font-weight: 650; }
-#main .news-item--pinned:is(:hover, :focus-visible) { background: var(--pin-hover); }
 
 .news-scroll {
   max-height: 150px;
@@ -936,6 +921,14 @@ a.news-item--link {
 a.news-item--link:hover {
   background: var(--home-accent);
 }
+a.news-item--link.news-item--pinned:hover {
+  background: var(--pin-hover);
+}
+
+.news-item--pinned .news-date {
+  background: var(--pin-bg);
+  color: var(--pin-text);
+}
 
 .news-date {
   flex-shrink: 0;
@@ -955,7 +948,7 @@ a.news-item--link:hover {
   min-width: 0;
   white-space: normal;
   overflow-wrap: anywhere;
-  font-size: max(14px, .84rem);
+  font-size: 0.88em;
 }
 
 .news-venue {
@@ -979,7 +972,7 @@ a.news-item--link:hover {
   }
 
   .news-text {
-    font-size: 14px;
+    font-size: 0.84em;
   }
 }
 
@@ -1070,6 +1063,7 @@ a.news-item--link:hover {
 }
 /* Split at the original white gutters (source pixels). The viewer uses the whole image. */
 #pub-grace { --panel-width: 1280; --upper: 603; --lower: 937; }
+#pub-mason { --panel-width: 2134; --upper: 777; --lower: 1023; }
 #main .pub-body[data-figure="panels"] .pub-thumb-link {
   display: flex;
   align-items: center;
@@ -1091,23 +1085,6 @@ a.news-item--link:hover {
   aspect-ratio: var(--panel-width) / var(--lower);
   object-position: bottom;
 }
-/* Crop the source figures in native pixel coordinates, retaining the full image for zoom. */
-.pub-body[data-figure="teaser"] .pub-thumb-img { display: none; }
-.pub-teaser {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  container-type: inline-size;
-  gap: 4px 2%;
-  margin: 1% 1% 1.4%;
-  text-align: center;
-  color: #355459;
-  font-weight: 600;
-  line-height: 1.3;
-}
-.pub-teaser svg { display: block; align-self: center; width: 100%; height: auto; border-radius: 5px; overflow: hidden; }
-.pub-teaser span { position: relative; font-size: clamp(9px, 3.35cqi, 15px); }
-.pub-teaser .teaser-query { grid-column: 1 / -1; font-size: clamp(11px, 3.95cqi, 18px); color: #216a6a; }
-.pub-teaser span + span::before { content: '→'; position: absolute; left: -3.125%; transform: translateX(-50%); color: #378482; }
 .pub-zoom {
   position: absolute;
   top: .35rem;
