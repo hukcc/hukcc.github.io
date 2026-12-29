@@ -1040,14 +1040,12 @@ a.news-item--link.news-item--pinned:hover {
 }
 .pub-meta {
   display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  align-items: center;
-  column-gap: .42rem;
-  container-type: inline-size;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: .26rem;
 }
 .pub-labels {
   display: flex;
-  justify-content: flex-end;
+  justify-content: flex-start;
   align-items: center;
   flex-wrap: wrap;
   gap: .28rem;
@@ -1182,17 +1180,9 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
   .pub-labels > span, #main .pub-links a { font-size: .75rem; }
   #main .pub-links a { min-height: 2rem; }
 }
-/* Make room for longer topic sets before wrapping within the right side. */
-@container (max-width: 22.5rem) {
-  :is(#pub-grace, #pub-racer) .pub-labels > span {
-    font-size: clamp(11px, 3.1cqi, .665rem);
-    padding-inline: .4em;
-    letter-spacing: -.008em;
-  }
-}
-@container (max-width: 20.5rem) {
-  :is(#pub-grace, #pub-racer) .pub-labels { gap: .19rem; }
-  :is(#pub-grace, #pub-racer) .pub-labels > span { padding-inline: .3em; }
+@media (max-width: 360px) {
+  .pub-labels { gap: .2rem; }
+  .pub-labels > span { font-size: .7rem; padding-inline: .3em; }
 }
 
 #figure-viewer {
