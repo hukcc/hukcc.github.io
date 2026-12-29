@@ -121,7 +121,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_grace.jpg?v=panels" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> GRACE critiques a layout, guides a Codex editing agent, and scores the resulting revisions. It uses its own judgments to generate preference pairs for successive rounds of GRPO training. <span class="pub-term">GRACE-27B</span> reached <strong>83.7% accuracy on DesignJudge</strong>, close to the 84.2% achieved by non-expert raters.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> GRACE critiques a layout, guides a Codex editing agent, and scores the resulting revisions. It uses its own judgments to generate preference pairs for successive rounds of GRPO training. <span class="pub-term">GRACE-27B</span> reached <strong>83.7% accuracy on DesignJudge</strong>, close to the 84.2% achieved by <span class="pub-phrase">non-expert raters.</span></div>
   </div>
 
   <div class="pub-item" id="pub-racer" data-status="preprint">
@@ -143,7 +143,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_racer.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> RACER is a reflective agent that breaks a question into search queries, retrieves video frames with a search tool, and uses visual feedback to refine its queries. With a <span class="pub-term">32-frame</span> budget, the four models we tested gained <strong><span class="pub-term">4.3–6.6</span>&nbsp;points</strong> over uniform sampling, averaged across <span class="pub-term">Video-MME</span>, MLVU, and LongVideoBench.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> RACER is a reflective agent that breaks a question into search queries, retrieves video frames with a search tool, and uses visual feedback to refine its queries. With a <span class="pub-term">32-frame</span> budget, the four models we tested gained <strong><span class="pub-term">4.3–6.6</span>&nbsp;points</strong> over uniform sampling, averaged across <span class="pub-term">Video-MME</span>, MLVU, <span class="pub-phrase">and LongVideoBench.</span></div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2610.08954" title="arXiv 2610.08954" aria-label="arXiv 2610.08954" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
     </div>
@@ -158,7 +158,7 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <div class="pub-title">Beyond Atomic Layouts: Compositional Design Understanding with <span class="pub-term">Vision-Language</span> Models</div>
+      <div class="pub-title"><span class="pub-phrase">Beyond Atomic Layouts:</span> Compositional Design Understanding with <span class="pub-term">Vision-Language</span> Models</div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Zhaowen&nbsp;Wang, Simon&nbsp;Jenni, Jing&nbsp;Shi, Yitian&nbsp;Zhang, Yizhou&nbsp;Wang, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="panels">
@@ -198,7 +198,7 @@ redirect_from:
     <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> A video model can mistake sitting down for standing up or report a sound that never occurred. Our survey distinguishes <strong>dynamic distortion</strong> from <strong>content fabrication</strong> and maps each type of error to the benchmarks that measure it and the methods that address it.</div>
     <div class="pub-links">
       <a class="resource-arxiv" href="https://arxiv.org/abs/2604.12944" title="arXiv 2604.12944" aria-label="arXiv 2604.12944" rel="noopener noreferrer"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a>
-      <a class="resource-browser" href="https://hukcc.github.io/Awesome-Video-Hallucination/" rel="noopener noreferrer"><i class="fa-solid fa-globe" aria-hidden="true"></i>Interactive Browser</a>
+      <a class="resource-browser" href="https://hukcc.github.io/Awesome-Video-Hallucination/" rel="noopener noreferrer" aria-label="Interactive Browser"><i class="fa-solid fa-globe" aria-hidden="true"></i><span><span class="browser-prefix">Interactive </span>Browser</span></a>
       <a class="resource-code" href="https://github.com/hukcc/Awesome-Video-Hallucination" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>Repository</a>
     </div>
   </div>
@@ -273,7 +273,7 @@ redirect_from:
         <img class="pub-thumb-preview" src="/images/pub_mft_vlm.png" alt="" aria-hidden="true" role="presentation">
       </button>
     </div>
-    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Mask <span class="pub-term">Fine-Tuning</span> (MFT) adapts a vision-language model to a new task while keeping its pretrained weights frozen. It learns a binary mask that switches off selected connections in the projector and language model. The resulting <strong>task-specific subnetworks</strong> outperformed both LoRA and full fine-tuning on multiple benchmarks.</div>
+    <div class="pub-tldr"><span class="tldr-label">TL;DR:</span> Mask <span class="pub-term">Fine-Tuning</span> (MFT) adapts a vision-language model to a new task while keeping its pretrained weights frozen. It learns a binary mask that switches off selected connections in the projector and language model. The resulting <strong>task-specific subnetworks</strong> outperformed both LoRA and full fine-tuning on <span class="pub-phrase">multiple benchmarks.</span></div>
     <div class="pub-links">
       <a class="resource-paper" href="https://openreview.net/forum?id=0gHEpzGMuS" rel="noopener noreferrer"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>OpenReview</a>
     </div>
@@ -1265,12 +1265,26 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
 }
 @media (max-width: 720px) {
   .pub-item { padding: .7rem; }
+  .pub-phrase { white-space: nowrap; }
   .pub-labels > span, #main .pub-links a { font-size: .75rem; }
   #main .pub-links a { min-height: 2rem; }
 }
-@media (max-width: 360px) {
+@media (max-width: 480px) {
+  /* On short lines, justification stretches the spaces before model names. */
+  .pub-tldr { text-align: start; hyphens: manual; }
+  #main .pub-note { text-wrap: balance; }
+}
+@media (max-width: 410px) {
+  .resource-browser .browser-prefix { display: none; }
+}
+@media (max-width: 370px) {
   .pub-labels { gap: .2rem; }
   .pub-labels > span { font-size: .7rem; padding-inline: .3em; }
+}
+@media (max-width: 345px) {
+  .pub-labels > span { font-size: .6875rem; padding-inline: .22em; letter-spacing: -.025em; }
+  .pub-links { gap: .3rem; }
+  #main .pub-links a { padding-inline: .43rem; }
 }
 
 #figure-viewer {
@@ -1440,7 +1454,13 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   .exp-org { flex-direction: column; }
   .exp-role { flex-direction: column; font-size: .9rem; }
   .exp-date { font-size: .82rem; }
+  .exp-role > span:first-child, .exp-supervisor { text-wrap: balance; }
+  .exp-supervisor a { white-space: nowrap; }
   .exp-entry:not(:last-child) { padding-bottom: .55rem; }
+}
+@media (max-width: 360px) {
+  .exp-lab { display: block; }
+  .exp-lab::after { content: none; }
 }
 
 /* The sidebar changes the usable column width at the desktop breakpoint. */
@@ -1557,6 +1577,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   .detail-card { padding: .72rem; }
   .contact-emails { flex-direction: column; align-items: start; }
   #main .awards-list li { gap: .55rem; }
+  .awards-list strong { text-wrap: balance; }
 }
 @media (max-width: 900px) {
   .intro-callout { padding: .4em .6em; }
@@ -1599,7 +1620,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
 .page__footer footer .social-icons i { color: inherit; }
 .page__footer footer a:hover { color: var(--global-link-color); }
 @media (max-width: 860px) {
-  .page__footer-copyright { flex-basis: 100%; }
+  .page__footer-copyright { flex-basis: 100%; text-wrap: balance; }
 }
 
 @media (max-width: 924px) {
