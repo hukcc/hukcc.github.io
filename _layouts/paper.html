@@ -1,0 +1,87 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <style>
+    @font-face {
+      font-family: Inter;
+      src: url("/assets/fonts/inter/inter-latin.woff2") format("woff2");
+      font-weight: 100 900;
+      font-display: swap;
+    }
+    :root {
+      color-scheme: light dark;
+      --bg: #fafafa;
+      --surface: #fff;
+      --text: #263238;
+      --secondary: #536d79;
+      --accent: #267277;
+      --tint: #e4f4f3;
+      --rule: #e0e6e8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #263238;
+        --surface: #303c41;
+        --text: #eff;
+        --secondary: #b2ccd6;
+        --accent: #80cbc4;
+        --tint: #33474c;
+        --rule: #465a64;
+      }
+    }
+    body {
+      margin: 0;
+      padding: clamp(1rem, 4vw, 3rem);
+      font: 1rem/1.62 Inter, system-ui, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+    }
+    main { max-width: 54rem; margin: auto; }
+    a { color: var(--accent); text-underline-offset: .18em; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    header, nav { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; font-size: .9rem; font-weight: 600; }
+    header { justify-content: space-between; margin-bottom: 1rem; }
+    header span { color: var(--secondary); }
+    header span::before { content: ""; display: inline-block; width: .55em; height: .55em; border-radius: 50%; margin-right: .5em; background: var(--accent); }
+    article { border: 1px solid var(--rule); border-radius: 14px; padding: clamp(1rem, 4vw, 2.4rem); background: var(--surface); }
+    h1 { font-size: clamp(1.35rem, 4vw, 2rem); line-height: 1.24; letter-spacing: -.028em; font-weight: 680; margin: 0; text-wrap: balance; }
+    .authors { color: var(--secondary); margin: .7rem 0 1rem; font-size: .95rem; }
+    .authors span { white-space: nowrap; }
+    .authors strong { color: var(--accent); }
+    nav a { padding: .44rem .86rem; background: var(--tint); border-radius: 7px; }
+    .summary { margin: 1.2rem 0; text-wrap: pretty; }
+    .figure { display: block; cursor: zoom-in; border-radius: 6px; }
+    img { display: block; width: auto; height: auto; max-width: 100%; max-height: 82vh; margin: auto; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="{{ '/' | relative_url }}#pub-{{ page.paper_id }}">← Yiyang Huang</a>
+      <span>{{ page.venue | escape }}</span>
+    </header>
+    <article>
+      <h1>{{ page.title | escape }}</h1>
+      <p class="authors">
+        {% for author in page.paper_authors %}<span>{% if author == 'Yiyang Huang' %}<strong>{{ author }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %},{% endunless %}</span> {% endfor %}
+      </p>
+      {% if page.resources %}
+      <nav aria-label="Paper resources">
+        {% for link in page.resources %}<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endfor %}
+      </nav>
+      {% endif %}
+      <p class="summary">{{ content }}</p>
+      <a class="figure" href="{{ page.share_image | relative_url }}" aria-label="Open full-size figure">
+        <img src="{{ page.share_image | relative_url }}" width="{{ page.share_image_width }}" height="{{ page.share_image_height }}" alt="{{ page.share_image_alt | escape }}" decoding="async">
+      </a>
+    </article>
+  </main>
+</body>
+</html>

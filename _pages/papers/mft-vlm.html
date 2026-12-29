@@ -1,0 +1,18 @@
+---
+layout: "paper"
+permalink: "/papers/mft-vlm/"
+paper_id: "mft-vlm"
+title: "Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models"
+share_title: "MFT · Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models"
+venue: "ICLR 2027"
+excerpt: "Mask Fine-Tuning (MFT) adapts a vision-language model to a new task while keeping its pretrained weights frozen."
+share_image: "/images/pub_mft_vlm.png"
+share_image_alt: "Thumbnail: Rethinking Fine-Tuning for VLMs paper"
+share_image_width: 1464
+share_image_height: 647
+paper_authors: ["Mingyuan Zhang", "Yue Bai", "Yifan Wang", "Yiyang Huang", "Yun Fu"]
+resources:
+  - label: "OpenReview"
+    url: "https://openreview.net/forum?id=0gHEpzGMuS"
+---
+Mask Fine-Tuning (MFT) adapts a vision-language model to a new task while keeping its pretrained weights frozen. It learns a binary mask that switches off selected connections in the projector and language model. The resulting <strong>task-specific subnetworks</strong> outperformed both LoRA and full fine-tuning on multiple benchmarks.

@@ -1,0 +1,22 @@
+---
+layout: "paper"
+permalink: "/papers/shield/"
+paper_id: "shield"
+title: "SHIELD: Suppressing Hallucinations in LVLM Encoders via Bias and Vulnerability Defense"
+share_title: "SHIELD: Suppressing Hallucinations in LVLM Encoders via Bias and Vulnerability Defense"
+venue: "ICLR 2026"
+excerpt: "Visual encoders can favor familiar patterns or overreact to small changes in an image, leading models to describe objects that are absent."
+share_image: "/images/pub_shield.png"
+share_image_alt: "Thumbnail: SHIELD hallucination mitigation paper"
+share_image_width: 1004
+share_image_height: 496
+paper_authors: ["Yiyang Huang", "Liang Shi", "Yitian Zhang", "Yi Xu", "Yun Fu"]
+resources:
+  - label: "arXiv"
+    url: "https://arxiv.org/abs/2510.16596"
+  - label: "Project"
+    url: "https://hukcc.github.io/SHIELD/"
+  - label: "Code"
+    url: "https://github.com/hukcc/SHIELD"
+---
+Visual encoders can favor familiar patterns or overreact to small changes in an image, leading models to describe objects that are absent. SHIELD edits visual tokens at inference time and uses adversarial contrastive decoding to reduce these errors. On LLaVA-1.5, it reduced the object hallucination rate in captions by <strong>27% relative to the baseline</strong>.

@@ -1,0 +1,15 @@
+---
+layout: "paper"
+permalink: "/papers/streamvlm/"
+paper_id: "streamvlm"
+title: "StreamVLM: Adapting Offline Vision-Language Models for Streaming Understanding"
+share_title: "StreamVLM: Adapting Offline Vision-Language Models for Streaming Understanding"
+venue: "Under review"
+excerpt: "StreamVLM adapts offline vision-language models to answer questions as a video unfolds."
+share_image: "/images/pub_streamvlm.png"
+share_image_alt: "Thumbnail: StreamVLM paper"
+share_image_width: 2544
+share_image_height: 872
+paper_authors: ["Hailing Wang", "Jianglin Lu", "Xu Ma", "Yiyang Huang", "Yun Fu"]
+---
+StreamVLM adapts offline vision-language models to answer questions as a video unfolds. It uses optical flow to divide the incoming video into events and stores their representations in the KV&nbsp;cache. When a question arrives, <strong>nearest-neighbor search</strong> retrieves relevant past events so the model can interpret the current frame in context.

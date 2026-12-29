@@ -1,0 +1,22 @@
+---
+layout: "paper"
+permalink: "/papers/dcode/"
+paper_id: "dcode"
+title: "D-CoDe: Scaling Image-Pretrained VLMs to Video via Dynamic Compression and Question Decomposition"
+share_title: "D-CoDe: Scaling Image-Pretrained VLMs to Video via Dynamic Compression and Question Decomposition"
+venue: "EMNLP 2025"
+excerpt: "D-CoDe adapts models pretrained on images to answer questions about long videos."
+share_image: "/images/pub_dcode.png"
+share_image_alt: "Thumbnail: D-CoDe video understanding paper"
+share_image_width: 1094
+share_image_height: 844
+paper_authors: ["Yiyang Huang", "Yizhou Wang", "Yun Fu"]
+resources:
+  - label: "arXiv"
+    url: "https://arxiv.org/abs/2510.08818"
+  - label: "Project"
+    url: "https://hukcc.github.io/D-CoDe/"
+  - label: "Code"
+    url: "https://github.com/hukcc/D-CoDe"
+---
+D-CoDe adapts models pretrained on images to answer questions about long videos. It breaks a question into subquestions, selects relevant frames, and compresses visual tokens to fit more of the video into the model’s context. Without additional training, D-CoDe raised LLaVA-NeXT-7B’s accuracy on EgoSchema from <strong>44.8% to&nbsp;58.0%</strong>.
