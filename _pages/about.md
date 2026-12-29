@@ -910,11 +910,15 @@ a.news-item--link.news-item--pinned:hover {
   gap: .75rem;
   align-items: start;
 }
+/* CSS owns the column widths. Keep the slightly wider first column for GRACE. */
 .pub-grid.is-packed {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
   grid-auto-rows: 2px;
   row-gap: 0;
 }
+/* The global theme animates all properties on spans and images. Never animate
+   type or figure dimensions while the page is finding its final layout. */
+.pub-item :is(span, img, strong, i) { transition: none; }
 .pub-item {
   min-width: 0;
   box-sizing: border-box;
@@ -1579,110 +1583,41 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
     hidePeek();
   }, true);
 
-  /* Keep CV order and align the outer edges. Adjacent cards can trade up to 7.5% of their width. */
+  /* Reserve grid rows for the natural height of each card. Never change a
+     card's width to measure it or feed its measured height back into sizing. */
   const grid = document.querySelector('.pub-grid');
-  if (grid && 'ResizeObserver' in window) {
+  if (grid) {
     const cards = Array.from(grid.children);
-    const range = document.createRange();
-    const shortLine = el => {
-      range.selectNodeContents(el);
-      const lines = range.getClientRects();
-      const box = el.getBoundingClientRect();
-      if (lines.length < 2) return 0;
-      const tail = lines[lines.length - 1].right - box.left;
-      return Math.max(0, box.width * .35 - tail) * .25;
-    };
-    const measure = (card, width, gap) => {
-      const height = card.getBoundingClientRect().height;
-      const figure = card.querySelector('.pub-body').getBoundingClientRect().height;
-      const header = card.querySelector('.pub-meta').getBoundingClientRect().height;
-      const tails = ['.pub-title', '.pub-authors', '.pub-tldr']
-        .reduce((sum, selector) => sum + shortLine(card.querySelector(selector)), 0);
-      return { width, height, rows: Math.ceil((height + gap) / 2),
-        cost: height - figure + 3 * header + tails };
-    };
-    let layout = [];
-    const fit = () => {
+    let frame;
+    const pack = () => {
+      frame = 0;
       const style = getComputedStyle(grid);
       const gap = parseFloat(style.columnGap);
-      const half = (grid.getBoundingClientRect().width - gap) / 2;
       const min = parseFloat(style.getPropertyValue('--pub-min')) *
         parseFloat(getComputedStyle(document.documentElement).fontSize);
-      grid.classList.toggle('is-packed', half >= min);
-      if (half < min) {
-        layout = [];
-        cards.forEach(card => {
-          for (const prop of ['width', 'grid-column', 'grid-row', 'justify-self']) card.style.removeProperty(prop);
-        });
-        return;
-      }
-
-      /* Batch writes so each width costs a single layout pass. */
-      const step = half * .025;
-      const samples = [0, 1, -1, 2, -2, 3, -3].map(offset => {
-        const width = half + offset * step;
-        cards.forEach(card => { card.style.width = width + 'px'; });
-        return cards.map(card => measure(card, width, gap));
-      });
-
-      /* Only the last card in the opposite column can overlap the next one.
-         Compare nearby fits, keeping the center gutter clear and nearly uniform. */
-      let fits = [{ ends: [0, 0], edges: [0, 0], cost: 0, items: [] }];
+      const wide = grid.clientWidth >= 2 * min + gap;
+      if (wide !== grid.classList.contains('is-packed')) grid.classList.toggle('is-packed', wide);
+      const row = wide ? parseFloat(getComputedStyle(grid).gridAutoRows) : 0;
+      const spans = cards.map(card => row ? 'span ' + Math.ceil((card.offsetHeight + gap) / row) : '');
       cards.forEach((card, i) => {
-        const next = [];
-        for (const fit of fits) {
-          const side = fit.ends[0] <= fit.ends[1] ? 0 : 1;
-          const start = fit.ends[side];
-          for (const sample of samples) {
-            const item = sample[i];
-            const delta = item.width - half;
-            const spare = start < fit.ends[1-side] ? -fit.edges[1-side] - delta : 0;
-            if (spare < -.01 || spare > 2 * step + .01) continue;
-            const ends = fit.ends.slice(), edges = fit.edges.slice();
-            ends[side] = start + item.rows;
-            edges[side] = delta;
-            const cost = fit.cost + item.cost + .14 * Math.abs(delta) + spare;
-            /* Favor level column ends without stretching the cards or their images. */
-            const uneven = i === cards.length - 1 ? 2 * Math.abs(ends[0] - ends[1]) : 0;
-            const score = cost + 1.5 * Math.max(...ends) + 1.15 * Math.max(0, uneven - gap);
-            next.push({ ends, edges, cost, score,
-              items: [...fit.items, { ...item, side, start }] });
-          }
-        }
-        fits = next.sort((a, b) => a.score - b.score).slice(0, 64);
-      });
-      layout = fits[0].items;
-      cards.forEach((card, index) => {
-        const { width, side, start, rows } = layout[index];
-        card.style.width = width + 'px';
-        card.style.justifySelf = side ? 'end' : 'start';
-        card.style.gridColumn = String(side + 1);
-        card.style.gridRow = (start + 1) + ' / span ' + rows;
+        if (card.style.gridRowEnd !== spans[i]) card.style.gridRowEnd = spans[i];
       });
     };
-    let frame;
-    const scheduleFit = () => {
-      cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(fit);
+    const schedulePack = () => {
+      if (!frame) frame = requestAnimationFrame(pack);
     };
-    let lastWidth = grid.getBoundingClientRect().width;
-    const observer = new ResizeObserver(entries => {
-      for (const entry of entries) {
-        if (entry.target === grid) {
-          if (entry.contentRect.width === lastWidth) continue;
-          lastWidth = entry.contentRect.width;
-        } else {
-          const item = layout[cards.indexOf(entry.target)];
-          if (!item || Math.abs(entry.target.getBoundingClientRect().height - item.height) < .5) continue;
-        }
-        scheduleFit();
-        break;
-      }
+    pack();
+    window.addEventListener('resize', schedulePack, { passive: true });
+    window.addEventListener('load', schedulePack, { once: true });
+    grid.querySelectorAll('img').forEach(image => {
+      if (image.complete) return;
+      image.addEventListener('load', schedulePack, { once: true });
+      image.addEventListener('error', schedulePack, { once: true });
     });
-    fit();
-    observer.observe(grid);
-    cards.forEach(card => observer.observe(card));
-    if (document.fonts) document.fonts.ready.then(scheduleFit);
+    if (document.fonts) {
+      document.fonts.ready.then(schedulePack);
+      document.fonts.addEventListener('loadingdone', schedulePack);
+    }
   }
 
   const viewer = document.getElementById('figure-viewer');
