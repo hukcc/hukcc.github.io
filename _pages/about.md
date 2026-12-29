@@ -16,7 +16,7 @@ redirect_from:
 <div class="intro-block">
   <p>
     I am a third-year Ph.D. candidate at <a href="https://www.northeastern.edu/">Northeastern University</a> in Boston,
-    advised by <a href="https://www1.ece.neu.edu/~yunfu/">Prof. Yun Raymond Fu</a> in the
+    advised by <a href="https://www1.ece.neu.edu/~yunfu/">Prof. Yun Raymond&nbsp;Fu</a> in the
     <a href="https://fulab.sites.northeastern.edu/">SMILE Lab</a>.
     I interned at <a class="intro-company" href="https://research.adobe.com/"><img src="/images/Adobe.png" alt=""> <strong>Adobe Research</strong></a> in the summers of 2025 and 2026.
   </p>
@@ -581,6 +581,7 @@ html[data-theme="dark"] {
   --work-ink: #FFD0BA;
   --work-border: #F78C6C;
 }
+html { scrollbar-gutter: stable; }
 ::selection { color: var(--home-heading); background: var(--selection); }
 html[data-theme="dark"] .exp-media img[alt$="University"] {
   background: radial-gradient(circle closest-side, #EEFFFF 97%, transparent 100%);
@@ -809,7 +810,8 @@ body [hidden] { display: none !important; }
 #main .intro-block p {
   margin: 0 0 .78rem;
   line-height: 1.6;
-  font-size: clamp(16px, .93rem, 17px);
+  font-size: clamp(16px, .92rem, 17px);
+  letter-spacing: -.008em;
   text-align: justify;
   text-align-last: left;
   text-justify: inter-word;
@@ -829,6 +831,7 @@ body [hidden] { display: none !important; }
   line-height: 1.5;
 }
 #main .research-interests :is(dt, dd) {
+  font: inherit;
   margin: 0;
   padding: 0;
   text-wrap: pretty;
@@ -1208,7 +1211,7 @@ a.news-item--link:hover {
   letter-spacing: -.019em;
   color: var(--home-heading);
   overflow-wrap: anywhere;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 .pub-authors {
   margin-top: .27rem;
@@ -1255,13 +1258,15 @@ a.news-item--link:hover {
 html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1); }
 /* Use one quiet margin for the takeaway, leaving the figure visually distinct. */
 .pub-tldr {
-  padding: .44rem .56rem;
+  padding: .44rem .5rem;
   border-inline-start: 3px solid var(--tldr-line);
   border-radius: 3px 8px 8px 3px;
   background: var(--home-accent);
   background: color-mix(in srgb, var(--home-accent) 38%, var(--home-surface));
   font-size: 14px;
   line-height: 1.53;
+  letter-spacing: -.008em;
+  text-wrap: pretty;
   font-variant-numeric: tabular-nums;
   text-align: justify;
   text-align-last: left;
