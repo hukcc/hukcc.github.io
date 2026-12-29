@@ -1535,8 +1535,8 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
 .exp-item {
   display: grid;
   grid-template-columns: 2.15rem minmax(0, 1fr);
-  grid-template-areas: "logo org" "logo roles";
-  align-items: start;
+  grid-template-areas: "logo org" ". roles";
+  align-items: center;
   gap: .1rem .62rem;
 }
 .exp-item:is(:target, :focus-within) .exp-org { color: var(--global-link-color); }
@@ -1544,8 +1544,8 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   grid-area: logo;
   display: grid;
   place-items: center;
+  width: 100%;
   aspect-ratio: 1;
-  margin-top: .12rem;
 }
 .exp-media img {
   display: block;
@@ -1557,9 +1557,9 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
 .exp-org {
   grid-area: org;
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: .08rem .62rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .08rem;
   font-size: 15.5px;
   font-weight: 680;
   letter-spacing: -.017em;
@@ -1647,17 +1647,12 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
     grid-template-columns: 2.15rem minmax(202px, 23%) minmax(0, 1fr);
     grid-template-areas: "logo org roles";
   }
-  .exp-org { flex-direction: column; }
-  .exp-media { align-self: center; margin-top: 0; }
 }
 @container roles (max-width: 580px) {
   .exp-item {
     grid-template-areas: "logo org" "roles roles";
-    align-items: center;
     row-gap: .24rem;
   }
-  .exp-media { margin: 0; }
-  .exp-org { flex-direction: column; }
   .exp-role { font-size: 14px; }
   .exp-date { font-size: 13px; }
   .exp-role > span:first-child, .exp-supervisor { text-wrap: balance; }
