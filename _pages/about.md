@@ -388,70 +388,66 @@ redirect_from:
   </div>
 </div>
 
-# Academic Service
+<div class="profile-details">
+  <div class="detail-grid">
+    <section class="detail-card review-card" aria-labelledby="academic-service">
+      <h1 id="academic-service"><i class="fa-solid fa-book-open" aria-hidden="true"></i>Academic Service</h1>
+      <div class="review-conferences">
+        <strong>Conference Reviewer</strong>
+        <div>NeurIPS, ICLR, CVPR, ACL, EMNLP, WWW, <span>IEEE Face &amp; Gesture (FG)</span></div>
+      </div>
+      <div class="review-journal">
+        <strong>Journal Reviewer</strong>
+        <a href="https://dl.acm.org/journal/tkdd" rel="noopener noreferrer">ACM TKDD</a>
+      </div>
+    </section>
 
-<div class="service-list review-list">
-  <div class="service-item">
-    <span class="service-role">Conference Reviewer</span>
-    <span class="service-detail">NeurIPS, ICLR, CVPR, ACL, EMNLP, WWW, IEEE Face &amp; Gesture (FG)</span>
-  </div>
-  <div class="service-item">
-    <span class="service-role">Journal Reviewer</span>
-    <span class="service-detail"><a href="https://dl.acm.org/journal/tkdd" rel="noopener noreferrer">ACM TKDD</a></span>
-  </div>
-</div>
+    <section class="detail-card awards-card" aria-labelledby="honors-awards">
+      <h1 id="honors--awards"><i class="fa-solid fa-award" aria-hidden="true"></i><span id="honors-awards">Honors &amp; Awards</span></h1>
+      <ul class="awards-list">
+        <li>
+          <time datetime="2022">2022</time>
+          <div><strong>Outstanding Student</strong><span>Xidian University</span></div>
+        </li>
+        <li>
+          <time datetime="2021">2021</time>
+          <div><strong>National Scholarship for Graduate Students</strong><span>China <b class="award-rank">Top 1%</b></span></div>
+        </li>
+        <li>
+          <time datetime="2021">2021</time>
+          <div><strong>Undergraduate Computer Design Competition</strong><span>1st Prize · National Level · China</span></div>
+        </li>
+        <li>
+          <time datetime="2019">2019</time>
+          <div><strong>RoboMaster National Robotics Competition</strong><span>2nd Prize · China</span></div>
+        </li>
+        <li>
+          <time datetime="2019">2019</time>
+          <div><strong>ICRA AI Challenge</strong><span>3rd Prize</span></div>
+        </li>
+      </ul>
+    </section>
 
-<h1 id="honors--awards"><span id="honors-awards">Honors &amp; Awards</span></h1>
+    <section class="detail-card teaching-card" aria-labelledby="teaching-experience">
+      <h1 id="teaching-experience"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>Teaching Experience</h1>
+      <div class="course">
+        <div class="course-line"><strong>DS 5020 · TA</strong><span>Spring &amp; Fall 2026</span></div>
+        <div>Fundamentals of Linear Algebra and Probability</div>
+      </div>
+      <div class="course">
+        <div class="course-line"><strong>DS 5110 · TA</strong><span>Fall 2025</span></div>
+        <div>Essentials of Data Science</div>
+      </div>
+    </section>
 
-<div class="honors-list">
-  <div class="honors-item">
-    <span class="honors-year">2022</span>
-    <span class="honors-text">Outstanding Student, Xidian University</span>
-  </div>
-  <div class="honors-item">
-    <span class="honors-year">2021</span>
-    <span class="honors-text">National Scholarship for Graduate Students (Top 1%), China</span>
-  </div>
-  <div class="honors-item">
-    <span class="honors-year">2021</span>
-    <span class="honors-text">Undergraduate Computer Design Competition (1st Prize, National Level), China</span>
-  </div>
-  <div class="honors-item">
-    <span class="honors-year">2019</span>
-    <span class="honors-text">RoboMaster National Robotics Competition (2nd Prize), China</span>
-  </div>
-  <div class="honors-item">
-    <span class="honors-year">2019</span>
-    <span class="honors-text">ICRA AI Challenge (3rd Prize)</span>
-  </div>
-</div>
-
-# Teaching Experience
-
-<div class="honors-list teaching-list">
-  <div class="honors-item">
-    <span class="honors-year">Spring &amp; Fall 2026</span>
-    <span class="honors-text"><strong>TA</strong> &mdash; DS 5020 <em>Fundamentals of Linear Algebra and Probability</em></span>
-  </div>
-  <div class="honors-item">
-    <span class="honors-year">Fall 2025</span>
-    <span class="honors-text"><strong>TA</strong> &mdash; DS 5110 <em>Essentials of Data Science</em></span>
-  </div>
-</div>
-
-# Contact
-
-<div class="service-list">
-  <div class="service-item">
-    <span class="service-role">Email</span>
-    <span class="service-detail contact-emails">
-      <span><a href="mailto:huang.yiyan@northeastern.edu">huang.yiyan@northeastern.edu</a></span>
-      <span><a href="mailto:yiyang.huang.hukcc@gmail.com">yiyang.huang.hukcc@gmail.com</a></span>
-    </span>
-  </div>
-  <div class="service-item">
-    <span class="service-role">WeChat</span>
-    <span class="service-detail">hukcc369</span>
+    <section class="detail-card contact-card" aria-labelledby="contact">
+      <h1 id="contact"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Contact</h1>
+      <div class="contact-emails">
+        <span><a href="mailto:huang.yiyan@northeastern.edu">huang.yiyan@northeastern.edu</a></span>
+        <span><a href="mailto:yiyang.huang.hukcc@gmail.com">yiyang.huang.hukcc@gmail.com</a></span>
+      </div>
+      <div class="contact-wechat"><strong>WeChat</strong> hukcc369</div>
+    </section>
   </div>
 </div>
 
@@ -621,7 +617,7 @@ body [hidden] { display: none !important; }
 #main a, #main button { text-underline-offset: .16em; }
 #main a { text-decoration: none; }
 #main a:hover { text-decoration: underline; }
-#main :is(.intro-block, .exp-list, .service-list) a:hover { color: var(--global-link-color-hover); }
+#main :is(.intro-block, .exp-list, .profile-details) a:hover { color: var(--global-link-color-hover); }
 #main a:hover img { box-shadow: none; }
 #main button { font-family: inherit; cursor: pointer; }
 #main :focus-visible, .masthead :focus-visible {
@@ -1316,19 +1312,21 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
 /* Experience */
 .exp-list {
   display: grid;
-  gap: .58rem;
+  gap: .48rem;
+}
+.exp-item, .detail-card {
+  border: 1px solid var(--home-rule);
+  border-radius: 12px;
+  background: var(--home-surface);
+  box-shadow: var(--home-shadow);
 }
 .exp-item {
   display: grid;
-  grid-template-columns: 2.9rem minmax(0, 1fr);
+  grid-template-columns: 2.5rem minmax(0, 1fr);
   grid-template-areas: "logo org" "logo roles";
   align-items: start;
-  gap: .22rem .85rem;
-  padding: .74rem .9rem;
-  background: var(--home-surface);
-  border: 1px solid var(--home-rule);
-  border-radius: 12px;
-  box-shadow: var(--home-shadow);
+  gap: .12rem .78rem;
+  padding: .58rem .86rem;
 }
 .exp-item:is(:target, :focus-within) { border-color: var(--material-accent); }
 .exp-media {
@@ -1351,15 +1349,15 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   flex-wrap: wrap;
   align-items: baseline;
   gap: .08rem .62rem;
-  font-size: .97rem;
-  font-weight: 700;
-  letter-spacing: -.016em;
+  font-size: 17px;
+  font-weight: 640;
+  letter-spacing: -.017em;
   line-height: 1.3;
   color: var(--home-heading);
 }
 .exp-org > a { color: inherit; }
 .exp-location {
-  font-size: .74rem;
+  font-size: 13px;
   font-weight: 400;
   letter-spacing: normal;
   color: var(--global-text-color-light);
@@ -1372,7 +1370,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   justify-content: space-between;
   align-items: baseline;
   gap: .12rem .7rem;
-  font-size: .85rem;
+  font-size: 14.5px;
   line-height: 1.4;
   font-weight: 500;
   color: var(--global-text-color);
@@ -1385,16 +1383,16 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
 }
 .exp-date {
   color: var(--date-text);
-  font-size: .79rem;
+  font-size: 13.5px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 #northeastern .exp-date { color: var(--global-link-color); white-space: normal; }
 .exp-supervisor {
-  margin-top: .09rem;
-  font-size: .78rem;
-  line-height: 1.45;
+  margin-top: .06rem;
+  font-size: 14px;
+  line-height: 1.4;
   color: var(--global-text-color-light);
 }
 .exp-supervisor a { color: var(--global-link-color); }
@@ -1432,7 +1430,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
 }
 @media (max-width: 660px) {
   .exp-item {
-    grid-template-columns: 2.4rem minmax(0,1fr);
+    grid-template-columns: 2.3rem minmax(0,1fr);
     grid-template-areas: "logo org" "roles roles";
     align-items: center;
     gap: .5rem .65rem;
@@ -1442,47 +1440,123 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   .exp-org { flex-direction: column; }
   .exp-role { flex-direction: column; font-size: .9rem; }
   .exp-date { font-size: .82rem; }
-  .exp-supervisor { font-size: .84rem; }
   .exp-entry:not(:last-child) { padding-bottom: .55rem; }
 }
 
-/* Keep the labels in each of the short lists aligned, without inner rules. */
-.service-list, .honors-list {
+/* The sidebar changes the usable column width at the desktop breakpoint. */
+.profile-details {
+  container-type: inline-size;
+  margin-top: .85rem;
+}
+.detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .7rem;
+}
+.detail-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .46rem;
+  padding: .78rem .86rem;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--global-text-color);
+  overflow-wrap: anywhere;
+}
+#main .page__content .detail-card h1 {
+  margin: 0 0 .08rem;
+  font-size: 18px;
+  line-height: 1.32;
+  gap: .46rem;
+  letter-spacing: -.025em;
+}
+.detail-card h1 i {
+  color: var(--global-link-color);
+  font-size: 15px;
+  width: 1.2em;
+  text-align: center;
+}
+.detail-card strong { color: var(--home-heading); font-weight: 560; }
+.review-conferences span { display: inline-block; }
+.review-conferences div, .course-line + div { margin-top: .08rem; text-wrap: pretty; }
+.course-line, .review-journal {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .05rem .65rem;
+}
+.course-line { justify-content: space-between; }
+.course-line span, .awards-list time {
+  font-size: 13px;
+  color: var(--date-text);
+  font-variant-numeric: tabular-nums;
+  font-weight: 580;
+  white-space: nowrap;
+}
+.awards-list {
+  flex: 1;
+  display: grid;
+  align-content: space-between;
+  gap: .45rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+#main .awards-list li {
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr);
   align-items: baseline;
-  gap: .48rem 1.1rem;
+  gap: .72rem;
   margin: 0;
-  padding: .8rem .9rem;
-  background: var(--home-surface);
-  border: 1px solid var(--home-rule);
-  border-radius: 12px;
-  box-shadow: var(--home-shadow);
-  font-size: max(14px, .84rem);
-  line-height: 1.5;
+  padding: 0;
+  text-wrap: pretty;
 }
-.service-item, .honors-item { display: contents; }
-.service-role, .honors-year {
-  font-size: max(14px, .8rem);
-  font-weight: 600;
+.awards-list strong { display: block; letter-spacing: -.008em; }
+.awards-list span { color: var(--global-text-color-light); font-size: 13px; }
+.award-rank {
+  margin-inline-start: .3rem;
+  padding: .06rem .32rem;
   color: var(--global-link-color);
-  font-variant-numeric: tabular-nums;
+  background: var(--home-accent);
+  font-weight: 650;
+  font-size: 12px;
+  border-radius: 5px;
+  white-space: nowrap;
 }
-.service-detail, .honors-text { min-width: 0; overflow-wrap: anywhere; text-wrap: pretty; }
-.contact-emails { display: flex; flex-wrap: wrap; gap: .14rem .7rem; }
-.contact-emails > span { display: inline-flex; min-width: 0; align-items: center; gap: .05rem; }
+.contact-card { gap: .3rem; padding-block: .62rem; }
+.contact-emails { display: flex; flex-wrap: wrap; gap: .12rem .65rem; min-width: 0; }
+.contact-emails > span { display: inline-flex; align-items: center; min-width: 0; max-width: 100%; }
 .contact-emails .copy-email { flex: none; }
-@media (max-width: 660px) {
-  .honors-list, .service-list { padding: .75rem; column-gap: .7rem; }
-  .teaching-list, .review-list { grid-template-columns: 1fr; row-gap: .08rem; }
-  .teaching-list .honors-item + .honors-item .honors-year,
-  .review-list .service-item + .service-item .service-role { margin-top: .5rem; }
-  .contact-emails { flex-direction: column; align-items: start; }
-  .contact-emails > span { max-width: 100%; }
+.contact-wechat { white-space: nowrap; }
+.contact-wechat strong { margin-right: .22rem; }
+@container (min-width: 700px) {
+  .detail-grid {
+    grid-template-columns: minmax(0, 43fr) minmax(0, 57fr);
+    grid-template-areas: "service awards" "teaching awards" "contact contact";
+  }
+  .review-card { grid-area: service; }
+  .awards-card { grid-area: awards; }
+  .teaching-card { grid-area: teaching; }
+  .contact-card { grid-area: contact; }
 }
-@media (max-width: 480px) {
-  #contact + .service-list { grid-template-columns: 1fr; row-gap: .1rem; }
-  #contact + .service-list .service-item + .service-item .service-role { margin-top: .45rem; }
+@container (min-width: 540px) {
+  .contact-card {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+  .contact-emails { grid-area: 2 / 1 / 3 / -1; }
+}
+@container (min-width: 780px) {
+  .contact-card { grid-template-columns: auto auto auto; justify-content: space-between; }
+  .contact-emails { grid-area: auto; }
+  #main .page__content .contact-card h1 { margin-bottom: 0; }
+}
+@container (max-width: 440px) {
+  .detail-card { padding: .72rem; }
+  .contact-emails { flex-direction: column; align-items: start; }
+  #main .awards-list li { gap: .55rem; }
 }
 @media (max-width: 900px) {
   .intro-callout { padding: .4em .6em; }
@@ -1497,7 +1571,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
 .page__footer {
   position: static;
   float: none;
-  margin-top: 2.35rem;
+  margin-top: 1.25rem;
   background: var(--home-wash);
   border: 0;
   color: var(--global-text-color-light);
@@ -1507,10 +1581,10 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   align-items: center;
   flex-wrap: wrap;
   gap: .55rem 1rem;
-  padding-block: .95rem;
+  padding-block: .72rem;
   margin-top: 0;
   font-size: 13px;
-  line-height: 1.65;
+  line-height: 1.5;
 }
 .page__footer footer::after, .page__footer footer::before,
 .page__footer-follow li:has(> strong), .page__footer-follow li::before { display: none; }
