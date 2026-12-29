@@ -443,7 +443,7 @@ redirect_from:
       <h1 id="academic-service"><i class="fa-solid fa-book-open" aria-hidden="true"></i>Academic Service</h1>
       <div class="review-conferences">
         <strong>Conference Reviewer</strong>
-        <div>NeurIPS, ICLR, CVPR, ACL, EMNLP, WWW, <span>IEEE Face &amp; Gesture (FG)</span></div>
+        <div>NeurIPS, ICLR, CVPR, ACL, <span>EMNLP, WWW</span></div>
       </div>
       <div class="review-journal">
         <strong>Journal Reviewer</strong>
@@ -1192,24 +1192,23 @@ a.news-item--link.news-item--pinned:hover {
   --badge-bg: var(--review-bg);
   --badge-text: var(--review-text);
 }
-/* Keep the venue fixed at the left edge. Only the topic group wraps. */
+/* Give the status and topics separate rows at every card width. */
 .pub-meta {
   display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
-  align-items: start;
-  column-gap: .38rem;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: .2rem;
   container: metadata / inline-size;
 }
 .pub-labels {
   display: flex;
-  justify-content: flex-end;
+  justify-content: flex-start;
   align-items: center;
   flex-wrap: wrap;
   gap: .2rem .26rem;
   min-width: 0;
 }
 .pub-badge {
-  padding-top: .13rem;
+  justify-self: start;
   display: inline-flex;
   align-items: center;
   gap: .34rem;
@@ -1440,7 +1439,7 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
 @container (max-width: 292px) {
   .pub-links:has(a:nth-child(3)) .ai-arxiv { display: none; }
 }
-@container metadata (max-width: 404px) {
+@container metadata (max-width: 315px) {
   .pub-badge { font-size: 12px; gap: .3rem; }
   .pub-labels { gap: .18rem; }
   .pub-labels > span { padding-inline: .32em; font-size: 11.5px; letter-spacing: -.012em; }
@@ -1448,7 +1447,9 @@ html[data-theme="dark"] .internship-badge img { filter: brightness(0) invert(1);
 @container metadata (max-width: 300px) {
   .pub-labels > span { padding-inline: .25em; letter-spacing: -.02em; }
   #pub-grace .pub-labels .internship-badge { gap: .18rem; }
-  #pub-grace .pub-topic[data-area="agents"] { order: 1; }
+}
+@container metadata (max-width: 275px) {
+  .pub-labels > span { font-size: 11px; padding-inline: .22em; letter-spacing: -.028em; }
 }
 
 #figure-viewer {
