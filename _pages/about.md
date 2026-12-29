@@ -110,8 +110,8 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <button type="button" class="pub-copy" data-url="/papers/grace/" aria-label="Copy link to GRACE" title="Copy link to GRACE"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
-      <div class="pub-title"><a href="/papers/grace/"><span class="pub-short">GRACE</span> · When Plausibility Fails: Learning <span class="pub-term">Human-Aligned</span> Layout Evaluation with VLMs</a></div>
+      <button type="button" class="pub-copy" data-url="/papers/grace/" aria-label="Copy link to When Plausibility Fails: Learning Human-Aligned Layout Evaluation with VLMs" title="Copy paper link"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
+      <div class="pub-title"><a href="/papers/grace/">When Plausibility Fails: Learning <span class="pub-term">Human-Aligned</span> Layout Evaluation with VLMs</a></div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Zhaowen&nbsp;Wang, Shraman&nbsp;Pramanick, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="panels">
@@ -139,8 +139,8 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <button type="button" class="pub-copy" data-url="/papers/racer/" aria-label="Copy link to RACER" title="Copy link to RACER"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
-      <div class="pub-title"><a href="https://arxiv.org/abs/2610.08954"><span class="pub-short">RACER</span>: Reflective Agent Coupling Query Interpretation and <span class="pub-term">Tool-Based</span> Retrieval for Frame Selection in Long Video&nbsp;Understanding</a></div>
+      <button type="button" class="pub-copy" data-url="/papers/racer/" aria-label="Copy link to RACER: Reflective Agent Coupling Query Interpretation and Tool-Based Retrieval for Frame Selection in Long Video Understanding" title="Copy paper link"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
+      <div class="pub-title"><a href="https://arxiv.org/abs/2610.08954">RACER: Reflective Agent Coupling Query Interpretation and <span class="pub-term">Tool-Based</span> Retrieval for Frame Selection in Long Video&nbsp;Understanding</a></div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Yitian&nbsp;Zhang, Yizhou&nbsp;Wang, Jianglin&nbsp;Lu, Qihua&nbsp;Dong, Hailing&nbsp;Wang, Huimin&nbsp;Zeng, Mingyuan&nbsp;Zhang, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="full">
@@ -170,8 +170,8 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <button type="button" class="pub-copy" data-url="/papers/mason/" aria-label="Copy link to MASON" title="Copy link to MASON"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
-      <div class="pub-title"><a href="https://arxiv.org/abs/2608.26716"><span class="pub-short">MASON</span> · <span>Beyond Atomic Layouts:</span> Compositional Design <span>Understanding with</span> <span class="pub-term">Vision-Language</span>&nbsp;Models</a></div>
+      <button type="button" class="pub-copy" data-url="/papers/mason/" aria-label="Copy link to Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models" title="Copy paper link"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
+      <div class="pub-title"><a href="https://arxiv.org/abs/2608.26716">Beyond Atomic Layouts: Compositional Design Understanding with <span class="pub-term">Vision-Language</span>&nbsp;Models</a></div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Zhaowen&nbsp;Wang, Simon&nbsp;Jenni, Jing&nbsp;Shi, Yitian&nbsp;Zhang, Yizhou&nbsp;Wang, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="panels">
@@ -203,8 +203,8 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <button type="button" class="pub-copy" data-url="/papers/videollm-hallucination/" aria-label="Copy link to Survey" title="Copy link to Survey"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
-      <div class="pub-title"><a href="https://arxiv.org/abs/2604.12944">Distorted or Fabricated? A <span class="pub-short">Survey</span> on Hallucination in Video&nbsp;LLMs</a></div>
+      <button type="button" class="pub-copy" data-url="/papers/videollm-hallucination/" aria-label="Copy link to Distorted or Fabricated? A Survey on Hallucination in Video LLMs" title="Copy paper link"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
+      <div class="pub-title"><a href="https://arxiv.org/abs/2604.12944">Distorted or Fabricated? A Survey on Hallucination in Video&nbsp;LLMs</a></div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Yitian&nbsp;Zhang, Yizhou&nbsp;Wang, Mingyuan&nbsp;Zhang, Liang&nbsp;Shi, Huimin&nbsp;Zeng, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="full">
@@ -235,8 +235,8 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <button type="button" class="pub-copy" data-url="/papers/shield/" aria-label="Copy link to SHIELD" title="Copy link to SHIELD"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
-      <div class="pub-title"><a href="https://arxiv.org/abs/2510.16596"><span class="pub-short">SHIELD</span>: Suppressing Hallucinations in LVLM Encoders via Bias and Vulnerability&nbsp;Defense</a></div>
+      <button type="button" class="pub-copy" data-url="/papers/shield/" aria-label="Copy link to SHIELD: Suppressing Hallucinations in LVLM Encoders via Bias and Vulnerability Defense" title="Copy paper link"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
+      <div class="pub-title"><a href="https://arxiv.org/abs/2510.16596">SHIELD: Suppressing Hallucinations in LVLM Encoders via Bias and Vulnerability&nbsp;Defense</a></div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Liang&nbsp;Shi, Yitian&nbsp;Zhang, Yi&nbsp;Xu, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="full">
@@ -267,8 +267,8 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <button type="button" class="pub-copy" data-url="/papers/dcode/" aria-label="Copy link to D-CoDe" title="Copy link to D-CoDe"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
-      <div class="pub-title"><a href="https://arxiv.org/abs/2510.08818"><span class="pub-short">D-CoDe</span>: Scaling <span class="pub-term">Image-Pretrained</span> VLMs to Video via Dynamic Compression and Question&nbsp;Decomposition</a></div>
+      <button type="button" class="pub-copy" data-url="/papers/dcode/" aria-label="Copy link to D-CoDe: Scaling Image-Pretrained VLMs to Video via Dynamic Compression and Question Decomposition" title="Copy paper link"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
+      <div class="pub-title"><a href="https://arxiv.org/abs/2510.08818"><span class="pub-term">D-CoDe</span>: Scaling <span class="pub-term">Image-Pretrained</span> VLMs to Video via Dynamic Compression and Question&nbsp;Decomposition</a></div>
       <div class="pub-authors"><strong>Yiyang&nbsp;Huang</strong>, Yizhou&nbsp;Wang, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="full">
@@ -299,8 +299,8 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <button type="button" class="pub-copy" data-url="/papers/mft-vlm/" aria-label="Copy link to MFT" title="Copy link to MFT"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
-      <div class="pub-title"><a href="https://openreview.net/forum?id=0gHEpzGMuS"><span class="pub-short">MFT</span> · Rethinking <span class="pub-term">Fine-Tuning</span>: Unlocking Hidden Capabilities in <span class="pub-term">Vision-Language</span>&nbsp;Models</a></div>
+      <button type="button" class="pub-copy" data-url="/papers/mft-vlm/" aria-label="Copy link to Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models" title="Copy paper link"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
+      <div class="pub-title"><a href="https://openreview.net/forum?id=0gHEpzGMuS">Rethinking <span class="pub-term">Fine-Tuning</span>: Unlocking Hidden Capabilities in <span class="pub-term">Vision-Language</span>&nbsp;Models</a></div>
       <div class="pub-authors">Mingyuan&nbsp;Zhang, Yue&nbsp;Bai, Yifan&nbsp;Wang, <strong>Yiyang&nbsp;Huang</strong>, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="full">
@@ -329,8 +329,8 @@ redirect_from:
       </div>
     </div>
     <div class="pub-content">
-      <button type="button" class="pub-copy" data-url="/papers/streamvlm/" aria-label="Copy link to StreamVLM" title="Copy link to StreamVLM"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
-      <div class="pub-title"><a href="/papers/streamvlm/"><span class="pub-short">StreamVLM</span>: Adapting Offline <span class="pub-term">Vision-Language</span>&nbsp;Models for Streaming&nbsp;Understanding</a></div>
+      <button type="button" class="pub-copy" data-url="/papers/streamvlm/" aria-label="Copy link to StreamVLM: Adapting Offline Vision-Language Models for Streaming Understanding" title="Copy paper link"><i class="fa-solid fa-link" aria-hidden="true"></i></button>
+      <div class="pub-title"><a href="/papers/streamvlm/">StreamVLM: Adapting Offline <span class="pub-term">Vision-Language</span>&nbsp;Models for Streaming&nbsp;Understanding</a></div>
       <div class="pub-authors">Hailing&nbsp;Wang, Jianglin&nbsp;Lu, Xu&nbsp;Ma, <strong>Yiyang&nbsp;Huang</strong>, Yun&nbsp;Fu</div>
     </div>
     <div class="pub-body" data-figure="full">
@@ -1248,8 +1248,7 @@ a.news-item--link.news-item--pinned:hover {
   text-wrap: wrap;
 }
 #main .pub-title a { color: inherit; }
-#main .pub-title a:is(:hover, :focus-visible), .pub-short { color: var(--global-link-color); }
-.pub-short { font-weight: 720; white-space: nowrap; }
+#main .pub-title a:is(:hover, :focus-visible) { color: var(--global-link-color); }
 .pub-copy {
   float: right;
   display: grid;
