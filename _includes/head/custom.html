@@ -2,6 +2,10 @@
 
 <!-- start custom head snippets -->
 
+{% if page.permalink == "/" %}
+<link rel="preload" href="{{ base_path }}/assets/fonts/inter/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+{% endif %}
+
 <!-- Support for Academicons -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 
